@@ -10,13 +10,15 @@ Escolha [Dassi](https://alanpetry.github.io/arvore-familias/?familia=dassi), [Pe
 
 No celular, arraste o mapa e use dois dedos para ampliar. Toque numa pessoa para ler sua história. A primeira geração corresponde a Alan. A numeração das gerações permanece igual em todos os ramos.
 
+[Os quatro João da família Dazzi](Album/descobertas.html#joao-dazzi) · [Registros de Monte Belo e pista da travessia](Album/documentos.html#dazzi)
+
 ## Conteúdo
 
-- 654 pessoas ligadas à árvore e 18 pistas separadas para confirmação.
+- 663 pessoas ligadas à árvore e 18 pistas separadas para confirmação.
 - 295 ascendentes na linha direta, incluindo hipóteses identificadas nas fichas.
-- 133 arquivos de acervo com 339 recortes e 2.652 páginas ou imagens catalogadas. Algumas imagens são partes ou cópias do mesmo registro.
+- 142 arquivos de acervo com 358 recortes e 2.668 páginas ou imagens catalogadas. Algumas imagens são partes ou cópias do mesmo registro.
 - [Situação da leitura por página](Album/leitura_por_pagina.csv), [catálogo](Album/catalogo.csv) e [diário da pesquisa](Diario_da_pesquisa.txt). Há textos manuscritos de leitura incerta e publicações com reconhecimento automático ainda em conferência.
-- [Árvore em formato GEDCOM](familias.ged) com 654 pessoas e 223 unidades familiares.
+- [Árvore em formato GEDCOM](familias.ged) com 663 pessoas e 226 unidades familiares.
 
 Os documentos de procedência particular aparecem apenas como menções. As fontes públicas e suas transcrições ficam no próprio repositório. Os registros históricos podem conter dados pessoais. Para comunicar uma correção, indique o nome, o trecho e a fonte, sem anexar documentos particulares em discussões públicas.
 

@@ -2,7 +2,7 @@
 1 SOUR Familias
 2 VERS 10.0
 2 NAME Árvore das famílias Dassi, Petry, Falk e Anselmini
-1 DATE 23 DEC 2026
+1 DATE 24 DEC 2026
 1 SUBM @U1@
 1 GEDC
 2 VERS 5.5.1
@@ -459,6 +459,7 @@
 2 FILE Album/assinaturas/15.jpg
 3 FORM jpg
 3 TITL Assinatura no documento 363 de 1941
+1 NOTE A assinatura Dassi em 1941 é deste João, filho de Luiz e Magdalena. O tio João, filho de Eugenio e Rosa, pediu a outras pessoas que assinassem por ele.
 0 @I16@ INDI
 1 NAME José /Dazzi/
 1 NAME José
@@ -2307,7 +2308,7 @@
 1 NAME Giovanni /Dazzi/
 1 SEX M
 1 FAMS @F109@
-1 NOTE Nome do pai de Eugenio no óbito. Retirado o ano de 1842 atribuído ao perfil GF93-3KS, incompatível com a idade de Eugenio. Identidade do casal e do outro filho ainda por verificar.
+1 NOTE A ficha de Giovanni traz “antes de 1842”, sem fonte para o nascimento. O batismo de Trento identifica os pais de Francesco. A ligação desse casal com Eugenio ainda precisa de prova.
 1 NOTE Forma completa ou variante do nome conforme as fontes citadas. Datas de perfil podem exigir confirmação.
 1 SOUR @S266@
 1 SOUR @S268@
@@ -2361,6 +2362,24 @@
 2 FILE Album/assinaturas/102.jpg
 3 FORM jpg
 3 TITL Assinatura no documento 57 de 1908
+1 RESI
+2 DATE 19 FEB 1917
+2 PLAC Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S447@
+1 RESI
+2 DATE 6 DEC 1918
+2 PLAC Guaporé, Rio Grande do Sul, Brasil
+2 SOUR @S448@
+1 NOTE Se o passageiro de 27 anos é Eugenio e os 70 anos no óbito estão corretos, o nascimento cai entre 16 de junho de 1852 e 20 de abril de 1853. Em 1921, os 65 anos do casamento de Luiz apontam para 1855 ou 1856. A prim
+2 CONC eira janela é uma hipótese de busca.
+1 NOTE A lista do L’Italia termina a folha 68 com “Bazzi Eugenio”, de 27 anos. A folha seguinte começa com “Dazzi Rosa” e “Ambrogio”, de 2 anos. Um índice de julho reúne os três como Dazzi, destinados ao Rio Grande do Sul
+2 CONC . A lista não informa a filiação nem o nome de solteira de Rosa.
+1 SOUR @S452@
+1 SOUR @S453@
+1 SOUR @S444@
+1 SOUR @S446@
+1 SOUR @S447@
+1 SOUR @S448@
 0 @I104@ INDI
 1 NAME Rosa /Polito/
 1 NAME Rosa /Pollito/
@@ -2394,6 +2413,15 @@
 1 NOTE Rosa nasceu na Itália, cerca de 1852. O registro de Monte Belo apresenta Rosa como italiana e menciona Antonio e Veronica. A grafia do sobrenome da mãe muda entre o índice e o perfil. Rosa morreu em Monte Belo, em 4 de outubr
 2 CONC o de 1908. Em 1913, no registro do neto Eugenio, Rosa é a única dos quatro avós descrita como já falecida. Dois dias depois da morte de Rosa, o marido deu ao cartório os nomes de sete filhos. Quase quinze anos depois, fo
 2 CONC i a vez de um deles, João, declarar a morte do pai. Repetiu os sete nomes na mesma ordem, de Ambrosio a Vicente.
+1 NOTE A lista do L’Italia termina a folha 68 com “Bazzi Eugenio”, de 27 anos. A folha seguinte começa com “Dazzi Rosa” e “Ambrogio”, de 2 anos. Um índice de julho reúne os três como Dazzi, destinados ao Rio Grande do Sul
+2 CONC . A lista não informa a filiação nem o nome de solteira de Rosa. A leitura da idade, possivelmente 23, diverge dos cerca de 28 anos esperados a partir do óbito. O sobrenome Polito não está escrito no livro do porto.
+1 SOUR @S452@
+1 SOUR @S453@
+1 SOUR @S444@
+1 SOUR @S446@
+1 SOUR @S447@
+1 SOUR @S448@
+1 SOUR @S450@
 0 @I105@ INDI
 1 NAME Ambrozio /Dazzi/
 1 SEX M
@@ -2411,6 +2439,10 @@
 1 SOUR @S27@
 1 SOUR @S1174@
 1 SOUR @S57@
+1 NOTE A lista do L’Italia termina a folha 68 com “Bazzi Eugenio”, de 27 anos. A folha seguinte começa com “Dazzi Rosa” e “Ambrogio”, de 2 anos. Um índice de julho reúne os três como Dazzi, destinados ao Rio Grande do Sul
+2 CONC . A lista não informa a filiação nem o nome de solteira de Rosa. Em junho de 1880, a idade de 2 anos apontaria para 1877 ou 1878. A idade de 44 anos em abril de 1923 aponta para 1878 ou 1879.
+1 SOUR @S452@
+1 SOUR @S453@
 0 @I106@ INDI
 1 NAME José /Dazzi/
 1 SEX M
@@ -2440,7 +2472,10 @@
 1 NAME João /Dazzi/
 1 SEX M
 1 BIRT
-2 DATE 1883
+2 DATE ABT 1883
+2 PLAC Brasil
+2 SOUR @S56@
+2 SOUR @S57@
 2 SOUR @S1441@
 1 FAMC @F101@
 1 REFN G79M-M4F
@@ -2450,6 +2485,47 @@
 1 SOUR @S27@
 1 SOUR @S1441@
 1 SOUR @S57@
+1 FAMS @F894@
+1 RESI
+2 DATE 5 SEP 1913
+2 PLAC Linha Fernandes Lima nº 1, Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S444@
+1 RESI
+2 DATE 17 MAY 1915
+2 PLAC Linha Fernandes Lima nº 2, Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S446@
+1 RESI
+2 DATE 19 FEB 1917
+2 PLAC Linha Faria Lemos nº 2, Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S447@
+1 RESI
+2 DATE 6 DEC 1918
+2 PLAC Linha Fernandes Lima nº 1, Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S448@
+1 RESI
+2 DATE 20 OCT 1920
+2 PLAC Linha Faria Lemos nº 2, Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S450@
+1 RESI
+2 DATE 20 APR 1923
+2 PLAC Encantado, Rio Grande do Sul, Brasil
+2 SOUR @S56@
+1 DEAT
+2 DATE BEF 4 MAY 1998
+2 SOUR @S451@
+1 NOTE Em setembro de 1913, João foi ao cartório de Monte Belo para registrar Rosa. O lavrador deu o mesmo endereço do irmão Luiz, na Linha Fernandes Lima nº 1. Até 1920 voltou para registrar Maria Thereza, Eugenio, Vergin
+2 CONC ia e Vincenzo, todos filhos de Thereza Dal Mas. João não sabia escrever. Em 1920, Daniel Giovannini assinou por ele. Três anos depois, foi de novo Daniel quem assinou quando João, já morador de Encantado, comunico
+2 CONC u a morte do pai. Naquela ocasião, contou que seu avô também se chamava João Dazzi.
+1 NOTE Em 1913, 1915, 1917 e 1918 os assentos qualificam os filhos como naturais. Em 1920, o escrivão chama Thereza de mulher de João e Vincenzo de filho legítimo. A data de eventual casamento civil permanece em aberto.
+1 NOTE Em 1917 há uma palavra entre parênteses antes de João. O índice a interpreta como Eugenio João. Os outros quatro registros trazem João. Em 1920 falta o nome do avô paterno, embora conste a avó Rosa Polito.
+1 SOUR @S444@
+1 SOUR @S445@
+1 SOUR @S446@
+1 SOUR @S447@
+1 SOUR @S448@
+1 SOUR @S449@
+1 SOUR @S450@
+1 SOUR @S451@
 0 @I108@ INDI
 1 NAME Luiz /Dazzi/
 1 NAME Luiz /Dassi/
@@ -2499,6 +2575,10 @@
 2 CONC a a nove. O nome Quilômetro 13 reaparece quase 29 anos depois da cerimônia. Foi o cemitério indicado para o sepultamento de Luiz. Quem comunicou a morte foi Santo Reginato. O pai de Luiz deu a idade dele como 23 anos ao regis
 2 CONC trar a morte de Rosa em 1908. Em 1923, o irmão João informou 38 anos. Entre os dois relatos, Luiz continua sendo o quarto na lista dos filhos.
 1 SOUR @S33@
+1 NOTE O número 1 da Linha Fernandes Lima também aparece no registro de Luiz, irmão de João, em janeiro de 1913. A coincidência de endereço não prova que morassem na mesma casa. Um endereço declarado no registro não fix
+2 CONC a o lugar de parto.
+1 SOUR @S444@
+1 SOUR @S445@
 0 @I109@ INDI
 1 NAME Antonio /Dazzi/
 1 SEX M
@@ -12621,6 +12701,143 @@
 1 FAMS @F870@
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S342@
+0 @I973@ INDI
+1 NAME Thereza /Dal Mas/
+1 SEX F
+1 DEAT
+2 DATE BEF 4 MAY 1998
+2 SOUR @S451@
+1 FAMC @F895@
+1 FAMS @F894@
+1 REFN G79M-77F
+2 TYPE FamilySearch
+1 NOTE No primeiro registro encontrado, em 1913, a filha de Thereza recebeu o nome que as duas avós tinham em comum, Rosa. Na folha, os pais de Thereza, Santo Dal Mas e Rosa Canton, já constam como falecidos. João declaro
+2 CONC u os nascimentos de mais quatro filhos. Em 1998, quando morreu Maria Thereza, o nome da mãe apareceu abreviado para Thereza Mas.
+1 SOUR @S444@
+1 SOUR @S445@
+1 SOUR @S446@
+1 SOUR @S447@
+1 SOUR @S448@
+1 SOUR @S449@
+1 SOUR @S450@
+1 SOUR @S451@
+0 @I974@ INDI
+1 NAME Rosa /Dazzi/
+1 SEX F
+1 BIRT
+2 DATE 2 SEP 1913
+2 SOUR @S444@
+2 SOUR @S445@
+1 FAMC @F894@
+1 REFN G79M-S6X
+2 TYPE FamilySearch
+1 NOTE Rosa nasceu às oito da noite de 2 de setembro de 1913. Três dias depois, João declarou seu nome ao cartório. Na mesma folha aparecem outras duas Rosas, as avós Polito e Canton, ambas já falecidas. A prima Rosa, filh
+2 CONC a de Luiz e Magdalena, nasceria cinco anos depois.
+1 SOUR @S444@
+1 SOUR @S445@
+0 @I975@ INDI
+1 NAME Maria Thereza /Dazzi/
+1 NAME Maria Thereza /Piacentini/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 14 MAY 1915
+2 PLAC Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S446@
+2 SOUR @S451@
+1 FAMC @F894@
+1 RESI
+2 DATE 1998
+2 PLAC Linha Cosmo, São José do Herval, Rio Grande do Sul, Brasil
+2 SOUR @S451@
+1 DEAT
+2 DATE 28 APR 1998
+2 PLAC Hospital Beneficente São Francisco, São José do Herval, Rio Grande do Sul, Brasil
+2 SOUR @S451@
+1 BURI
+2 PLAC Cemitério Municipal, São José do Herval, Rio Grande do Sul, Brasil
+2 SOUR @S451@
+1 FAMS @F896@
+1 REFN LY6V-5FC
+2 TYPE FamilySearch
+1 NOTE Maria Thereza nasceu à uma da manhã em Monte Belo. Quarenta anos depois, a notícia de seu casamento com Pedro Piacentini chegou de São José do Herval e foi anotada na margem do registro. Era agricultora aposentad
+2 CONC a e vivia na Linha Cosmo quando morreu, aos 82 anos. O filho que foi ao cartório em 1998 deu a mesma data de nascimento escrita em 1915.
+1 SOUR @S446@
+1 SOUR @S451@
+0 @I976@ INDI
+1 NAME Eugenio /Dazzi/
+1 SEX M
+1 BIRT
+2 DATE 17 FEB 1917
+2 SOUR @S447@
+1 FAMC @F894@
+1 REFN GFLW-HSG
+2 TYPE FamilySearch
+1 NOTE Eugenio nasceu às oito da noite de 17 de fevereiro de 1917. Seu nome aparece duas vezes na mesma declaração, primeiro como o do menino e depois como o do avô paterno. O primo que também se chamava Eugenio, filho d
+2 CONC e Luiz, tinha completado quatro anos em janeiro.
+1 SOUR @S447@
+0 @I977@ INDI
+1 NAME Verginia /Dazzi/
+1 SEX F
+1 BIRT
+2 DATE 4 DEC 1918
+2 SOUR @S448@
+1 FAMC @F894@
+1 REFN GFLW-W6V
+2 TYPE FamilySearch
+1 NOTE Quando Verginia nasceu, eram onze da noite de 4 de dezembro de 1918. Dois dias depois, o pai informou o endereço na Linha Fernandes Lima. A poucas linhas de distância, o escrivão anotou que o avô Eugenio vivia em Gu
+2 CONC aporé. Luiz Moro assinou a pedido de João.
+1 SOUR @S448@
+0 @I978@ INDI
+1 NAME Vincenzo /Dazzi/
+1 SEX M
+1 BIRT
+2 DATE 18 OCT 1920
+2 PLAC Linha Faria Lemos nº 2, Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S449@
+2 SOUR @S450@
+1 FAMC @F894@
+1 REFN GFLW-NY9
+2 TYPE FamilySearch
+1 NOTE Vincenzo nasceu às cinco da manhã no nº 2 da Linha Faria Lemos. Seu registro começa no rodapé da folha 30. Só depois de virar a página se leem os nomes de João e Thereza e a assinatura de Daniel Giovannini a pedid
+2 CONC o do pai.
+1 SOUR @S449@
+1 SOUR @S450@
+0 @I979@ INDI
+1 NAME Santo /Dal Mas/
+1 SEX M
+1 DEAT
+2 DATE BEF 5 SEP 1913
+2 SOUR @S444@
+1 FAMS @F895@
+1 NOTE O nome de Santo aparece no nascimento de Rosa, filha de Thereza. Ele e Rosa Canton já haviam morrido em setembro de 1913. Ao longo de sete anos, o cartório voltou a registrar os avós maternos nos assentos dos irmão
+2 CONC s da menina.
+1 SOUR @S444@
+1 SOUR @S446@
+1 SOUR @S447@
+1 SOUR @S448@
+1 SOUR @S450@
+0 @I980@ INDI
+1 NAME Rosa /Canton/
+1 SEX F
+1 DEAT
+2 DATE BEF 5 SEP 1913
+2 SOUR @S444@
+1 FAMS @F895@
+1 NOTE Quando João registrou a filha Rosa em setembro de 1913, disse o nome da avó materna, Rosa Canton. Ela era mãe de Thereza Dal Mas. Nos registros seguintes, o nome se repete ao lado do de Santo.
+1 SOUR @S444@
+1 SOUR @S446@
+1 SOUR @S447@
+1 SOUR @S448@
+1 SOUR @S450@
+0 @I981@ INDI
+1 NAME Pedro /Piacentini/
+1 SEX M
+1 FAMS @F896@
+1 NOTE No último dia de 1955, Pedro e Maria Thereza se casaram em São José do Herval. A notícia chegou ao cartório de Monte Belo e foi anotada junto ao nascimento da noiva. Mais de quarenta anos depois, o óbito dela remet
+2 CONC e ao mesmo casamento, no livro B-01.
+1 SOUR @S446@
+1 SOUR @S451@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -15384,6 +15601,100 @@
 1 CHIL @I886@
 1 NOTE Parentesco de pesquisa. Confirmar a relação nos registros individuais.
 1 SOUR @S342@
+0 @F894@ FAM
+1 HUSB @I107@
+1 WIFE @I973@
+1 CHIL @I974@
+1 CHIL @I975@
+1 CHIL @I976@
+1 CHIL @I977@
+1 CHIL @I978@
+1 NOTE Em 1913, 1915, 1917 e 1918 os assentos qualificam os filhos como naturais. Em 1920, o escrivão chama Thereza de mulher de João e Vincenzo de filho legítimo. A data de eventual casamento civil permanece em aberto.
+1 SOUR @S444@
+1 SOUR @S445@
+1 SOUR @S446@
+1 SOUR @S447@
+1 SOUR @S448@
+1 SOUR @S449@
+1 SOUR @S450@
+1 SOUR @S451@
+0 @F895@ FAM
+1 HUSB @I979@
+1 WIFE @I980@
+1 CHIL @I973@
+1 SOUR @S444@
+1 SOUR @S446@
+1 SOUR @S447@
+1 SOUR @S448@
+1 SOUR @S450@
+0 @F896@ FAM
+1 HUSB @I981@
+1 WIFE @I975@
+1 MARR
+2 DATE 31 DEC 1955
+2 PLAC São José do Herval, Rio Grande do Sul, Brasil
+2 SOUR @S446@
+2 SOUR @S451@
+1 NOTE São José do Herval, livro B-01, folha 5, termo 5. Conforme a anotação no nascimento e o óbito de Maria Thereza.
+0 @S444@ SOUR
+1 TITL Rosa Dazzi · nascimento em 1913, início
+1 NOTE Acervo — Album/documentos.html#s444
+1 NOTE Monte Belo, termo 180, folha 115, 5 de setembro. A primeira parte identifica João, Thereza e os quatro avós. Continua em 445. Índice DXRK-WBPZ. Registro civil do Rio Grande do Sul, FamilySearch, DGS 004090939, image
+2 CONC m 118, 3:1:3QSQ-G9LD-W3X8.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S445@ SOUR
+1 TITL Rosa Dazzi · nascimento em 1913, conclusão
+1 NOTE Acervo — Album/documentos.html#s445
+1 NOTE Monte Belo, verso da folha 115. Fim do termo 180 iniciado em 444. A anotação de casamento à direita do termo 181 pertence ao vizinho da página. Registro civil do Rio Grande do Sul, FamilySearch, DGS 004090939, image
+2 CONC m 119, 3:1:3QSQ-G9LD-W3XG.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S446@ SOUR
+1 TITL Maria Thereza Dazzi · nascimento em 1915 e casamento anotado
+1 NOTE Acervo — Album/documentos.html#s446
+1 NOTE Monte Belo, termo 86, 17 de maio. O casamento anotado na margem é confirmado no óbito de 1998, documento 451. Índice 6ZL8-SMH4. Registro civil do Rio Grande do Sul, FamilySearch, DGS 004090940, imagem 83, 3:1:3QS7-8
+2 CONC 9LD-WFWJ.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S447@ SOUR
+1 TITL Eugenio Dazzi · nascimento em fevereiro de 1917
+1 NOTE Acervo — Album/documentos.html#s447
+1 NOTE Monte Belo, termo 34, 19 de fevereiro. A palavra entre parênteses antes de João explica a variante do índice 6ZPQ-84FS. O avô paterno também era Eugenio. Registro civil do Rio Grande do Sul, FamilySearch, DGS 004090
+2 CONC 940, imagem 36, 3:1:3QS7-89LD-WJ1G.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S448@ SOUR
+1 TITL Verginia Dazzi · nascimento em dezembro de 1918
+1 NOTE Acervo — Album/documentos.html#s448
+1 NOTE Monte Belo, termo 141, 6 de dezembro, antes da folha 134. Endereços distintos para o pai João e o avô Eugenio. Índice 6ZLG-VVNJ. Registro civil do Rio Grande do Sul, FamilySearch, DGS 004090940, imagem 136, 3:1:3QS7
+2 CONC -89LD-WJ33.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S449@ SOUR
+1 TITL Vincenzo Dazzi · nascimento em 1920, início
+1 NOTE Acervo — Album/documentos.html#s449
+1 NOTE Monte Belo, termo 104, folha 30, 20 de outubro. Só o início está no rodapé. A declaração de João está em 450. Índice 6ZP5-7MRT. Registro civil do Rio Grande do Sul, FamilySearch, DGS 004090940, imagem 33, 3:1:3QS7-8
+2 CONC 9LD-WXPG.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S450@ SOUR
+1 TITL Vincenzo Dazzi · nascimento em 1920, conclusão
+1 NOTE Acervo — Album/documentos.html#s450
+1 NOTE Monte Belo, verso da folha 30. Continuação de 449. O menino nasceu no dia 18. Faltou o nome do avô paterno na cópia do escrivão. Daniel Giovannini assinou por João. Registro civil do Rio Grande do Sul, FamilySearch
+2 CONC , DGS 004090940, imagem 34, 3:1:3QS7-89LD-WJ6M.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S451@ SOUR
+1 TITL Maria Thereza Piacentini · óbito em 1998
+1 NOTE Acervo — Album/documentos.html#s451
+1 NOTE São José do Herval, termo 268, registrado em 4 de maio. O índice XSXV-7PH5 confunde o nascimento com o óbito. O termo dá 28 de abril de 1998 e remete ao casamento B-01, folha 5, nº 5. Registro civil do Rio Grande d
+2 CONC o Sul, FamilySearch, DGS 004209944, imagem 362, 3:1:3QSQ-G9G7-NZWS.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S452@ SOUR
+1 TITL Vapor L’Italia · entrada no Rio de Janeiro em 15 de junho de 1880
+1 NOTE Acervo — Album/documentos.html#s452
+1 NOTE Arquivo Nacional, Departamento Nacional do Povoamento, BR RJANRIO OB.0.EPE, PRJ.3. Livro do porto, folhas 67 a 74, páginas 3 a 10 do arquivo digital 3 de 8. Reprodução integral das folhas da entrada do L’Italia, inc
+2 CONC lusive o início do navio seguinte. A identidade dos três passageiros é provável.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S453@ SOUR
+1 TITL Índices de imigração · junho e julho de 1880
+1 NOTE Acervo — Album/referencias.html#s453
+1 NOTE Porta Itália. Índices do vapor L’Italia de 15 de junho de 1880 e de encaminhamento sem identificação de navio, julho de 1880. O segundo reúne Eugenio, Rosa e Ambrosio Dazzi com destino 41 RS. É uma pista para compar
+2 CONC ar com o livro, não um segundo original.
 0 @S1@ SOUR
 1 TITL Casamento de Jandir e Rosimar · fonte familiar
 1 NOTE Dados do casamento de Jandir e Rosimar, em Palotina, em 1994. A certidão pertence ao arquivo particular da família.
@@ -16435,7 +16746,7 @@
 0 @S266@ SOUR
 1 TITL O que a árvore atribui aos pais de Eugenio
 1 NOTE Acervo — Album/referencias.html#s266
-1 NOTE FamilySearch, L7NQ-53X. Captura do mesmo perfil do acervo 027. A biografia contém uma idade impossível para o pai. A mãe só aparece na hipótese da árvore, não foi identificada no termo de óbito.
+1 NOTE A ficha detalhada GF93-3KS traz “antes de 1842”, sem fonte de nascimento. A vista resumida exibe 1842. As fontes do nome são o óbito de Eugenio e um batismo de outra criança em Trento.
 1 PUBL Consulta em dezembro de 2026.
 0 @S267@ SOUR
 1 TITL Pascoa Maria Malabarba e as variantes do nome
@@ -16445,7 +16756,8 @@
 0 @S268@ SOUR
 1 TITL A hipótese de Madalena Zweig
 1 NOTE Acervo — Album/referencias.html#s268
-1 NOTE FamilySearch, GF93-8RR. O perfil cita um registro paroquial de Trento. Só a referência está visível. A passagem dessa família para Belluno e a identidade com a família gaúcha permanecem sem comprovação.
+1 NOTE Índice paroquial X7ZR-H96Q, Trento. Francesco Giovanni Maria Dazzo nasceu em 4 e foi batizado em 6 de dezembro de 1858, filho de Giovanni Dazzo e Madalena Zweig. Imagem restrita. Não foi demonstrado que Giovanni fos
+2 CONC se o pai de Eugenio.
 1 PUBL Consulta em dezembro de 2026.
 0 @S269@ SOUR
 1 TITL Felice Dal Mas e a família de Magdalena
