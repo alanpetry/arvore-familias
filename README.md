@@ -16,7 +16,7 @@ No celular, arraste o mapa e use dois dedos para ampliar. Toque numa pessoa para
 
 - 663 pessoas ligadas à árvore e 18 pistas separadas para confirmação.
 - 295 ascendentes na linha direta, incluindo hipóteses identificadas nas fichas.
-- 142 arquivos de acervo com 358 recortes e 2.668 páginas ou imagens catalogadas. Algumas imagens são partes ou cópias do mesmo registro.
+- 142 arquivos de acervo com 358 recortes e 2.697 páginas ou imagens catalogadas. Algumas imagens são partes ou cópias do mesmo registro.
 - [Situação da leitura por página](Album/leitura_por_pagina.csv), [catálogo](Album/catalogo.csv) e [diário da pesquisa](Diario_da_pesquisa.txt). Há textos manuscritos de leitura incerta e publicações com reconhecimento automático ainda em conferência.
 - [Árvore em formato GEDCOM](familias.ged) com 663 pessoas e 226 unidades familiares.
 
