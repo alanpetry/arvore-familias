@@ -1,0 +1,25 @@
+# Árvore genealógica das famílias Dassi, Petry, Falk e Anselmini
+
+[Abrir a árvore](https://alanpetry.github.io/arvore-familias/) · [Leque de gerações](https://alanpetry.github.io/arvore-familias/leque.html) · [Acervo](https://alanpetry.github.io/arvore-familias/Album/documentos.html) · [Pesquisar nas transcrições](https://alanpetry.github.io/arvore-familias/Album/leituras.html)
+
+A árvore parte de **Alan Michel Petry**. A pesquisa e os textos foram gerados por inteligência artificial, sem revisão humana. Há lacunas e podem existir erros em nomes, datas, locais e vínculos. As fontes de uma pessoa ajudam a conferir cada afirmação.
+
+## Como explorar
+
+Escolha [Dassi](https://alanpetry.github.io/arvore-familias/?familia=dassi), [Petry](https://alanpetry.github.io/arvore-familias/?familia=petry), [Falk](https://alanpetry.github.io/arvore-familias/?familia=falk) ou [Anselmini](https://alanpetry.github.io/arvore-familias/?familia=anselmini) para acompanhar um ramo. O filtro segue os vínculos de família, inclusive quando há mudança de sobrenome. O botão **Todas** reúne os quatro ramos. Desligue **Só linha direta** para ver também irmãos e outros parentes.
+
+No celular, arraste o mapa e use dois dedos para ampliar. Toque numa pessoa para ler sua história. A primeira geração corresponde a Alan. A numeração das gerações permanece igual em todos os ramos.
+
+## Conteúdo
+
+- 654 pessoas ligadas à árvore e 18 pistas separadas para confirmação.
+- 295 ascendentes na linha direta, incluindo hipóteses identificadas nas fichas.
+- 133 arquivos de acervo com 339 recortes e 2.652 páginas ou imagens catalogadas. Algumas imagens são partes ou cópias do mesmo registro.
+- [Situação da leitura por página](Album/leitura_por_pagina.csv), [catálogo](Album/catalogo.csv) e [diário da pesquisa](Diario_da_pesquisa.txt). Há textos manuscritos de leitura incerta e publicações com reconhecimento automático ainda em conferência.
+- [Árvore em formato GEDCOM](familias.ged) com 654 pessoas e 223 unidades familiares.
+
+Os documentos de procedência particular aparecem apenas como menções. As fontes públicas e suas transcrições ficam no próprio repositório. Os registros históricos podem conter dados pessoais. Para comunicar uma correção, indique o nome, o trecho e a fonte, sem anexar documentos particulares em discussões públicas.
+
+## Manutenção
+
+Este repositório é a versão oficial. O GitHub Pages publica a raiz da branch principal. A árvore e o leque usam os mesmos dados em `familia.js`. Para consultar sem internet, baixe o repositório completo, extraia a pasta e abra `index.html` mantendo a estrutura das subpastas.

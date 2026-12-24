@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><meta name="description" content="Árvore genealógica das famílias Dassi, Petry, Falk e Anselmini, a partir de Alan Michel Petry. Gerada por IA, sem revisão humana. Pode conter erros e lacunas."><title>Leque · Dassi · Petry · Falk · Anselmini</title><link rel="stylesheet" href="leque.css"></head>
+<body class="fan">
+<header>
+<button class="brand" id="home" title="Voltar a Alan">
+<svg width="39" height="34" viewBox="-19 -21 38 34" fill="none" stroke-linecap="round"><g stroke-width="6.9">
+<path stroke="#23665c" d="M-14.5 4 A15 15 0 0 1 -13.2 -7.1"/><path stroke="#789888" d="M-12 -9 A15 15 0 0 1 -1.2 -15"/><path stroke="#bc8b4d" d="M1 -15 A15 15 0 0 1 12 -9"/><path stroke="#af5845" d="M13.2 -7.1 A15 15 0 0 1 14.5 4"/></g>
+<path stroke="#245d55" stroke-width="5.6" d="M-7.5 2 A7.8 7.8 0 0 1 -.85 -7.8"/><path stroke="#b66946" stroke-width="5.6" d="M.85 -7.8 A7.8 7.8 0 0 1 7.5 2"/><circle r="3.5" fill="#25443e"/></svg><span class="sobrenomes">Dassi  ·  Petry<br>Falk  ·  Anselmini</span></button>
+<button id="search" aria-label="Buscar pessoa ou lugar"><i data-i="search"></i><span>Buscar pessoa ou lugar</span><kbd>⌘ K</kbd></button>
+<nav id="nav"><a class="original" href="index.html">Árvore</a><a href="leque.html" aria-current="page">Leque</a><a href="index.html#pendencias" data-area="pendencias">Pendências</a><a href="index.html#pessoas" data-area="pessoas">Pessoas</a><a href="Album/documentos.html">Acervo</a></nav>
+</header><div class="aviso"><strong>Árvore a partir de Alan Michel Petry.</strong> Gerada por IA, sem revisão humana. Pode conter erros e lacunas.</div>
+<main>
+<section id="stage" aria-label="Leque de antepassados">
+<div id="view"><svg id="fan" role="group" aria-label="Árvore em leque"></svg></div>
+<div id="topbar"><div class="back"><button data-act="back" id="prev" aria-label="Voltar à pessoa anterior" title="Voltar"><i data-i="back"></i></button><button data-act="home" id="gotoAlan"><i data-i="home"></i>Alan</button></div>
+<label id="generation"><i data-i="fan"></i><select id="depth" aria-label="Gerações visíveis"><option value="3">3 gerações</option><option value="4">4 gerações</option><option value="5">5 gerações</option><option value="6" selected>6 gerações</option><option value="7">7 gerações</option><option value="8">8 gerações</option></select><i data-i="down"></i></label></div>
+<div id="bottom"><div id="modes" role="group" aria-label="Colorir o leque"><button data-mode="ramo" aria-pressed="true"><i data-i="branch"></i>Ramos</button><button data-mode="docs" aria-pressed="false"><i data-i="paper"></i>Documentos</button><button data-mode="review" aria-pressed="false"><i data-i="check"></i>Pendências</button></div>
+<div id="scale"><button data-act="minus" title="Diminuir" aria-label="Diminuir"><i data-i="minus"></i></button><button id="percent" data-act="fit" title="Enquadrar o leque">100%</button><button data-act="plus" title="Ampliar" aria-label="Ampliar"><i data-i="plus"></i></button><button data-act="fit" title="Enquadrar o leque" aria-label="Enquadrar o leque"><i data-i="fit"></i></button></div>
+</div>
+<div id="legend"></div><div id="tip" hidden></div>
+</section>
+<aside id="reader" aria-label="História e família" tabindex="-1"></aside>
+</main>
+<dialog id="find"><div class="findbox"><i data-i="search"></i><input type="search" id="query" placeholder="Buscar pessoa ou lugar" autofocus autocomplete="off" aria-label="Nome ou lugar"><button data-act="close" aria-label="Fechar"><i data-i="close"></i></button></div><div class="filters"><button data-kind="all" aria-pressed="true">Todos</button><button data-kind="anc">Linha direta</button><button data-kind="other">Outros parentes</button><button data-kind="todo">Pendências</button></div><div id="counter"></div><div id="results"></div></dialog>
+<dialog id="doc"><div class="dochead"><div id="doctitle"></div><button data-act="close" aria-label="Fechar"><i data-i="close"></i></button></div><div id="page"></div></dialog>
+<script src="familia.js"></script><script src="leque.js"></script></body></html>
