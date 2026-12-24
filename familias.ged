@@ -2318,6 +2318,9 @@
 2 DATE BEF 20 APR 1923
 2 SOUR @S56@
 1 NOTE O neto João, ao registrar a morte do pai, disse que os dois avós já haviam falecido. Só se lembrava do nome do avô. Não sabemos em que país o avô morreu. Essa data é apenas um limite para a pesquisa.
+1 NOTE O casamento de Ambrosio em 1901 confirma o casal Eugenio e Rosa e a naturalidade italiana do neto. O termo não identifica os pais de Eugenio. A ficha de Luigi Dazzi na base de Belluno é de outra viagem, para Santa C
+2 CONC atarina.
+1 SOUR @S465@
 0 @I102@ INDI
 1 NAME Eugenio /Dazzi/
 1 SEX M
@@ -2380,6 +2383,13 @@
 1 SOUR @S446@
 1 SOUR @S447@
 1 SOUR @S448@
+1 RESI
+2 DATE 6 FEB 1901
+2 PLAC Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S455@
+1 NOTE No nascimento de Eugenio Bortolo, a expressão “residentes neste Districto” refere-se aos dois avós paternos. O nº 6 da Linha Faria Lemos é o endereço de Ambrosio.
+1 SOUR @S455@
+1 SOUR @S457@
 0 @I104@ INDI
 1 NAME Rosa /Polito/
 1 NAME Rosa /Pollito/
@@ -2422,28 +2432,57 @@
 1 SOUR @S447@
 1 SOUR @S448@
 1 SOUR @S450@
+1 RESI
+2 DATE 6 FEB 1901
+2 PLAC Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S455@
+1 NOTE No nascimento de Eugenio Bortolo, a expressão “residentes neste Districto” refere-se aos dois avós paternos. O nº 6 da Linha Faria Lemos é o endereço de Ambrosio.
+1 SOUR @S455@
+1 SOUR @S457@
 0 @I105@ INDI
+1 NAME Ambrosio /Dazzi/
 1 NAME Ambrozio /Dazzi/
+1 NAME Ambroso /Dazzi/
 1 SEX M
 1 BIRT
-2 DATE 1879
-2 SOUR @S1174@
-2 NOTE Hipótese a conferir. Se o viajante de 1880 for Ambrozio e as idades de 2, 30 e 44 anos em 1880, 1908 e 1923 forem exatas, nasceu entre 21/04 e 15/06/1878. O ano de 1879 vem da árvore colaborativa.
+2 DATE ABT 1878
+2 PLAC Itália
+2 SOUR @S457@
+2 SOUR @S455@
+2 SOUR @S57@
+2 SOUR @S56@
+1 NOTE O intervalo de 28 de maio a 15 de junho de 1878 depende de o menino do navio ser Ambrosio e de todas as idades estarem certas. Só com os três registros brasileiros, o intervalo vai de 28 de maio a 6 de outubro de 18
+2 CONC 78. O índice do casamento estima 1879. O manuscrito dá a idade de 22 anos.
+1 RESI
+2 DATE 6 FEB 1901
+2 PLAC Linha Faria Lemos nº 6, Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S455@
+1 RESI
+2 DATE 19 APR 1933
+2 PLAC Iraí, Rio Grande do Sul, Brasil
+2 SOUR @S459@
 1 DEAT
-2 DATE 1946
+2 DATE ABT 1946
 2 SOUR @S1174@
 1 FAMC @F101@
+1 FAMS @F897@
 1 REFN 2MGL-G4V
 2 TYPE FamilySearch
-1 NOTE Na lista de filhos em abril de 1923, o declarante atribuiu 44 anos a esta pessoa. Uma idade informada não fixa a data de nascimento.
-1 SOUR @S56@
-1 SOUR @S27@
-1 SOUR @S1174@
-1 SOUR @S57@
+1 NOTE A árvore colaborativa indica 19 de setembro de 1879 em Farra d’Alpago e 19 de setembro de 1946 em Iraí. As três idades brasileiras divergem desse nascimento. O dia da morte vem de uma lembrança familiar. Os registro
+2 CONC s de Iraí consultados não o confirmam.
+1 NOTE Na fachada da Pensão Itália, em Iraí, pintaram o nome dele em letras grandes. Na foto, Ambrosio é o homem de chapéu e lenço branco logo abaixo do letreiro. Anos antes, em Monte Belo, era lavrador e morava no nº 6 d
+2 CONC a Linha Faria Lemos. Em fevereiro de 1901 assinou “Dazzi Ambrosio” ao registrar o filho Eugenio Bortolo. Em maio, quando se casou com Maria Joanna Sartori, inverteu a ordem e assinou “Ambrosio Dazzi”. Segundo o net
+2 CONC o Adilcio, foi na pensão que Adelina, filha de Ambrosio, conheceu o futuro marido, Américo Cadorin.
 1 NOTE A lista do L’Italia termina a folha 68 com “Bazzi Eugenio”, de 27 anos. A folha seguinte começa com “Dazzi Rosa” e “Ambrogio”, de 2 anos. Um índice de julho reúne os três como Dazzi, destinados ao Rio Grande do Sul
 2 CONC . A lista não informa a filiação nem o nome de solteira de Rosa. Em junho de 1880, a idade de 2 anos apontaria para 1877 ou 1878. A idade de 44 anos em abril de 1923 aponta para 1878 ou 1879.
+1 SOUR @S27@
 1 SOUR @S452@
 1 SOUR @S453@
+1 SOUR @S461@
+1 SOUR @S462@
+1 SOUR @S464@
+1 SOUR @S465@
+1 SOUR @S466@
 0 @I106@ INDI
 1 NAME José /Dazzi/
 1 SEX M
@@ -12839,6 +12878,200 @@
 2 CONC e ao mesmo casamento, no livro B-01.
 1 SOUR @S446@
 1 SOUR @S451@
+0 @I982@ INDI
+1 NAME Maria Joanna /Sartori/
+1 SEX F
+1 BIRT
+2 DATE BET 28 MAY 1883 AND 27 MAY 1884
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S457@
+1 DEAT
+2 DATE BEF 19 APR 1933
+2 SOUR @S459@
+1 FAMS @F897@
+1 FAMC @F898@
+1 REFN 2MGL-GHT
+2 TYPE FamilySearch
+1 NOTE Maria Joanna e Ambrosio já eram pais quando se casaram em Monte Belo. Durante a cerimônia, às dez da manhã, deram ao escrivão o nome do filho e o dia em que nasceu. Maria tinha 17 anos e trabalhava na lavoura. A mã
+2 CONC e dela, Paula, morava em Garibaldi. Antonio Dalmas assinou a pedido da noiva.
+1 NOTE O casamento dá 17 anos completos, indicando nascimento entre 28 de maio de 1883 e 27 de maio de 1884. O perfil sugere 1882 e óbito em 1921. O termo de 1933 chama a mãe de Adelina de Maria Dazzi. O vínculo com Mari
+2 CONC a Joanna segue a árvore familiar e ainda merece confronto com o nascimento de Adelina.
+1 SOUR @S457@
+1 SOUR @S455@
+1 SOUR @S459@
+0 @I983@ INDI
+1 NAME Eugenio Bortolo /Dazzi/
+1 SEX M
+1 BIRT
+2 DATE 5 FEB 1901
+2 SOUR @S455@
+2 SOUR @S457@
+1 FAMC @F897@
+1 REFN L7FB-2XY
+2 TYPE FamilySearch
+1 NOTE Eugenio Bortolo nasceu às três da tarde de 5 de fevereiro de 1901. Os dois nomes aparecem mais abaixo na mesma página. Eugenio era o avô paterno e Bortolo, o materno, já falecido. No dia seguinte, Ambrosio foi ao ca
+2 CONC rtório. Quase quatro meses depois, os pais repetiram o nome e o aniversário do menino no casamento.
+1 NOTE A residência do pai não indica necessariamente o lugar do parto. O índice traz Bartolo. O nome do avô e a segunda ocorrência no termo 24 favorecem Bortolo. Não houve evidência de um segundo menino nesse termo.
+1 SOUR @S455@
+1 SOUR @S457@
+0 @I984@ INDI
+1 NAME Adelina /Dazzi/
+1 NAME Adelina Dazzi /Cadorin/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 28 JAN 1914
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S459@
+1 RESI
+2 DATE 19 APR 1933
+2 PLAC Iraí, Rio Grande do Sul, Brasil
+2 SOUR @S459@
+1 RESI
+2 DATE 1943
+2 PLAC Urussanga, SC, Brasil
+2 SOUR @S464@
+1 DEAT
+2 DATE ABT 1991
+2 SOUR @S467@
+1 FAMC @F897@
+1 FAMS @F899@
+1 REFN 2MGL-LG1
+2 TYPE FamilySearch
+1 NOTE O filho Adilcio conta que Adelina conheceu Américo na pensão da família em Iraí. Ele tinha vindo trabalhar no abastecimento de água da cidade. Em 19 de abril de 1933, aos 19 anos, ela passou a assinar Adelina Dazz
+2 CONC i Cadorin. Os três primeiros filhos nasceram antes da mudança para Urussanga. O mais novo, Adilcio, guardou a história e o retrato do casamento.
+1 NOTE O talão dá a data do nascimento e o estado. Montauri é uma indicação do perfil colaborativo. A mãe aparece como Maria Dazzi, falecida. A árvore identifica Maria Joanna Sartori.
+1 SOUR @S460@
+1 SOUR @S459@
+1 SOUR @S461@
+1 SOUR @S463@
+1 SOUR @S464@
+0 @I985@ INDI
+1 NAME Américo /Cadorin/
+1 SEX M
+1 BIRT
+2 DATE 14 MAY 1908
+2 PLAC Urussanga, SC, Brasil
+2 SOUR @S459@
+2 SOUR @S464@
+1 RESI
+2 DATE 19 APR 1933
+2 PLAC Iraí, Rio Grande do Sul, Brasil
+2 SOUR @S459@
+1 DEAT
+2 DATE 12 MAY 1970
+2 PLAC Caxias do Sul, Rio Grande do Sul, Brasil
+2 SOUR @S464@
+1 FAMS @F899@
+1 FAMC @F900@
+1 REFN 2MGL-LVG
+2 TYPE FamilySearch
+1 NOTE Américo aprendeu o ofício de ferreiro na oficina do pai em Urussanga. Chegou a Iraí para trabalhar na rede de água e ajudou a construir o prédio que abrigaria o hotel do sogro, segundo o filho Adilcio. No casament
+2 CONC o com Adelina, declarou-se mecânico. De volta a Urussanga, produziu vinho e mais tarde foi prefeito da cidade.
+1 NOTE O filho identifica Urussanga como lugar de nascimento. O talão do casamento informa apenas Santa Catarina.
+1 SOUR @S460@
+1 SOUR @S459@
+1 SOUR @S463@
+1 SOUR @S464@
+0 @I986@ INDI
+1 NAME Bortolo /Sartori/
+1 SEX M
+1 DEAT
+2 DATE BEF 6 FEB 1901
+2 SOUR @S455@
+2 SOUR @S457@
+1 FAMS @F898@
+1 NOTE Quando o neto nasceu em fevereiro de 1901, Bortolo já havia morrido. Maria e Ambrosio deram ao menino os nomes dos dois avôs. No casamento de maio, o escrivão voltou a mencionar Bortolo como pai de Maria Joanna.
+1 SOUR @S455@
+1 SOUR @S457@
+0 @I987@ INDI
+1 NAME Paula /Tolia/
+1 SEX F
+1 RESI
+2 DATE 6 FEB 1901
+2 PLAC Garibaldi, Rio Grande do Sul, Brasil
+2 SOUR @S455@
+1 FAMS @F898@
+1 NOTE Em 1901, Paula vivia em Garibaldi. Foi o genro quem deu a notícia ao registrar o nascimento de Eugenio Bortolo em Monte Belo. Em maio, no casamento de Maria Joanna, o escrivão registrou que Paula ainda vivia.
+1 NOTE A grafia do sobrenome varia entre os dois termos e é de leitura difícil.
+1 SOUR @S455@
+1 SOUR @S457@
+0 @I988@ INDI
+1 NAME Lourenço /Cadorin/
+1 SEX M
+1 RESI
+2 DATE 19 APR 1933
+2 PLAC Santa Catarina, Brasil
+2 SOUR @S459@
+1 FAMS @F900@
+1 NOTE Na memória da família, Lorenzo tinha uma ferraria e uma cantina de vinho em Urussanga. Ali o filho Américo aprendeu a trabalhar o ferro e a uva. O casamento de Américo em Iraí registra o pai como Lourenço e inform
+2 CONC a que vivia em Santa Catarina.
+1 NOTE O talão dá Rio Grande do Sul como naturalidade. Convém procurar o registro de nascimento.
+1 SOUR @S459@
+1 SOUR @S464@
+0 @I989@ INDI
+1 NAME Carolina /Cadorin/
+1 NAME Carolina /Maffioletti/
+1 SEX F
+1 RESI
+2 DATE 19 APR 1933
+2 PLAC Santa Catarina, Brasil
+2 SOUR @S459@
+1 FAMS @F900@
+1 NOTE Carolina aparece no casamento do filho Américo como moradora de Santa Catarina. O neto Adilcio lembra que a família voltou para Urussanga em 1943 quando a saúde dela já inspirava cuidados. Segundo ele, Carolina morr
+2 CONC eu quatro meses depois do retorno.
+1 NOTE O filho de Américo chama a avó de Carolina Maffioletti e diz que era italiana. O talão de 1933 dá Rio Grande do Sul. Naturalidade pendente de confirmação.
+1 SOUR @S459@
+1 SOUR @S464@
+0 @I990@ INDI
+1 NAME Adérico /Cadorin/
+1 SEX M
+1 BIRT
+2 DATE 11 OCT 1933
+2 SOUR @S464@
+1 FAMC @F899@
+1 REFN M2R9-KC3
+2 TYPE FamilySearch
+1 NOTE Adérico nasceu no ano em que os pais se casaram em Iraí. A família guardou uma fotografia dele ainda menino, junto do irmão Arcério. Segundo o irmão mais novo, tornou-se advogado.
+1 NOTE Datas e vínculos conforme o texto de Adilcio. O retrato dos dois irmãos não especifica a posição individual.
+1 SOUR @S463@
+1 SOUR @S464@
+0 @I991@ INDI
+1 NAME Arcério /Cadorin/
+1 SEX M
+1 BIRT
+2 DATE 2 JUN 1937
+2 SOUR @S464@
+1 FAMC @F899@
+1 REFN GM3S-WGC
+2 TYPE FamilySearch
+1 NOTE Arcério era o segundo filho de Adelina e Américo. A foto com o irmão Adérico foi publicada muitos anos depois por Adilcio, que também recordou o trabalho de Arcério no serviço público.
+1 NOTE Datas e vínculos conforme o texto de Adilcio. O retrato dos dois irmãos não especifica a posição individual.
+1 SOUR @S463@
+1 SOUR @S464@
+0 @I992@ INDI
+1 NAME Aldira /Cadorin/
+1 SEX F
+1 BIRT
+2 DATE 20 MAY 1941
+2 SOUR @S464@
+1 FAMC @F899@
+1 REFN LNL3-QS1
+2 TYPE FamilySearch
+1 NOTE Aldira era a mais nova dos três filhos que acompanharam Adelina e Américo na volta a Urussanga. Segundo o irmão Adilcio, ela seguiu a carreira de advogada.
+1 NOTE A data provém do relato familiar.
+1 SOUR @S464@
+0 @I993@ INDI
+1 NAME Adilcio /Cadorin/
+1 SEX M
+1 BIRT
+2 DATE 3 JUN 1948
+2 PLAC Urussanga, SC, Brasil
+2 SOUR @S464@
+1 FAMC @F899@
+1 NOTE Adilcio conta que nasceu na casa construída pelo pai em Urussanga. Em 2014 publicou a história da família, com a fotografia do casamento dos pais e a da pensão de Iraí onde identificou o avô Ambrosio.
+1 NOTE A data provém do relato familiar.
+1 SOUR @S464@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -15637,6 +15870,123 @@
 2 SOUR @S446@
 2 SOUR @S451@
 1 NOTE São José do Herval, livro B-01, folha 5, termo 5. Conforme a anotação no nascimento e o óbito de Maria Thereza.
+0 @F897@ FAM
+1 HUSB @I105@
+1 WIFE @I982@
+1 CHIL @I983@
+1 CHIL @I984@
+1 MARR
+2 DATE 27 MAY 1901
+2 PLAC Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S457@
+1 NOTE O casamento dá 17 anos completos, indicando nascimento entre 28 de maio de 1883 e 27 de maio de 1884. O perfil sugere 1882 e óbito em 1921. O termo de 1933 chama a mãe de Adelina de Maria Dazzi. O vínculo com Mari
+2 CONC a Joanna segue a árvore familiar e ainda merece confronto com o nascimento de Adelina.
+1 SOUR @S455@
+1 SOUR @S457@
+1 SOUR @S459@
+1 SOUR @S467@
+0 @F898@ FAM
+1 HUSB @I986@
+1 WIFE @I987@
+1 CHIL @I982@
+1 SOUR @S455@
+1 SOUR @S457@
+0 @F899@ FAM
+1 HUSB @I985@
+1 WIFE @I984@
+1 CHIL @I990@
+1 CHIL @I991@
+1 CHIL @I992@
+1 CHIL @I993@
+1 MARR
+2 DATE 19 APR 1933
+2 PLAC Iraí, Rio Grande do Sul, Brasil
+2 SOUR @S459@
+1 SOUR @S460@
+1 SOUR @S463@
+1 SOUR @S464@
+0 @F900@ FAM
+1 HUSB @I988@
+1 WIFE @I989@
+1 CHIL @I985@
+1 SOUR @S459@
+1 SOUR @S464@
+0 @S454@ SOUR
+1 TITL Monte Belo · nascimentos, folha 67
+1 NOTE Acervo — Album/documentos.html#s454
+1 NOTE O termo 17 continua na folha do nascimento de Eugenio Bortolo. A nota de falecimento na margem é de Francisco José Fantini. FamilySearch, Registro Civil do Rio Grande do Sul, DGS 004090939, imagem 69, 3:1:3QSQ-G9LD-
+2 CONC W3Q8.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S455@ SOUR
+1 TITL Eugenio Bortolo Dazzi · nascimento em 1901
+1 NOTE Acervo — Album/documentos.html#s455
+1 NOTE Monte Belo, folha 68, termo 19, em 6 de fevereiro. O índice DXLV-413Z traz Bartolo. O manuscrito e o casamento dos pais permitem ler Bortolo. FamilySearch, Registro Civil do Rio Grande do Sul, DGS 004090939, image
+2 CONC m 70, 3:1:3QSQ-G9LD-W33R.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S456@ SOUR
+1 TITL Monte Belo · casamentos, folha 78
+1 NOTE Acervo — Album/documentos.html#s456
+1 NOTE O termo 23, de Victorio e Celestina, começa no fim desta imagem e termina na página em que começa o casamento de Ambrosio e Maria Joanna. FamilySearch, Registro Civil do Rio Grande do Sul, DGS 004090940, imagem 80
+2 CONC , 3:1:3QS7-89LD-WFZ2.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S457@ SOUR
+1 TITL Ambrosio Dazzi e Maria Joanna Sartori · casamento em 1901
+1 NOTE Acervo — Album/documentos.html#s457
+1 NOTE Monte Belo, verso da folha 78 e folha 79, termo 24, 27 de maio. O índice 6ZG1-F9KQ estima 1879 subtraindo a idade. O assento dá 22 anos e a Itália como país de origem. FamilySearch, Registro Civil do Rio Grande do S
+2 CONC ul, DGS 004090940, imagem 81, 3:1:3QS7-89LD-WFZQ.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S458@ SOUR
+1 TITL Monte Belo · casamentos, folha 80
+1 NOTE Acervo — Album/documentos.html#s458
+1 NOTE Conclusão do casamento de Felice e Maria, iniciado na mesma página do termo 24. O termo 27 continua fora da imagem. FamilySearch, Registro Civil do Rio Grande do Sul, DGS 004090940, imagem 82, 3:1:3QS7-89LD-WJF1.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S459@ SOUR
+1 TITL Adelina Dazzi e Américo Cadorin · casamento em Iraí
+1 NOTE Acervo — Album/documentos.html#s459
+1 NOTE Iraí, registro civil, talão 1, casamento 63, 19 de abril de 1933, remissão ao livro 1, folha 192. Índice X9BS-Q23F. FamilySearch, Registro Civil do Rio Grande do Sul, imagem 62, 3:1:3QHV-L3JS-M993-N.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S460@ SOUR
+1 TITL Adelina e Américo · fotografia de casamento
+1 NOTE Acervo — Album/documentos.html#s460
+1 NOTE Adilcio Cadorin, “Américo Cadorin, meu pai!”, 11 de agosto de 2014. Acervo fotográfico publicado com o relato do filho de Adelina e Américo. Fotografia 207. A data do casamento civil está no documento 459.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S461@ SOUR
+1 TITL Pensão Itália · Ambrosio Dazzi em Iraí
+1 NOTE Acervo — Album/documentos.html#s461
+1 NOTE Adilcio Cadorin, “Américo Cadorin, meu pai!”, 11 de agosto de 2014. Acervo fotográfico publicado com o relato do filho de Adelina e Américo. Imagem “Nono Ambrozio e Pensao Italia”. Sem data. A legenda identifica Amb
+2 CONC rosio pelo chapéu e pelo lenço branco.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S462@ SOUR
+1 TITL Ambrosio Dazzi · retrato identificado pela família
+1 NOTE Acervo — Album/documentos.html#s462
+1 NOTE FamilySearch, recordação 170942517, arquivo Ambrosio Dazzi.jpg, marcado em 2MGL-G4V por contribuição de CadorinCaio, 23 de março de 2023. A imagem coincide com uma parte da fotografia da pensão, sem constituir uma s
+2 CONC egunda ocasião.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S463@ SOUR
+1 TITL Adérico e Arcério · os meninos da família Cadorin
+1 NOTE Acervo — Album/documentos.html#s463
+1 NOTE Adilcio Cadorin, “Américo Cadorin, meu pai!”, 11 de agosto de 2014. Acervo fotográfico publicado com o relato do filho de Adelina e Américo. Fotografia 217. Sem indicação de posição individual dos meninos.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S464@ SOUR
+1 TITL Adilcio Cadorin · história do pai e fotografias de família
+1 NOTE Acervo — Album/referencias.html#s464
+1 NOTE Adilcio Cadorin, “Américo Cadorin, meu pai!”, 11 de agosto de 2014. O filho do casal relata o encontro dos pais, a pensão, o trabalho de Américo e a mudança para Urussanga. O casamento civil confirma os noivos e o d
+2 CONC omicílio. A história das hospedagens de Getúlio Vargas é uma lembrança familiar, sem confirmação independente. Fotografias nos documentos 460, 461 e 463.
+0 @S465@ SOUR
+1 TITL Aletheia · pesquisa de emigrantes de Belluno
+1 NOTE Acervo — Album/referencias.html#s465
+1 NOTE Centro Studi sulle Migrazioni Aletheia, Associazione Bellunesi nel Mondo. A ficha 5484 refere-se a Luigi Dazzi, com mulher e filho Angelo, em viagem para Siderópolis, SC, em 1891. O perfil não estabelece parentesc
+2 CONC o com os Dazzi de Monte Belo. A busca de imagens do FamilySearch para Farra d’Alpago, código 7061982, não devolveu livros. A consulta para Belluno, código 432997, ano de 1878, também ficou sem imagens. Consultas d
+2 CONC e 24 de dezembro de 2026.
+0 @S466@ SOUR
+1 TITL Iraí · conferência do intervalo de setembro de 1946
+1 NOTE Acervo — Album/referencias.html#s466
+1 NOTE FamilySearch, Iraí, DGS 004207616, item 5, imagem 146, folhas 121 verso e 122. Os termos 745 e 746, de 16 e 24 de setembro, referem-se a outras pessoas. Conferência pelo talão 3, DGS 107204351, imagens 151 e 152. Nã
+2 CONC o foi localizado o óbito de Ambrosio nessa sequência. A declaração pode ter ocorrido em outra data ou local.
+0 @S467@ SOUR
+1 TITL FamilySearch · Adelina Dazzi (2MGL-LG1)
+1 NOTE Acervo — Album/referencias.html#s2MGL-LG1
+1 NOTE Árvore colaborativa. Conferir as datas e as localidades nas fontes da pessoa. Os relatos familiares e as hipóteses estão indicados nas fichas.
 0 @S444@ SOUR
 1 TITL Rosa Dazzi · nascimento em 1913, início
 1 NOTE Acervo — Album/documentos.html#s444
