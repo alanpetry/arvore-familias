@@ -189,6 +189,7 @@ function showTree(){
 function buildGraph(){
  const pt=k=>points.get(k);
  const direct=a=>a.id&&a.g!==null, compact=a=>a.id&&a.g===null;
+ const visMain=[...points.values()].filter(direct);
  const inset=a=>compact(a)?32:0;
  const left=a=>a.x+inset(a),right=a=>a.x+BW-inset(a);
  const card=(p,id)=>{
@@ -237,7 +238,9 @@ function buildGraph(){
  for(const q of work){
   const {f,pa,kids,across,same,primary,x,lo,hi,y,key}=q;
   const isPair=pa.length===2&&pa.every(a=>a.id);
-  const ax=x-(primary?29:pa.every(compact)?-9:18)-slot(q,'pair',lo,hi)*7;
+  // Se os cônjuges ficam em grupos de irmãos diferentes, contorne os cartões da linha direta.
+  const around=pa.length===2&&pa.every(compact)&&visMain.some(t=>t.depth===q.f.level&&lo<t.y&&t.y<hi);
+  const ax=x-(primary?29:around?47:pa.every(compact)?-9:18)-slot(q,'pair',lo,hi)*7;
   const pen=(kind,d,a=key,b=pa[0])=>q.paths.push({kind,d,a:a?.id||0,b:b?.id||0});
   const usual=primary?'primary':'other';
   // The couple's connector never continues to the spouse's own parents.
