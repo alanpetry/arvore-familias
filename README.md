@@ -10,17 +10,19 @@ Escolha [Dassi](https://alanpetry.github.io/arvore-familias/?familia=dassi), [Pe
 
 No celular, arraste o mapa e use dois dedos para ampliar. Toque numa pessoa para ler sua história. A primeira geração corresponde a Alan. A numeração das gerações permanece igual em todos os ramos.
 
+[As terras da Boa Vista, a hospedaria do Scrivia e os nomes de Anna Barbara](Album/pesquisa.html)
+
 [O lote 1 e as duas versões do nome da avó](Album/descobertas.html#lote-um) · [Stefano em Cremona](Album/descobertas.html#polengo) · [Walter e Alzira](Album/descobertas.html#alzira)
 
 [Ambrosio e a Pensão Itália](Album/descobertas.html#pensao-italia) · [Os quatro João da família Dazzi](Album/descobertas.html#joao-dazzi) · [Registros de Monte Belo e pista da travessia](Album/documentos.html#dazzi)
 
 ## Conteúdo
 
-- 685 pessoas ligadas à árvore e 18 pistas separadas para confirmação.
-- 296 ascendentes na linha direta, incluindo hipóteses identificadas nas fichas.
-- 162 arquivos de acervo com 398 recortes e 2.791 páginas ou imagens catalogadas. Algumas imagens são partes ou cópias do mesmo registro.
+- 687 pessoas ligadas à árvore e 18 pistas separadas para confirmação.
+- 298 ascendentes na linha direta, incluindo hipóteses identificadas nas fichas.
+- 171 arquivos de acervo com 419 recortes e 2.875 páginas ou imagens catalogadas. Algumas imagens são partes ou cópias do mesmo registro.
 - [Situação da leitura por página](Album/leitura_por_pagina.csv), [catálogo](Album/catalogo.csv) e [diário da pesquisa](Diario_da_pesquisa.txt). Há textos manuscritos de leitura incerta e publicações com reconhecimento automático ainda em conferência.
-- [Árvore em formato GEDCOM](familias.ged) com 685 pessoas e 232 unidades familiares.
+- [Árvore em formato GEDCOM](familias.ged) com 687 pessoas e 233 unidades familiares.
 
 Os documentos de procedência particular aparecem apenas como menções. As fontes públicas e suas transcrições ficam no próprio repositório. Os registros históricos podem conter dados pessoais. Para comunicar uma correção, indique o nome, o trecho e a fonte, sem anexar documentos particulares em discussões públicas.
 

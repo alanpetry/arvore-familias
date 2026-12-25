@@ -2,7 +2,7 @@
 1 SOUR Familias
 2 VERS 10.0
 2 NAME Árvore das famílias Dassi, Petry, Falk e Anselmini
-1 DATE 24 DEC 2026
+1 DATE 25 DEC 2026
 1 SUBM @U1@
 1 GEDC
 2 VERS 5.5.1
@@ -332,6 +332,9 @@
 2 FILE Album/assinaturas/10.jpg
 3 FORM jpg
 3 TITL Assinatura no documento 43 de 1932
+1 NOTE Muito antes do casamento, a mãe de Alfonso já aparecia na Boa Vista. Em 1884, Lucia era o último nome do grupo de Estevão e Catharina, no 24 Norte. Em 1932, a família de Alfonso deu o número 25 como endereço.
+1 SOUR @S483@
+1 SOUR @S43@
 0 @I11@ INDI
 1 NAME Paschoa Maria /Malabarba/
 1 NAME Paschoa M. /Anselmini/
@@ -381,6 +384,10 @@
 1 NOTE Paschoa nasceu às duas da madrugada de 27 de março de 1910, em casa, no lote 23 da primeira seção da Linha Boa Vista. Três dias depois, Angelo foi ao cartório de Garibaldi e anunciou o nome da filha, Pascoa Maria. Em 1932
 2 CONC , os papéis do casamento com Alfonso ainda situam os pais dela no nº 23. Os dele moravam no nº 25. Em 1940, a família já estava em Itá. Ainda falta conferir se é dela o óbito de 1949. Em 1960, o genro de Angelo, Domingo
 2 CONC s João Piacentin, deu ao cartório o nome de uma filha de 50 anos que parece ser Pascoina. A idade coincide com a de Paschoa, mas a lista sozinha não resolve se ela ainda vivia.
+1 NOTE Esse número já aparecia na história do avô Stefano. Em 1884, ele recebeu um título provisório para metade do 23 Norte. O registro de Paschoa não diz se a casa ficava na metade dele.
+1 SOUR @S481@
+1 SOUR @S482@
+1 SOUR @S351@
 0 @I12@ INDI
 1 NAME Rosane Neiva /Petry/
 1 SEX F
@@ -832,6 +839,9 @@
 0 @I41@ INDI
 1 NAME Frida /Fahl/
 1 NAME Frida /Petry/
+1 NAME Frieda /Fahl Petry/
+2 NOTE Grafia de identificação provável.
+2 SOUR @S486@
 1 SEX F
 1 BIRT
 2 DATE 11 JUN 1905
@@ -877,6 +887,15 @@
 2 CONC u em casa, na Rua 5 de Julho, em Palotina, em 1º de agosto de 1982. No dia seguinte, Elvino foi ao cartório. Entre os nomes dos irmãos, o escrivão guardou um detalhe da família. Almo e Wilmo eram gêmeos.
 1 SOUR @S54@
 1 SOUR @S52@
+1 EVEN
+2 TYPE Despacho da Fazenda, identificação provável
+2 DATE 23 OCT 1950
+2 PLAC Santa Catarina, Brasil
+2 SOUR @S486@
+1 NOTE Entre o casamento e a mudança para Palotina há uma pista no Diário Oficial. Em 23 de outubro de 1950, a Fazenda de Santa Catarina respondeu favoravelmente ao pedido 6.386, de Frieda Fahl Petry. Os três nomes junto
+2 CONC s sugerem que fosse ela. O jornal só publicou a resposta em maio de 1952 e não contou o que Frieda tinha pedido. Falta verificar o processo na Fazenda. O despacho não informa nem o domicílio nem o marido. Há outra
+2 CONC s mulheres chamadas Frieda Petry nas listas estaduais.
+1 SOUR @S486@
 0 @I42@ INDI
 1 NAME Elvino /Petry/
 1 SEX M
@@ -1486,6 +1505,9 @@
 1 SOUR @S1175@
 1 SOUR @S1554@
 1 NOTE O nome do ferreiro Leonardo Bracht, testemunha do óbito, volta a aparecer trinta anos depois no censo de Forromecco, na entrada 2.718. O censo não informa idade ou profissão. Pode ser um homônimo.
+1 NOTE Uma lista alemã registra em 1856 um Adam Petry de Schwarzen que pretendia seguir para Montenegro. O nome e a região chamam a atenção, mas o compilador o descreveu como comerciante católico. No óbito brasileiro, Ada
+2 CONC m era lavrador e evangélico. Não usar a data de 1856 para substituir a tradição de 1857. Falta o pedido original com esposa e filhos.
+1 SOUR @S489@
 0 @I61@ INDI
 1 NAME Maria Catharina /Junker/
 1 SEX F
@@ -2448,6 +2470,11 @@
 1 SOUR @S471@
 1 SOUR @S473@
 1 SOUR @S474@
+1 NOTE A pista que levava a Trento perdeu força. Para os mesmos prenomes e data de nascimento do suposto irmão de Eugenio, dois índices divergem sobre o sobrenome e a mãe. As certidões dos próprios filhos de Eugenio contin
+2 CONC uam sendo o melhor caminho para identificar os avós.
+1 SOUR @S498@
+1 SOUR @S468@
+1 SOUR @S469@
 0 @I104@ INDI
 1 NAME Rosa /Polito/
 1 NAME Rosa /Pollito/
@@ -3094,6 +3121,9 @@
 2 CONC es. Foi no casamento de João, em 1941, que o escrivão anotou o dia em que Magdalena tinha morrido, 1º de abril de 1934.
 1 SOUR @S472@
 1 SOUR @S473@
+1 NOTE Se a identificação dos passageiros do Scrivia se confirmar, os pais de Magdalena chegaram ao Brasil mais de cinco anos antes do nascimento dela. Uma pequena Maria já os acompanhava na viagem.
+1 SOUR @S490@
+1 SOUR @S485@
 0 @I138@ INDI
 1 NAME Felice /Dal Mas/
 1 NAME Felicio /Dal Mas/
@@ -3142,6 +3172,18 @@
 2 CONC asar com Vincenzo Dazzi em Monte Belo. A irmã Magdalena se casou com Luiz Dazzi em 1921.
 1 SOUR @S472@
 1 SOUR @S473@
+1 EVEN
+2 TYPE Passagem provável, vapor Scrivia
+2 DATE FROM 15 DEC 1883 TO 18 DEC 1883
+2 PLAC Ilha das Flores, RJ, Brasil
+2 SOUR @S485@
+2 SOUR @S490@
+1 NOTE Há uma pista para a travessia. Entre os passageiros do Scrivia, um lavrador chamado Felice, de 26 anos, aparece com Teresa e uma pequena Maria. Entraram na hospedaria da Ilha das Flores em 15 de dezembro de 1883 e s
+2 CONC aíram no dia 18 com destino a Porto Alegre. A idade de Felice combina com os 73 anos declarados quando morreu em 1930. Na folha 201, as ordens 6399 a 6401 vêm antes de Da Costa Giovanni e de outro Felice, de 68 anos
+2 CONC . O grupo de Francesco começa em 6404. A folha não nomeia os pais de Felice nem dá o sobrenome de solteira de Teresa. Os dois índices podem usar a mesma lista.
+1 SOUR @S485@
+1 SOUR @S490@
+1 SOUR @S491@
 0 @I139@ INDI
 1 NAME Teresa /Brancher/
 1 NAME Thereza /Branchez/
@@ -3189,6 +3231,17 @@
 2 CONC r com Vincenzo Dazzi em Monte Belo. A irmã Magdalena se casou com Luiz Dazzi em 1921.
 1 SOUR @S472@
 1 SOUR @S473@
+1 EVEN
+2 TYPE Passagem provável, vapor Scrivia
+2 DATE FROM 15 DEC 1883 TO 18 DEC 1883
+2 PLAC Ilha das Flores, RJ, Brasil
+2 SOUR @S485@
+2 SOUR @S490@
+1 NOTE Uma Teresa aparece logo abaixo de Felice na lista do Scrivia em dezembro de 1883. A idade parece ser 23 anos. Se for ela, teria nascido por volta de 1860, entre as duas estimativas bem diferentes que os filhos deixa
+2 CONC ram nos documentos brasileiros. Na folha 201, as ordens 6399 a 6401 vêm antes de Da Costa Giovanni e de outro Felice, de 68 anos. O grupo de Francesco começa em 6404. A folha não nomeia os pais de Felice nem dá o so
+2 CONC brenome de solteira de Teresa. Os dois índices podem usar a mesma lista.
+1 SOUR @S485@
+1 SOUR @S490@
 0 @I140@ INDI
 1 NAME Davina /Dazzi/
 1 SEX F
@@ -3361,6 +3414,10 @@
 1 SOUR @S358@
 1 NOTE Teresa nasceu na Itália, em 1811. Teresa e Angelo Dal Mas aparecem juntos na história de Angelo Dal Mas e Francesco Dal Mas. Teresa teria falecido em Monte Belo do Sul, em 9 de julho de 1905. Em 1930, o neto João deu ao cart
 2 CONC ório de Monte Belo o nome Thereza Cortina ao registrar a morte de Felix.
+1 NOTE O índice italiano da viagem de Felice inclui duas Teresas, a mulher e a mãe dele. Na folha da hospedaria só há uma Teresa junto da menina. Algumas linhas depois aparece outra pessoa de 68 anos, mas o nome escrito al
+2 CONC i parece ser Felice. A viagem de Teresa Cortina continua em aberto.
+1 SOUR @S490@
+1 SOUR @S485@
 0 @I150@ INDI
 1 NAME Antonio /Brancher/
 1 SEX M
@@ -3501,6 +3558,9 @@
 1 SOUR @S34@
 1 SOUR @S1574@
 1 SOUR @S1590@
+1 NOTE Em São Paulo, a matrícula 01193 do livro 16 permite localizar os oito viajantes do Fortunata R. À frente do grupo, o nome de Giovanni, de 42 anos. No fim, logo depois de Faustina, o de Luigi.
+1 SOUR @S492@
+1 SOUR @S252@
 0 @I203@ INDI
 1 NAME Catterina /Bertoglio/
 1 NAME Caterina /Bertoglio/
@@ -3533,6 +3593,9 @@
 1 SOUR @S1586@
 1 SOUR @S1590@
 1 SOUR @S55@
+1 NOTE A matrícula 01193 começa com Giovanni e Caterina e termina com o pequeno Luigi. Na folha de São Paulo ela tinha quarenta anos, e o filho Battista, treze.
+1 SOUR @S492@
+1 SOUR @S252@
 0 @I204@ INDI
 1 NAME Giuseppe /Anselmini/
 1 SEX M
@@ -3619,6 +3682,9 @@
 2 FILE Album/assinaturas/205.jpg
 3 FORM jpg
 3 TITL Assinatura no documento 55 de 1906
+1 NOTE Em 23 de dezembro de 1888, o nome de Battista ficou entre os de Giuseppe e Lucia na folha 184 da hospedaria. Era o quarto dos oito viajantes que o índice do Fortunata R. reúne com Giovanni.
+1 SOUR @S492@
+1 SOUR @S252@
 0 @I206@ INDI
 1 NAME Lucia /Anselmini/
 1 SEX F
@@ -3769,6 +3835,15 @@
 1 NOTE Lucia nasceu no Rio Grande do Sul por volta de 1882. O termo de Lucia cita Stefano e Catarina, os mesmos pais que aparecem no registro de Ângelo Malabarba. Como Lucia era mãe de Alfonso e Ângelo era pai de Paschoa, os documen
 2 CONC tos indicam que os noivos de 1932 eram primos em primeiro grau. Em 1932, quando Alfonso se casou, a família morava no nº 25 da Boa Vista. Os pais da noiva viviam no nº 23. Foi nessa mesma casa, no nº 25, que Lucia morreu à
 2 CONC s onze da noite de 13 de junho de 1934. O marido declarou o óbito e deu o nome dos oito filhos.
+1 EVEN
+2 TYPE Mapa da colônia, lote 24 Norte
+2 DATE 1884
+2 PLAC Linha Boa Vista, 1ª seção, colônia Conde d’Eu, Rio Grande do Sul, Brasil
+2 SOUR @S483@
+1 NOTE Seu nome fecha a lista da família 211 no mapa de 1884. A última marca da coluna de naturalidade repete a de Magdalena, brasileira. O endereço de infância era o lote 24 Norte da Boa Vista. O mapa agrupa seis pessoa
+2 CONC s e não dá idades. A identificação se apoia também no nome dos pais e na linha indicada nos documentos posteriores.
+1 SOUR @S483@
+1 SOUR @S484@
 0 @I212@ INDI
 1 NAME Angelo /Malabarba/
 1 SEX M
@@ -3810,6 +3885,11 @@
 2 FILE Album/assinaturas/212.jpg
 3 FORM jpg
 3 TITL Assinatura no documento 351 de 1910
+1 NOTE Em 1910, Angelo deu o lote 23 da primeira seção da Boa Vista como endereço ao registrar a filha Paschoa. Vinte e seis anos antes, o nome de seu pai já estava em metade do 23 Norte. O cartório omitiu o lado da linha
+2 CONC , o que impede ter certeza de que era o mesmo terreno.
+1 SOUR @S481@
+1 SOUR @S482@
+1 SOUR @S351@
 0 @I213@ INDI
 1 NAME Angelica /Ongaratto/
 1 NAME Angelica /Ongaratti/
@@ -3846,6 +3926,7 @@
 1 NAME Steffano Giovanni Battista /Malabarba/
 1 NAME Stefano /Malabarba/
 1 NAME Stefano Giovanni /Malabarba/
+1 NAME Estevão /Malabarba/
 1 SEX M
 1 BIRT
 2 DATE 26 DEC 1844
@@ -3881,6 +3962,26 @@
 2 CONC trou Paschoa, repetiu os nomes de seus próprios pais, Stefano e Catharina. O casamento de Angelo já dizia que Stefano havia morrido na Linha Boa Vista.
 1 SOUR @S475@
 1 SOUR @S479@
+1 EVEN
+2 TYPE Título provisório do lote 24 Norte
+2 DATE 8 FEB 1884
+2 PLAC Linha Boa Vista, 1ª seção, colônia Conde d’Eu, Rio Grande do Sul, Brasil
+2 SOUR @S483@
+2 SOUR @S484@
+1 EVEN
+2 TYPE Título provisório da metade do lote 23 Norte
+2 DATE 10 FEB 1884
+2 PLAC Linha Boa Vista, 1ª seção, colônia Conde d’Eu, Rio Grande do Sul, Brasil
+2 SOUR @S481@
+2 SOUR @S482@
+1 NOTE Na Boa Vista, ele aparece duas vezes no mapa de 1884. Para achar a família é preciso seguir uma anotação. Na metade do 23 Norte ele é Stefano. No 24 Norte, com Catharina e mais quatro pessoas, é Estevão. As duas áre
+2 CONC as juntas somam 71,76 hectares. No lote 24 Norte o título provisório tem data de 8 de fevereiro de 1884 e no meio lote 23 Norte, de 10 de fevereiro. A remissão escrita ao lote 24, o nome e a sequência ligam os doi
+2 CONC s lançamentos. O mapa não identifica pais na Itália nem prova a data da chegada.
+1 SOUR @S481@
+1 SOUR @S482@
+1 SOUR @S483@
+1 SOUR @S484@
+1 SOUR @S499@
 0 @I215@ INDI
 1 NAME Maria Catterina /Bertoni/
 1 NAME Catharina /Malabarba/
@@ -3915,6 +4016,16 @@
 2 CONC . Não há termo individual de óbito de Catharina entre estas peças.
 1 NOTE Quando Angelo se casou em Garibaldi, em julho de 1909, o escrivão fez questão de distinguir os pais dele. Stefano já havia falecido e Catharina vivia na Linha Boa Vista. No ano seguinte ela é a avó paterna de Pascoa Maria
 2 CONC . Em 1921, quando nasceu a neta Maria Catharina Anselmini, foi o sobrenome de solteira da avó, Bertoni, que entrou no livro. A mesma mulher aparece nos dois lados da família de Alfonso e Paschoa.
+1 EVEN
+2 TYPE Mapa da colônia, lote 24 Norte
+2 DATE 1884
+2 PLAC Linha Boa Vista, 1ª seção, colônia Conde d’Eu, Rio Grande do Sul, Brasil
+2 SOUR @S483@
+1 NOTE Em 1884, uma única coluna conta parte da viagem da família. No lote 24 Norte, o escrivão repetiu a naturalidade italiana de Estevão para Catharina, Giuseppe e Luiza. Ao chegar a Magdalena, passou a escrever “Brasile
+2 CONC iro”. Na linha de Lucia, repetiu a nova indicação.
+1 SOUR @S483@
+1 SOUR @S484@
+1 SOUR @S499@
 0 @I216@ INDI
 1 NAME Natale Giuseppe /Ongaratto/
 1 NAME José /Ongaratti/
@@ -4183,6 +4294,13 @@
 1 SOUR @S264@
 1 SOUR @S1588@
 1 SOUR @S1548@
+1 EVEN
+2 TYPE Mapa da colônia, lote 24 Norte
+2 DATE 1884
+2 PLAC Linha Boa Vista, 1ª seção, colônia Conde d’Eu, Rio Grande do Sul, Brasil
+2 SOUR @S483@
+1 NOTE No mapa de 1884, seu nome vem logo depois de Catharina, na parte da lista que ainda traz a Itália como terra natal. A família ocupava o 24 Norte da Boa Vista.
+1 SOUR @S483@
 0 @I230@ INDI
 1 NAME Maria Luigia /Malabarba/
 1 SEX F
@@ -4198,6 +4316,8 @@
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S1427@
 1 SOUR @S1548@
+1 NOTE No lote 24 Norte, em 1884, uma Luiza consta entre Giuseppe e Magdalena. O lugar na família e a origem italiana sugerem que seja Maria Luigia. A folha não registra a idade.
+1 SOUR @S483@
 0 @I231@ INDI
 1 NAME Maria Seconda /Malabarba/
 1 SEX F
@@ -4213,6 +4333,8 @@
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S1486@
 1 SOUR @S1548@
+1 NOTE Uma menina chamada Magdalena aparece junto de Lucia no mapa de 1884. A folha não dá idade nem outro prenome. Ainda falta descobrir se Maria Seconda aparece ali com outro nome ou se eram duas meninas.
+1 SOUR @S483@
 0 @I232@ INDI
 1 NAME Rosa /Malabarba/
 1 SEX F
@@ -5151,6 +5273,14 @@
 1 SOUR @S62@
 1 SOUR @S1480@
 1 SOUR @S1457@
+1 EVEN
+2 TYPE Possível secretário da Sociedade Alerta
+2 DATE 8 SEP 1951
+2 PLAC Lajeado Paulino, Concórdia, Rio Grande do Sul, Brasil
+2 SOUR @S487@
+1 NOTE Em setembro de 1951, um lavrador casado de nome Reinoldo Fahl era segundo secretário da Sociedade de Cantores Alerta em Lajeado Paulino, Concórdia. Os sócios pagavam dois cruzeiros por mês. Falta confirmar se er
+2 CONC a o irmão de Frida.
+1 SOUR @S487@
 0 @I340@ INDI
 1 NAME Willi /Fahl/
 1 SEX M
@@ -5182,6 +5312,13 @@
 1 SOUR @S62@
 1 SOUR @S1479@
 1 SOUR @S1457@
+1 EVEN
+2 TYPE Possível pedido à Junta Comercial
+2 DATE 23 NOV 1944
+2 PLAC Concórdia, Rio Grande do Sul, Brasil
+2 SOUR @S488@
+1 NOTE A ata da Junta Comercial de novembro de 1944 menciona um Friedhold Fahl, de Concórdia, entre os pedidos de registro de firma individual. A declaração original pode revelar a profissão e esclarecer a identidade.
+1 SOUR @S488@
 0 @I342@ INDI
 1 NAME Paulina Catharina Martha /Petry/
 1 SEX F
@@ -5681,6 +5818,14 @@
 1 NOTE Louise nasceu em Wolfersweiler, em 17 de agosto de 1814. A história de Louise passa por duas uniões. Os nomes que aparecem junto ao seu são Johann Peter Geiß e Jakob Braun. Entre os filhos estão Margaretha Geiß, Elisabet
 2 CONC h Jacobina Geiß e Louise Geiß. Uma pista de 1856 vem do anuário de St. Wendel. Ele cita Luise Geiß e Jakob Braun, de Thallichtenberg. O nome do casal e a terra natal de Jakob coincidem, mas faltam os nomes dos pais para conf
 2 CONC irmar a identificação.
+1 DEAT
+2 DATE 22 DEC 1864
+2 PLAC Igrejinha, Rio Grande do Sul, Brasil
+2 SOUR @S495@
+1 NOTE As datas de nascimento de dois filhos ajudam a seguir Louise até o Brasil. Jacob nasceu em agosto de 1852, e Louise, em janeiro de 1854. Os dois reaparecem na mesma família no índice do Palatinado, que situa a mort
+2 CONC e da mãe em Igrejinha em 22 de dezembro de 1864. O IPGV e a OGF indicam Christian Geiß e Luise Elisabeth como pais. Confirmar no batismo, sobretudo o sobrenome de solteira da mãe. A data e o local de morte são indic
+2 CONC ações do índice.
+1 SOUR @S495@
 0 @I413@ INDI
 1 NAME Jakob /Luder/
 1 SEX M
@@ -5893,6 +6038,14 @@
 1 NOTE Página impressa 135, imagem 69. A menção ao casal em 1856 não indica uma nova data de casamento nem informa quando chegaram ao Brasil.
 1 NOTE Jakob nasceu em Thallichtenberg, em 1823. Jakob se casou com Louise Elisabeth Geiß em Wolfersweiler, em 1851. Entre os filhos de Jakob estão Jacob Braun, Louise Braun e Katharina Philippine Braun. Uma pista de 1856 vem do anu
 2 CONC ário de St. Wendel. Ele cita Luise Geiß e Jakob Braun, de Thallichtenberg. O nome do casal e a terra natal de Jakob coincidem, mas faltam os nomes dos pais para confirmar a identificação.
+1 DEAT
+2 DATE 15 DEC 1902
+2 PLAC Areia, Taquara, Rio Grande do Sul, Brasil
+2 SOUR @S495@
+1 NOTE A base de emigração do Palatinado acompanha o casal até o Rio Grande do Sul. Além de Jacob e Louise, indica três crianças nascidas no Brasil, Maria, Johann e Peter. Para Jakob, há uma última pista em Areia, Taquara
+2 CONC , em 15 de dezembro de 1902. O índice dá variantes para o nascimento, 1823 ou 16 de junho de 1824. Indica Georg Braun e Philippine Ludwig como pais e uma provável irmã, Philippine, casada com Johann Wilhelm Trein. F
+2 CONC altam os registros brasileiros.
+1 SOUR @S495@
 0 @I430@ INDI
 1 NAME Jacob /Braun/
 1 SEX M
@@ -6485,16 +6638,21 @@
 2 DATE 21 DEC 1822
 2 PLAC Wolfersweiler, Nohfelden, Alemanha
 2 SOUR @S174@
-1 IMMI
-2 DATE 1854
-2 PLAC América do Norte
-2 SOUR @S174@
 1 FAMC @F29@
 1 FAMS @F411@
 1 NOTE Ocupação registrada na base de Oldenburg — ferreiro.
 1 NOTE A identificação vem da ficha I177891 da base de emigrantes de Oldenburg.
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S174@
+1 EVEN
+2 TYPE Emigração, destino em discussão
+2 DATE 1854
+2 SOUR @S174@
+2 SOUR @S496@
+1 NOTE O casamento de 6 de agosto de 1846 em Wolfersweiler deixou uma pista para seguir o casal em 1854. A base de Oldenburg aponta para a América do Norte. A do Palatinado indica Mundo Novo, no Rio Grande do Sul. Os pedid
+2 CONC os de emigração de Kusel podem ajudar a explicar a diferença. O IPGV atribui a Philippine o nascimento em 1º de setembro de 1827 e a morte em 24 de dezembro de 1909 em Mundo Novo. São pistas para procurar o casal
+2 CONC . O ano de nascimento diverge de 1826 em Oldenburg.
+1 SOUR @S496@
 0 @I475@ INDI
 1 NAME Philippine /Braun/
 1 SEX F
@@ -6507,6 +6665,15 @@
 1 NOTE A emigração com o marido para a América do Norte em 1854 é indicada como provável.
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S175@
+1 EVEN
+2 TYPE Emigração, destino em discussão
+2 DATE 1854
+2 SOUR @S174@
+2 SOUR @S496@
+1 NOTE O casamento de 6 de agosto de 1846 em Wolfersweiler deixou uma pista para seguir o casal em 1854. A base de Oldenburg aponta para a América do Norte. A do Palatinado indica Mundo Novo, no Rio Grande do Sul. Os pedid
+2 CONC os de emigração de Kusel podem ajudar a explicar a diferença. O IPGV atribui a Philippine o nascimento em 1º de setembro de 1827 e a morte em 24 de dezembro de 1909 em Mundo Novo. São pistas para procurar o casal
+2 CONC . O ano de nascimento diverge de 1826 em Oldenburg.
+1 SOUR @S496@
 0 @I476@ INDI
 1 NAME Criança sem prenome /Trein/
 1 SEX U
@@ -7397,6 +7564,10 @@
 1 SOUR @S269@
 1 SOUR @S270@
 1 SOUR @S1532@
+1 NOTE Uma folha da Ilha das Flores põe esse primeiro ano em dúvida. Uma Maria que parece ter apenas alguns meses já acompanhava um Felice e uma Teresa em dezembro de 1883. É preciso localizar o nascimento da menina para s
+2 CONC aber se era ela. Manter 1884 como dado de perfil a conferir. Buscar o casamento dos pais e os nascimentos anteriores à viagem nos livros civis de Trichiana.
+1 SOUR @S485@
+1 SOUR @S490@
 0 @I621@ INDI
 1 NAME Francisco /Dal Mas/
 1 SEX M
@@ -7528,6 +7699,10 @@
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S269@
 1 SOUR @S1508@
+1 NOTE Também viajou no Scrivia um Francesco com Maddalena e cinco crianças. O índice de Trichiana aponta 1841 para aquele viajante. O ano difere do atribuído ao irmão de Felice, e a proximidade dos nomes na lista não prov
+2 CONC a parentesco.
+1 SOUR @S490@
+1 SOUR @S485@
 0 @I630@ INDI
 1 NAME Walter Teodoro /Falk/
 1 NAME Walter Theodoro /Falk/
@@ -7692,6 +7867,10 @@
 2 CONC ivo “Idem” remete à maioridade da primeira linha. O ato foi assinado em 25 de julho e publicado em 14 de agosto.
 1 SOUR @S476@
 1 SOUR @S477@
+1 NOTE O estatuto previa ainda que o grupo estivesse presente em nascimentos, casamentos e funerais das famílias associadas. Em Lajeado Paulino havia outra sociedade, a Alerta, com um Reinoldo Fahl na diretoria em 1951. Al
+2 CONC egria e Alerta eram associações diferentes. Os estatutos não registram encontros entre elas nem permitem identificar o secretário de Lajeado Paulino como parente.
+1 SOUR @S301@
+1 SOUR @S487@
 0 @I631@ INDI
 1 NAME Hilda /Klitzke/
 1 NAME Hilda /Falk/
@@ -8751,6 +8930,9 @@
 2 FILE Album/assinaturas/914.jpg
 3 FORM jpg
 3 TITL Assinatura no documento 427 de 1905
+1 NOTE Uma árvore alemã dá 22 de novembro de 1879 como seu aniversário. Por essa conta, aquele menino no colo da mãe tinha quase oito meses quando ela escreveu a carta. A ficha 1432249566 reúne o casal, os dois pais e os s
+2 CONC eis filhos. O talão brasileiro diverge quanto ao nascimento. Manter o ano aproximado até conferir o batismo.
+1 SOUR @S494@
 0 @I915@ INDI
 1 NAME Bertha /Gross/
 1 NAME Bertha Gross /Falk/
@@ -9308,6 +9490,10 @@
 2 FILE Album/retratos/919.jpg
 3 FORM jpg
 3 TITL Retrato de Johanna Friederike Hahl
+1 NOTE O livro de famílias de Münchingen dá a pista para abrir o batismo certo. É o nº 53 de 1845, com os mesmos dia e lugar da certidão de casamento em Santa Cruz. Ali os dois nomes que os descendentes davam à mãe de Joha
+2 CONC nna aparecem juntos, Anna Barbara. O índice local indica julho de 1869 para a emigração. A carta a bordo situa a travessia no fim de 1870, data mantida para a viagem. A imagem do batismo ainda não foi revista.
+1 SOUR @S493@
+1 SOUR @S494@
 0 @I920@ INDI
 1 NAME Henrique /Grohs/
 1 NAME Heinrich /Gross/
@@ -9817,6 +10003,7 @@
 0 @I933@ INDI
 1 NAME Johannes Michael /Hahl/
 1 NAME Michael /Hahl/
+1 NAME Johann Michael /Hahl/
 1 SEX M
 1 BIRT
 2 DATE 1807
@@ -9830,7 +10017,9 @@
 2 PLAC Sankt Veit, Baviera, Alemanha
 2 SOUR @S391@
 1 DEAT
-2 DATE 1884
+2 DATE 3 MAY 1884
+2 PLAC Gern, Baviera, Alemanha
+2 SOUR @S493@
 2 SOUR @S391@
 1 BURI
 2 PLAC Gern, Eggenfelden, Baviera, Alemanha
@@ -9842,7 +10031,19 @@
 1 NOTE Na carta 13, de agosto de 1881, Johanna diz que o pai já passou dos 73 anos. Isso combina com o ano de 1807 do relato familiar. A carta 9 mostra Johanna imaginando como o pai gostaria de plantar na Colônia Ferraz.
 1 NOTE Michael tinha uma propriedade em Münchingen. Quando Johanna tinha cerca de oito anos, a família se mudou para Sankt Veit, na Baviera. Nas lembranças da família ficou até o caminho para chegar à sepultura dele em Gern, cruz
 2 CONC ando o rio Rott. Fritz Hahl Jr. guardava como lembrança os grandes botões de prata do casaco de domingo.
+1 EVEN
+2 TYPE Nascimento segundo o índice de Münchingen
+2 DATE 16 APR 1808
+2 PLAC Münchingen, Württemberg, Alemanha
+2 SOUR @S493@
+1 NOTE O índice da vila o chama de Johann Michael e situa a morte em Gern em 3 de maio de 1884. No nascimento, há um ano de diferença entre o relato familiar, 1807, e o índice, 16 de abril de 1808. O livro de famílias indi
+2 CONC ca Johann Michael Hahl e Maria Catharina Schmalzriedt como pais. No GEDBAS, Johann Georg Hahl e Anna Barbara Küchle. Falta a imagem do batismo. A carta de 1881 é compatível também com 1808.
+1 SOUR @S493@
+1 SOUR @S494@
 0 @I934@ INDI
+1 NAME Anna Barbara /Müller/
+2 SOUR @S493@
+2 SOUR @S494@
 1 NAME Anna /Müller/
 1 NAME Barbara /Müller/
 1 SEX F
@@ -9862,6 +10063,21 @@
 1 NOTE Em 385, páginas 9 e 22, os dois documentos divergem. É preciso o batismo de Johanna e a união dos pais para decidir se são prenomes da mesma mulher. Os pais atribuídos a Michael no leque também aguardam verificação.
 1 NOTE Em março de 1871, Heinrich escreveu aos pais de Johanna contando como encontrou a noiva em Rio Pardo. No fim da carta, pediu notícias da saúde da mãe dela. A certidão da igreja de Santa Cruz chama essa mãe de Anna, da fam
 2 CONC ília Müller. No desenho do neto Rodolfo, o prenome é Barbara. Nas contas e pérolas que a mãe lhe deu, Johanna encontrou um presente de Natal em pleno oceano. Com as contas de granada fez uma corrente para o relógio.
+1 BIRT
+2 DATE 15 JAN 1810
+2 PLAC Münchingen, Württemberg, Alemanha
+2 SOUR @S493@
+2 SOUR @S494@
+1 CONF
+2 DATE 27 APR 1824
+2 PLAC Münchingen, Württemberg, Alemanha
+2 SOUR @S493@
+1 FAMC @F903@
+1 NOTE Uma pista em Münchingen ajuda a entender os dois nomes. Na família da menina nascida na mesma data de Johanna, a mãe é Anna Barbara Müller, filha de Johann Jacob e Catharina. O índice local situa o nascimento dela e
+2 CONC m 15 de janeiro de 1810 e o casamento com Michael em 1832. A confirmação em Münchingen consta em 27 de abril de 1824. O casamento consta em 10 de julho de 1832, mas uma nota do marido menciona também 17 de outubro
+2 CONC . O GEDBAS informa morte em 21 de agosto de 1873 em Heilsberg, Ermsland. A carta de 1881 só confirma que já havia falecido. Conferir o assento e o lugar.
+1 SOUR @S493@
+1 SOUR @S494@
 0 @I935@ INDI
 1 NAME Anna Maria /Falk/
 1 SEX F
@@ -10884,6 +11100,8 @@
 1 FAMS @F610@
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S710@
+1 NOTE Uma árvore alemã acrescenta um ofício à história de Johannes. Ele teria sido mestre sapateiro. A data de morte coincide, 1º de junho de 1786, mas os lugares divergem entre Gimbweiler e Wolfersweiler.
+1 SOUR @S497@
 0 @I711@ INDI
 1 NAME Anna Barbara /Göltzer/
 1 SEX F
@@ -13420,6 +13638,40 @@
 1 NOTE O talão lista os filhos pelo prenome. Grafia, sobrenome e identificação individual foram confrontados com o perfil familiar e precisam de confirmação por registro próprio. A cidade do óbito é a do pai.
 1 SOUR @S474@
 1 SOUR @S480@
+0 @I1004@ INDI
+1 NAME Johann Jacob /Müller/
+1 SEX M
+1 BIRT
+2 DATE 21 JAN 1768
+2 PLAC Münchingen, Württemberg, Alemanha
+2 SOUR @S493@
+1 DEAT
+2 DATE 15 MAR 1844
+2 PLAC Münchingen, Württemberg, Alemanha
+2 SOUR @S493@
+1 FAMS @F903@
+1 NOTE A família de Münchingen usou o nome Johann Jacob em duas gerações. Quando Anna Barbara nasceu em 1810, o casal já tinha um filho com o nome do pai, nascido em 1792. O índice dá a Johann Jacob, o pai, as datas de 2
+2 CONC 1 de janeiro de 1768 e 15 de março de 1844. Morreu cerca de um ano e meio antes do nascimento da neta Johanna.
+1 NOTE Ascendência provável de Anna Barbara. A indicação do casal coincide em duas bases que podem compartilhar fontes. Falta conferir o batismo nº 4 de 1810 e os registros próprios.
+1 SOUR @S493@
+1 SOUR @S494@
+0 @I1005@ INDI
+1 NAME Catharina /Bäßler/
+1 SEX F
+1 BIRT
+2 DATE 17 FEB 1769
+2 PLAC Münchingen, Württemberg, Alemanha
+2 SOUR @S493@
+1 DEAT
+2 DATE 30 JUN 1838
+2 PLAC Münchingen, Württemberg, Alemanha
+2 SOUR @S493@
+1 FAMS @F903@
+1 NOTE Em Münchingen, Catharina tinha quarenta anos quando nasceu Anna Barbara, em janeiro de 1810. Nos registros das filhas, o prenome da mãe reaparece ora com C, ora com K. Uma delas, Christina Catharina, aparece mais ta
+2 CONC rde em Leonberg. O índice situa a vida de Catharina Bäßler entre 17 de fevereiro de 1769 e 30 de junho de 1838.
+1 NOTE Ascendência provável de Anna Barbara. A indicação do casal coincide em duas bases que podem compartilhar fontes. Falta conferir o batismo nº 4 de 1810 e os registros próprios.
+1 SOUR @S493@
+1 SOUR @S494@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -14899,6 +15151,12 @@
 1 CHIL @I919@
 1 NOTE Filiação na certidão, página 9. Conferir a divergência de prenome da mãe na página 22.
 1 SOUR @S385@
+1 MARR
+2 DATE 10 JUL 1832
+2 PLAC Münchingen, Württemberg, Alemanha
+2 SOUR @S493@
+2 SOUR @S494@
+1 NOTE Data do índice de casamentos. Uma nota do pai menciona ainda 17 de outubro. Conferir o termo 4 de 1832.
 0 @F885@ FAM
 1 WIFE @I935@
 1 CHIL @I931@
@@ -16292,6 +16550,116 @@
 2 PLAC Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
 2 SOUR @S470@
 2 SOUR @S471@
+0 @F903@ FAM
+1 HUSB @I1004@
+1 WIFE @I1005@
+1 CHIL @I934@
+1 NOTE Casal provável, conforme o índice de Münchingen e o GEDBAS. Conferir a filiação com o livro de batismos.
+1 SOUR @S493@
+1 SOUR @S494@
+0 @S481@ SOUR
+1 TITL Stefano Malabarba · metade do lote 23 Norte
+1 NOTE Acervo — Album/documentos.html#s481
+1 NOTE Folha 31, lado esquerdo. A linha 1006 dá apenas o nome do proprietário. O restante da história está nas colunas da direita. Mapa estatístico da colônia Conde d’Eu, 1ª seção da Linha Boa Vista. FamilySearch, Garibald
+2 CONC i, DGS 004431806, imagem 66 de 206, 3:1:S3HT-65L9-FD5. Recortes com contraste realçado.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S482@ SOUR
+1 TITL Do lote 23 ao 24 · a anotação na margem
+1 NOTE Acervo — Album/documentos.html#s482
+1 NOTE Folha 31, lado direito. A observação da família 208 remete ao lote 24 Norte. O título provisório de 10 de fevereiro de 1884 é posterior ao do lote 24. Mapa estatístico da colônia Conde d’Eu, 1ª seção da Linha Boa Vi
+2 CONC sta. FamilySearch, Garibaldi, DGS 004431806, imagem 67 de 206, 3:1:S3HT-65L9-NS5. Recortes com contraste realçado.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S483@ SOUR
+1 TITL Os seis Malabarba na Linha Boa Vista
+1 NOTE Acervo — Album/documentos.html#s483
+1 NOTE Folha 32, lado esquerdo. Família 211, lote 24 Norte. A coluna de naturalidade muda na linha de Magdalena. O sinal seguinte repete a indicação para Lucia. Não há coluna de parentesco. Mapa estatístico da colônia Cond
+2 CONC e d’Eu, 1ª seção da Linha Boa Vista. FamilySearch, Garibaldi, DGS 004431806, imagem 68 de 206, 3:1:S3HT-65L9-FFT. Recortes com contraste realçado.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S484@ SOUR
+1 TITL O título provisório de 8 de fevereiro de 1884
+1 NOTE Acervo — Album/documentos.html#s484
+1 NOTE Folha 32, lado direito. O campo do título definitivo ficou vazio. O total parece ser 705.520 réis, mas as parcelas lidas somam 708.520. A coluna de débito existente está em branco. Mapa estatístico da colônia Cond
+2 CONC e d’Eu, 1ª seção da Linha Boa Vista. FamilySearch, Garibaldi, DGS 004431806, imagem 69 de 206, 3:1:S3HT-65L9-FVL. Recortes com contraste realçado.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S485@ SOUR
+1 TITL O Scrivia na Ilha das Flores · dezembro de 1883
+1 NOTE Acervo — Album/documentos.html#s485
+1 NOTE Arquivo Nacional, BR RJANRIO OB.0.EPE, HIF.9, folha 201, imagem 204 de 204. Folha dupla integral, ordens 6399 a 6430, extraída sem cortes do livro 9. O volume completo foi preservado no arquivo local de pesquisa
+2 CONC . A abreviatura 10bro indica dezembro. A cópia da folha mantém o contraste original.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S486@ SOUR
+1 TITL Frieda Fahl Petry · o requerimento 6.386
+1 NOTE Acervo — Album/documentos.html#s486
+1 NOTE O despacho de 23 de outubro de 1950 foi publicado em 14 de maio de 1952. O nome completo sugere Frida. Faltam domicílio e filiação para confirmar. APESC, Diário Oficial de Santa Catarina, nº 4656, p. 2.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S487@ SOUR
+1 TITL Reinoldo Fahl · Sociedade de Cantores Alerta
+1 NOTE Acervo — Album/documentos.html#s487
+1 NOTE Os estatutos de 8 de setembro de 1951 foram publicados em 6 de novembro. O segundo secretário era casado e lavrador. A localidade é Lajeado Paulino, Concórdia. Falta confirmar a identidade. APESC, Diário Oficial d
+2 CONC e Santa Catarina, nº 4534, p. 4.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S488@ SOUR
+1 TITL Friedhold Fahl · a Junta Comercial
+1 NOTE Acervo — Album/documentos.html#s488
+1 NOTE Ata de 23 de novembro de 1944, publicada em 19 de janeiro de 1945. Dois requerentes consecutivos são de Concórdia. A notícia permite procurar a declaração de firma individual, sem identificar os pais. APESC, Diári
+2 CONC o Oficial de Santa Catarina, nº 2905, p. 2.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S489@ SOUR
+1 TITL Um Adam Petry de Schwarzen · 1856
+1 NOTE Acervo — Album/documentos.html#s489
+1 NOTE WGfF, Koblenz, lista de emigrantes de Simmern para o Brasil, parte II. A data e o lugar se aproximam da tradição familiar. Religião e ofício recomendam cautela. A lista é uma compilação.
+1 PUBL Consulta em 24 de dezembro de 2026.
+0 @S490@ SOUR
+1 TITL Os dois grupos Dal Mas no Scrivia
+1 NOTE Acervo — Album/referencias.html#s490
+1 NOTE Centro Studi Aletheia, fichas 3389 e 3381. O índice italiano indica Felice, de 1856, a esposa Teresa, a mãe Teresa e a filha Maria. Para Francesco, de Trichiana, indica Maddalena Brancher e cinco filhos. A ficha d
+2 CONC e Felice não informa a comuna nem os sobrenomes das mulheres. A compilação brasileira Nostro Nonno, Scrivia de 15 e 18 de dezembro de 1883, inclui variantes do nome. Os índices podem depender da mesma lista. Compar
+2 CONC e a folha 201, documento 485.
+0 @S491@ SOUR
+1 TITL Como procurar Tortal antes de 1868
+1 NOTE Acervo — Album/referencias.html#s491
+1 NOTE Paróquia de Sant’Antonio Tortal, história da paróquia. A capela de Trichiana tornou-se curazia em 1868 e paróquia em 1938. Para um batismo de 1856 ou 1857, começar pela antiga matriz de Trichiana, diocese de Vittori
+2 CONC o Veneto. SIUSA, fundo de registro civil de Trichiana, número 65924, a partir de 1871.
+0 @S492@ SOUR
+1 TITL O Fortunata e a família 01193
+1 NOTE Acervo — Album/referencias.html#s492
+1 NOTE Museu da Imigração de São Paulo, matrícula de Giovanni Anselmini, 42 anos, livro 016, família 01193, chegada de 23 de dezembro de 1888. A lista de Nostro Nonno para o Fortunata R. de 23 e 26 de dezembro relaciona oi
+2 CONC to viajantes na mesma sequência da folha 184, ordens 149474 a 149481. O grupo termina em Luigi. Consulte a imagem no documento 252.
+0 @S493@ SOUR
+1 TITL Münchingen · os dois nomes da mãe de Johanna
+1 NOTE Acervo — Album/referencias.html#s493
+1 NOTE Joachim Glauner, Ortsfamilienbuch Münchingen, I17565, I11744 e I12708. Batismos no volume 6, nº 53 de 1845, e no volume 5, nº 4 de 1810 e nº 15 de 1808. Casamentos, volume 10, nº 4 de 1832. A ficha de Anna Barbara t
+2 CONC ambém lista seus pais, I4223 e I4239. Os vínculos são prováveis. O catálogo da segunda via de 1837–1868 remete ao Landesarchiv Baden-Württemberg, StAS Wü 110 T 1 nº 1922 (1). As imagens dos assentos ainda precisam s
+2 CONC er conferidas.
+0 @S494@ SOUR
+1 TITL Müller, Hahl e Falk no GEDBAS
+1 NOTE Acervo — Album/referencias.html#s494
+1 NOTE Fichas 1432230464, 1432230463, 1432242334 e 1432249566. Árvore colaborativa. As entradas de Anna Barbara e Johanna convergem com as de Münchingen e com a família brasileira. Os pais atribuídos a Michael divergem ent
+2 CONC re as duas bases. A data e o lugar da morte de Anna Barbara ainda precisam de fonte primária.
+0 @S495@ SOUR
+1 TITL Wolfersweiler e Igrejinha · Geiß e Braun
+1 NOTE Acervo — Album/referencias.html#s495
+1 NOTE Instituto de História e Cultura do Palatinado, base de migração IPGV, fichas 22273, 22274 e 175125 a 175133. Citam Wolf e informação de Heinz Schmidt a Roland Paul de 19 de novembro de 2009. Oldenburg, OGF I166556
+2 CONC . Em Wolfersweiler, batismo nº 21 de 1814, p. 68, imagem 37. O casamento atribuído aos pais é o nº 2 de 1807, p. 214, imagem 96. Índices, sem confronto com os livros nesta pesquisa.
+0 @S496@ SOUR
+1 TITL Trein e Braun · dois destinos em 1854
+1 NOTE Acervo — Album/referencias.html#s496
+1 NOTE IPGV, fichas 175136 e 175137, com remissão aos pedidos de emigração de Kusel, AL-KUS. Oldenburg, OGF I177891 e I177892. A data do casamento coincide. Brasil e América do Norte aparecem como destinos incompatíveis
+2 CONC . O pedido de emigração e os assentos de Mundo Novo ainda precisam ser localizados.
+0 @S497@ SOUR
+1 TITL Johannes Wentz · o ofício em Gimbweiler
+1 NOTE Acervo — Album/referencias.html#s497
+1 NOTE GEDBAS 1253677622. A árvore de pesquisa registra um mestre sapateiro. Convergem nascimento, casamento e óbito nas datas, com variações de grafia nos nomes. A localidade do óbito difere e precisa do livro paroquial.
+0 @S498@ SOUR
+1 TITL Trento · dois índices para o dia 4 de dezembro de 1858
+1 NOTE Acervo — Album/referencias.html#s498
+1 NOTE O índice do FamilySearch X7ZR-H96Q traz Dazzo e Zweig. A busca por data em Nati in Trentino, Província e Diocese de Trento, leva a outro sobrenome e outra mãe para os mesmos três prenomes. Conferir a imagem origina
+2 CONC l de Santi Pietro e Paolo antes de atribuir qualquer parentesco.
+0 @S499@ SOUR
+1 TITL Guia do mapa da colônia Conde d’Eu
+1 NOTE Acervo — Album/referencias.html#s499
+1 NOTE Nostro Nonno, índice de população e lotes de 1884, entradas 66 e 68. Os números permitem abrir as imagens do filme, não são os lotes. As colunas da direita, imagens 67 e 69, esclarecem as datas e a remissão entre pr
+2 CONC opriedades. A leitura dos nomes no álbum segue o manuscrito.
 0 @S468@ SOUR
 1 TITL Elisabetta Dazzi · nascimento em 1890
 1 NOTE Acervo — Album/documentos.html#s468
