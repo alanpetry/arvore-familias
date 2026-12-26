@@ -19,7 +19,7 @@ Data da Entrada (Anno, Mez, Dia) | Nome do Navio | N.º de Ordem | Nomes | Idade
 
 6400 | 〃 Teresa | 23 | 〃
 6401 | 〃 Maria | [3 mezes?] |
-6402 | Da Costa Giovanni | 42 | C
+6402 | Da Costa Giovanni | [72?] | C
 6403 | Dalmas[o?] Felice | 68 | V
 6404 | Dalmas[o?] Francesco | 43 | C
 6405 | 〃 Maddalena | 36 | 〃
