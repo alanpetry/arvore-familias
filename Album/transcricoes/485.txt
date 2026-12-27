@@ -12,7 +12,7 @@ Registro da entrada dos Immigrantes
 
 Data da Entrada (Anno, Mez, Dia) | Nome do Navio | N.º de Ordem | Nomes | Idade | Estado [três colunas] | Nacionalidade | Profissão | Destino | Data da Sahida [ano, mês, dia] | Observações
 
-[À esquerda da primeira linha] [Cruzeiro?]
+[À esquerda da primeira linha] [Genova?]
 1883 | [10bro] | 15 | Scrivia | 6399 | Dalmas[o?] Felice | 26 | C | Italiano | lavrador | Porto Alegre | 1883 | 10bro | 18 |
 
 [Daqui ao fim, as colunas de entrada, navio, nacionalidade, profissão, destino e saída trazem sinais de repetição, alguns muito fracos. As observações estão vazias, salvo a marca indicada abaixo. 〃 marca repetição no nome de família ou no estado. Campo sem texto indica branco.]
@@ -49,5 +49,7 @@ Data da Entrada (Anno, Mez, Dia) | Nome do Navio | N.º de Ordem | Nomes | Idade
 6429 | 〃 Giuseppe | 4 | 〃
 6430 | 〃 Pietro | [2 ½?] |
 
-[À direita, na altura do nº 6428] [ES?] – 0251
+[À direita, na altura do nº 6428] [FT?] – 0251
 [Marcas de perfuração na margem inferior. Não há assinatura nesta folha.]
+
+[Nota de pesquisa] Nas três folhas seguintes, a margem acompanha a troca do Scrivia pelo Minho. A comparação favorece a leitura Genova.
