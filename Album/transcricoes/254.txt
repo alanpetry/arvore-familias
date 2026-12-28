@@ -5384,281 +5384,137 @@ Estrada  Geral
 
 Página 71
 
-RECENSEAMENTO  REALIZADO  EM  1  DE  SETEMBRO  DE  1920
-69
+RECENSEAMENTO REALIZADO EM 1 DE SETEMBRO DE 1920             69
+
 Garibaldi
-PROPRIETÁRIOS
-NOME  DO  ESTABELECIMENTO
-(ou  da  localidade)
-842
-843
-844
-845
-846
-847
-848
-849
-850
-851
-852
-853
-854
-855
-856
-857
-858
-859
-860
-861
-862
-863
-864
-865
-866
-867
-868
-869
-870
-871
-872
-873
-874
-875
-876
-877
-878
-879
-880
-881
-882
-883
-884
-885
-^86
-887
-890
-891
-892
-893
-894
-895
-896
-897
-António   Mosselin
-Jorge  Zonatta
-João  Maria  Merlini ....
-José  Baseggio
-João  Kracheleche ....;.
-Fernando  Kracheleche . .
-Elisabetta  Scaratti. . . .
-Ferdinando  Benedugi. . ,
-ApoUonio  Riva
-Angelo  Canduro
-António  Pedrucci
-Ubaldo  Stefani.
-Angelo  Chiapinetto
-Stefano  Mosselini
-Nazzareno  Gazeiam ....
-Hilário  Pedrucci
-Maria  Piacentini  e  filho
-Guilherme  Tenedini ....
-Angela  Pedrucci
-Emilia  Bonazzina
-Jacob  Pedrucci.
-António  Canduro
-Domingos   Ungaratto. .
-Primo  Fazzioni
-António  Merzoni
-»  »       
-Benedicto  Canduro
-Angelo  Graciani
-Luiz  Pagliarini
-Emilio  Zignani
-Angelo  Zignani . .'
-João  Mosselini
-Paulo  Zarpelon
-Ricardo  Possebon
-Angelo  Zarpelon
-Angelo  Zanon
-Bernardo  Giundani
-José  Malabarba
-Francisco Vesentini. . . .
-José  Ungaratto ,
-Alfredo Giundani
-José Giacomelli
-Miguel  Mosena
-Santo  Pagliarini
-Matheus  Zarpelon
-João  Malabarba
-João  Barbieri
-Angela  Malabarba
-Baptista  Anselmini
-Joanna  Parmagnani . . . .
-Angelo  Mosselini
-Thereza  Giacomelli ....
-Pedro  Merlini
-João  Bianchet
-António  Maury
-Angelo  Ferrari
-Angelo  Bergonzi
-Bôa  Vista
-Estrada  Geral
-Bôa  Vista
-»         »
-Azevedo  Castro
-Bôa  Vista
-Estrada  Geral
-Bôa  Vista
-»         »
-»         »
+
+    PROPRIETARIOS                  NOME DO ESTABELECIMENTO
+                                      (ou da localidade)
+
+842 Antonio Mosselin               Bôa Vista
+843 Jorge Zonatta                  Estrada Geral
+844 João Maria Merlini             Bôa Vista
+845 José Baseggio                  »     »
+846 João Kracheleche               Azevedo Castro
+847 Fernando Kracheleche           »     »
+848 Elisabetta Scaratti            Bôa Vista
+849 Ferdinando Benedugi            »     »
+850 Apollonio Riva                 »     »
+851 Angelo Canduro                 »     »
+852 Antonio Pedrucci               »     »
+853 Ubaldo Stefani                 Estrada Geral
+854 Angelo Chiapinetto             Bôa Vista
+855 Stefano Mosselini              »     »
+856 Nazzareno Gazelani             »     »
+857 Hilario Pedrucci               »     »
+858 Maria Piacentini e filho       »     »
+859 Guilherme Tenedini             »     »
+860 Angela Pedrucci                »     »
+861 Emilia Bonazzina               »     »
+862 Jacob Pedrucci                 »     »
+863 Antonio Canduro                »     »
+864 Domingos Ungaratto             »     »
+865 Primo Fazzioni                 »     »
+866 Antonio Merzoni                »     »
+867 »     »                        »     »
+868 Benedicto Canduro              »     »
+869 Angelo Graciani                »     »
+870 Luiz Pagliarini                »     »
+871 Emilio Zignani                 »     »
+872 Angelo Zignani                 »     »
+873 João Mosselini                 »     »
+874 Paulo Zarpelon                 »     »
+875 Ricardo Possebon               »     »
+876 Angelo Zarpelon                »     »
+877 Angelo Zanon                   »     »
+878 Bernardo Giundani              »     »
+879 José Malabarba                 »     »
+880 Francisco Vesentini            »     »
+881 José Ungaratto                 »     »
+882 Alfredo Giundani               »     »
+883 José Giacomelli                »     »
+884 Miguel Mosena                  »     »
+885 Santo Pagliarini               »     »
+886 Matheus Zarpelon               »     »
+887 João Malabarba                 »     »
+888 João Barbieri                  »     »
+889 Angela Malabarba               »     »
+890 Baptista Anselmini             »     »
+891 Joanna Parmagnani              »     »
+892 Angelo Mosselini               »     »
+893 Thereza Giacomelli             »     »
+894 Pedro Merlini                  »     »
+895 João Bianchet                  »     »
+896 Antonio Maury                  »     »
+897 Angelo Ferrari                 »     »
+898 Angelo Bergonzi                »     »
 
 Página 72
 
-70
-DIRECTORIA  GERAL  DE  ESTATÍSTICA
+70                       DIRECTORIA GERAL DE ESTATISTICA
+
 Garibaldi
-PROPRIETÁRIOS
-NOME   DO  ESTABELECIMENTO
-(ou  da  localidade)
-899
-900
-901
-902
-903
-904
-905
-906
-907
-908
-909
-910
-911
-912
-913
-914
-915
-916
-917
-918
-919
-920
-921
-922
-923
-924
-925
-926
-927
-928
-929
-930
-931
-932
-933
-934
-935
-936
-937
-938
-939
-940
-941
-942
-943
-944
-945
-946
-947
-948
-949
-950
-951
-952
-953
-954
-955
-Francisco  Riedi
-César  Cazelani
-Luiz  Bergonzi
-André  Pagliarini
-João  Constantini
-Rosa  Bizolotti
-Pedro  Belleboni
-Angelo  Pagliarini
-João  Sbaghen
-Carlos  Canova
-Baptista  Corbellini
-Corado  Fraporte
-Jorge  Manfroi
-Domingos  Casagrande. .
-João  Mosselini
-Nazzareno  Cerati
-Angelo  Vicentini
-Frederico  Vicentini
-BortoUo  Rebonatto
-Luiz  Toldo
-Francisco  Disegna
-Elyseu  Bortotto
-Belilde  Ongaratto
-Luiz  Ongaratto
-Felippe  Zanon
-Andréa  Zili
-Ernesto  Valandra
-Henrique  Salvi
-Luiz  Salvi
-Gaspar  Mosselini
-Pellegrino  Pezzuol
-Luiz  Parmagnani
-António  Mosselini
-Nicola  Dalmina
-João  Cendron
-José  Bonatto
-José  Bertin
-Segismundo  Moschetta.
-José  Rossi
-Angelo  Bertin
-Angelo  Rossi
-Luiz  Galina
-Bôa  Vista
-Garibaldi  Velho
-São  Jorge
-Figueira  de  MeUo
-Colónia
-Bôa  Vista
-»         »
-Estrada  Geral
-Bôa  Vista
-:»  »
-Estrada  i
-Pedro  Tauffer
-Benjamin  Cichebero.
-João  Balbinot
-António  Calcagnotto.
-João  Calcagnotto ....
-Natale  Cichebero. . . .
-Luiz  Boria
-Angelo  Spessatto
-António  Pontin
-Francisco  Giaruschi . .
-Fioravanti  Baldasso.
-Pedro  Fontana
-Aurélio  Cichebero . . . .
-Abel  Cecanet
-Geral
-»  »
-Azevedo  Castro
-Estrada
-Azevedo
-Geral
-Castro
-Estrada
-Azevedo
-Estrada
-Azevedo
-Geral
-Castro
-Geral
-Castro
+
+    PROPRIETARIOS                  NOME DO ESTABELECIMENTO
+                                      (ou da localidade)
+
+899 Francisco Riedi                Bôa Vista
+900 Cesar Cazelani                 »     »
+901 Luiz Bergonzi                  »     »
+902 André Pagliarini               »     »
+903 João Constantini               »     »
+904 Rosa Bizolotti                 »     »
+905 Pedro Belleboni                »     »
+906 Angelo Pagliarini              »     »
+907 João Sbaghen                   »     »
+908 Carlos Canova                  Garibaldi Velho
+909 Baptista Corbellini            São Jorge
+910 Corado Fraporte                Figueira de Mello
+911 Jorge Manfroi                  Colonia
+912 Domingos Casagrande            —
+913 João Mosselini                 Bôa Vista
+914 Nazzareno Cerati               »     »
+915 Angelo Vicentini               »     »
+916 Frederico Vicentini            »     »
+917 Bortollo Rebonatto             »     »
+918 Luiz Toldo                     »     »
+919 Francisco Disegna              »     »
+920 Elyseu Bortotto                »     »
+921 Belilde Ongaratto              »     »
+922 Luiz Ongaratto                 »     »
+923 Felippe Zanon                  »     »
+924 Andréa Zili                    »     »
+925 Ernesto Valandra               »     »
+926 Henrique Salvi                 »     »
+927 Luiz Salvi                     »     »
+928 Gaspar Mosselini               »     »
+929 Pellegrino Pezzuol             »     »
+930 Luiz Parmagnani                »     »
+931 Antonio Mosselini              »     »
+932 Nicola Dalmina                 Estrada Geral
+933 João Cendron                   Bôa Vista
+934 José Bonatto                   »     »
+935 José Bertin                    »     »
+936 Segismundo Moschetta           »     »
+937 José Rossi                     »     »
+938 Angelo Bertin                  »     »
+939 Angelo Rossi                   »     »
+940 Luiz Galina                    Estrada Geral
+941 »     »                        »     »
+942 Pedro Tauffer                  »     »
+943 Benjamin Cichebero             Azevedo Castro
+944 João Balbinot                  »     »
+945 Antonio Calcagnotto            »     »
+946 João Calcagnotto               Estrada Geral
+947 Natale Cichebero               Azevedo Castro
+948 Luiz Boria                     »     »
+949 Angelo Spessatto               »     »
+950 Antonio Pontin                 Estrada Geral
+951 Francisco Giaruschi            Azevedo Castro
+952 Fioravanti Baldasso            Estrada Geral
+953 Pedro Fontana                  Azevedo Castro
+954 Aurelio Cichebero              »     »
+955 Abel Cecanet                   »     »
 
 Página 73
 

@@ -158,7 +158,7 @@ function family(p){
   html+='<div class="sub">'+e(p.n.split(' ')[0])+' e '+(p.sib.length===1?(P[p.sib[0]].sx==='F'?'irmã':'irmão'):p.sib.length+' irmãos')+'</div><div class="kin">'+sibs.map(row).join('')+'</div>';
  }
  if(p.sp.length){
-  html+='<div class="sub">'+(p.sp.length>1?'Uniões':'União')+'</div>'+p.sp.map(i=>'<div class="couple"><span class="wedding">'+ic('rings',22)+'</span>'+who(i)+'</div>').join('')
+  html+='<div class="sub">'+(p.sp.length>1?'Uniões':e(p.unionLabel||'União'))+'</div>'+p.sp.map(i=>'<div class="couple"><span class="wedding">'+ic('rings',22)+'</span>'+who(i)+'</div>').join('')
  }
  if(p.ch.length)html+='<div class="sub">'+(p.ch.length>1?'Filhos · '+p.ch.length:P[p.ch[0]].sx==='F'?'Filha':'Filho')+'</div><div class="kin">'+p.ch.map(row).join('')+'</div>';
  return html?'<section class="block"><h2>Família</h2>'+html+'</section>':''
