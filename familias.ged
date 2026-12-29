@@ -2,7 +2,7 @@
 1 SOUR Familias
 2 VERS 10.0
 2 NAME Árvore das famílias Dassi, Petry, Falk e Anselmini
-1 DATE 28 DEC 2026
+1 DATE 29 DEC 2026
 1 SUBM @U1@
 1 GEDC
 2 VERS 5.5.1
@@ -121,11 +121,13 @@
 1 SOUR @S10@
 1 NOTE A filiação comum está nos termos 51, 52 e 54. O termo da adolescente não identifica o grau de parentesco do declarante.
 1 SOUR @S54@
+1 SOUR @S528@
 1 NOTE Wilmo nasceu em Concórdia, em 11 de setembro de 1938. Na certidão de casamento do filho Jandir, Wilmo já morava em Palotina. Três irmãos tinham nomes tão parecidos que até os registros pedem uma segunda leitura. Qua
 2 CONC ndo a família declarou o falecimento de Frida, o cartório escreveu “gêmeos” ao lado de Almo e Wilmo. Ilmo, o irmão mais velho, aparece algumas linhas antes. O relato familiar também esclarece por que em algumas font
 2 CONC es se lê Vilmo, com V. Wilmo acabara de completar vinte anos quando uma irmã de quinze morreu em Alto Bela Vista. Naquela quarta-feira, 15 de outubro de 1958, quem foi ao cartório foi um Ivo Petry. De sua tia Maria
-2 CONC , irmã de Frida, ficou uma certidão de 1898 na qual os nomes dos avós paternos divergem do que a família declarou anos depois.
-1 SOUR @S528@
+2 CONC , irmã de Frida, ficou uma certidão de 1898 na qual os nomes dos avós paternos divergem do que a família declarou anos depois. Duas páginas do censo de 1920 reúnem os nomes dos avôs de Wilmo. Na linha onde nasceu se
+2 CONC u pai lê-se Guilherme Petry. Na de sua mãe, Augusto Fahl. Outros Petry da região também se chamavam Guilherme.
+1 SOUR @S254@
 0 @I5@ INDI
 1 NAME Erika Lorena /Falk/
 1 NAME Lorena /Falk Petry/
@@ -183,14 +185,18 @@
 1 SOUR @S501@
 1 NOTE Se nasceu em 1941, Erika estava em idade escolar em 1951. A escola da localidade em que os pais viviam deixou atas. O índice não traz uma lista de crianças e não confirma matrícula.
 1 SOUR @S519@
-1 NOTE Erika teria nascido em Concórdia, em 1941. Um tio de Erika, João Henrique, lembrou que em agosto daquele ano parte dos irmãos já morava em Santa Catarina. Ele não disse a cidade nem quais irmãos eram. Em 1994, na ce
-2 CONC rtidão de casamento de Jandir, a mãe do noivo aparece como Lorena Falk Petry, agricultora de Concórdia que morava em Palotina. Anos depois, a família reconheceu Erika entre os filhos de Hilda Klitzke. Ali ela é Eric
-2 CONC a Lorena Petry, nascida Falk. As árvores da família sugerem que morreu em 1996. Em 1951, dez anos depois do ano atribuído ao nascimento de Erika, Walter e Hilda estão documentados na Linha Lauro Müller, em Concórdia
-2 CONC . O arquivo estadual guarda até uma indicação para a biblioteca da escola da linha em 1951. Naquele ano Erika teria por volta de dez anos. Ainda falta encontrar o nome dela nos livros. O avô de Wilmo, Augusto Fahl
-2 CONC , vivia na mesma localidade em 1952. Um parecer de 1955 dá uma pista para esclarecer a data de nascimento de Erika. Se o Walter daquele processo for seu pai e a tiver declarado como dependente, a data e o lugar deve
-2 CONC m constar da declaração.
 1 NOTE Ver o volume 430, página 300, e as atas do Círculo de Pais e Professores. A localização da escola não comprova matrícula.
 1 SOUR @S543@
+1 NOTE Erika teria nascido em Concórdia, em 1941. Na infância de sua mãe, os avós Gustavo e Idalina já viviam no terceiro distrito de Passo Fundo. Foi ali que o avô registrou Catharina, irmã de Hilda, em 1920. Um tio de Er
+2 CONC ika, João Henrique, lembrou que em agosto daquele ano parte dos irmãos já morava em Santa Catarina. Ele não disse a cidade nem quais irmãos eram. Em 1994, na certidão de casamento de Jandir, a mãe do noivo aparece c
+2 CONC omo Lorena Falk Petry, agricultora de Concórdia que morava em Palotina. Anos depois, a família reconheceu Erika entre os filhos de Hilda Klitzke. Ali ela é Erica Lorena Petry, nascida Falk. As árvores da família sug
+2 CONC erem que morreu em 1996. Em 1951, dez anos depois do ano atribuído ao nascimento de Erika, Walter e Hilda estão documentados na Linha Lauro Müller, em Concórdia. O arquivo estadual guarda até uma indicação para a bi
+2 CONC blioteca da escola da linha em 1951. Naquele ano Erika teria por volta de dez anos. Em 1957, o Diário Oficial descreveu o terreno que o município podia doar para uma escola junto à estrada da Barra do Pinhal. Aind
+2 CONC a não sabemos se Erika foi aluna da escola da linha. O avô de Wilmo, Augusto Fahl, vivia na mesma localidade em 1952. Um parecer de 1955 dá uma pista para esclarecer a data de nascimento de Erika. Se o Walter daquel
+2 CONC e processo for seu pai e a tiver declarado como dependente, a data e o lugar devem constar da declaração.
+1 SOUR @S567@
+1 SOUR @S409@
+1 SOUR @S254@
 0 @I6@ INDI
 1 NAME Angelo /Dassi/
 1 NAME Ângelo /Dazzi/
@@ -239,13 +245,14 @@
 1 NOTE No FamilySearch, GVF2-2NP informa 26 de novembro. O índice 6V4T-PMP9 traz Angelo Boschi no dia 20 e associa tanto Luiz Dassi quanto Attilio Boschi. Mantido somente o mês até conferir a imagem.
 1 NOTE Os cinco nomes do casamento de 1921 são de irmãos mais velhos. A data do próprio Angelo é objeto de outra pesquisa. Comparar os nove filhos do óbito de Luiz.
 1 SOUR @S361@
+1 SOUR @S363@
+1 SOUR @S531@
 1 NOTE Angelo teria nascido em Erechim, em novembro de 1926. Quase cinco anos antes de ele nascer, Luiz e Magdalena haviam contado ao cartório a história dos primeiros filhos. Começaram por Eugenio, nascido em Bento Gonçal
 2 CONC ves. José, João, Rosina Maria e Antonio já nasceram no distrito de Erechim. Em 1955, Ângelo fez uma viagem para conhecer Palotina. Quem contou o episódio à revista A Granja foi Amauri Dazzi. Três anos depois vem a h
 2 CONC istória da fundação do Empório. Quando Rosimar se casou, em 1994, o pai ainda aparecia na certidão como comerciante em Palotina. No casamento do irmão João, o cartório informa que a mãe, Magdalena, morreu em abril d
 2 CONC e 1934. Pelas datas disponíveis, Angelo tinha sete anos. Quando o irmão João casou com Elvira, em setembro de 1941, o registro dava o pai, Luiz, como morador do distrito de Getúlio Vargas. O primo Reynaldo tinha s
-2 CONC e casado nove anos antes em Rio Novo.
-1 SOUR @S363@
-1 SOUR @S531@
+2 CONC e casado nove anos antes em Rio Novo. No dia 9 de fevereiro de 1950 a oficial de Getúlio Vargas passou a certidão de óbito de Luiz. No fim da folha, Angelo é o último dos sete filhos maiores de idade. Abaixo dele ap
+2 CONC arecem Amalia, de vinte anos, e Luciano, de dezoito.
 0 @I7@ INDI
 1 NAME Jurema /Anselmini Dassi/
 1 SEX F
@@ -284,11 +291,14 @@
 1 NOTE O nascimento de Affonso consta do livro 7, folha 98 e verso, nº 536. A certidão de Pascoa foi expedida em 28 de agosto de 1915. Nas imagens 6 e 8, os avós maternos dele têm os mesmos nomes dos avós paternos dela
 2 CONC . A imagem 10 traz a afirmação contrária das testemunhas. A imagem 11 confirma o casamento 72. O número da folha é 25 e verso.
 1 SOUR @S507@
+1 SOUR @S529@
 1 NOTE Jurema nasceu em Carlos Barbosa, em 3 de julho de 1938. Na época em que Jurema nasceu, Carlos Barbosa ainda era distrito de Garibaldi. É por isso que os dois nomes aparecem na história dela. Na petição que seus pai
 2 CONC s apresentaram em 1932, a família de Alfonso morava no nº 25 da Linha Boa Vista. Os pais de Paschoa viviam no nº 23. O nº 25 já era a casa onde, segundo a certidão de 1932, o pai de Jurema nasceu em 1907. A famíli
 2 CONC a se lembra também da passagem por Itá, em Santa Catarina. Em 1994, a certidão de Rosimar apresenta a mãe como agricultora em Palotina. Quando Jurema nasceu, já havia no cartório duas certidões com uma coincidênci
-2 CONC a curiosa. A de Paschoa, sua mãe, e a do primo João Baptista tinham sido expedidas pelo mesmo oficial no mesmo dia. Os dois tinham nascido no nº 23 da Boa Vista.
-1 SOUR @S529@
+2 CONC a curiosa. A de Paschoa, sua mãe, e a do primo João Baptista tinham sido expedidas pelo mesmo oficial no mesmo dia. Os dois tinham nascido no nº 23 da Boa Vista. Os papéis de casamento de dois primos de seu pai dã
+2 CONC o uma pista sobre o sobrenome de uma bisavó de Jurema. O escrivão de Campestre escreveu Catharina Bertoglio duas vezes, com três anos de intervalo.
+1 SOUR @S555@
+1 SOUR @S556@
 0 @I8@ INDI
 1 NAME Elian Angelo /Petry/
 1 SEX M
@@ -390,12 +400,15 @@
 2 CONC . A imagem 10 traz a afirmação contrária das testemunhas. A imagem 11 confirma o casamento 72. O número da folha é 25 e verso.
 1 SOUR @S507@
 1 SOUR @S515@
+1 SOUR @S529@
 1 NOTE Affonso foi ao cartório em 8 de agosto de 1932 para cuidar de dois momentos da própria vida. Aos 25 anos, declarou que nasceu às oito da manhã de 8 de maio de 1907, no nº 25 da Linha Boa Vista. Era também o dia em q
 2 CONC ue ele e Paschoa pediram para casar. Salvador Bardini testemunhou o registro do nascimento e, dezesseis dias depois, o casamento. O juiz marcou as quatro da tarde. Na petição, a assinatura de Affonso atravessa um se
 2 CONC lo. Para Paschoa, quem assinou foi João, a pedido dela. A mãe de Affonso, Lucia, já aparecia no lote 24 Norte em 1884. Em 1940, o registro do filho Ivaldino situa o casal em Itá. Affonso morreu em Palotina em 19 d
 2 CONC e agosto de 1972. Dois anos depois do casamento de Affonso, um primo levou outra certidão ao mesmo cartório. Era João Baptista, filho de Lucia Anselmini e José Malabarba. O pai de Affonso e a mãe de João eram irmãos
-2 CONC . A mãe de Affonso e o pai de João também.
-1 SOUR @S529@
+2 CONC . A mãe de Affonso e o pai de João também. Havia ainda um João Baptista Anselmini na família. Era filho de Luiz e nasceu em Campestre em 1912. Nas certidões dele e da irmã Albina, lê-se o nome da avó paterna das cri
+2 CONC anças, Catharina Bertoglio. É uma pista para a avó de Affonso, que ele chamou de Catharina Anselmini.
+1 SOUR @S555@
+1 SOUR @S556@
 0 @I11@ INDI
 1 NAME Paschoa Maria /Malabarba/
 1 NAME Paschoa M. /Anselmini/
@@ -918,13 +931,14 @@
 1 NOTE O batismo do tio acrescenta o endereço dos avós. A habilitação de um Emílio Petry com Ludowina Albertina em 1927 pertence a outro casal.
 1 SOUR @S508@
 1 NOTE Emílio nasceu às oito da manhã de 22 de novembro de 1906, na Linha Júlio de Castilhos. Dois dias depois, o pai foi ao cartório. A lista de avós coube na primeira folha, mas foi preciso virar a página para encontra
-2 CONC r a assinatura de Guilherme Petry Sobrinho e as das duas testemunhas. O tio Carlos, irmão de sua mãe, guardou uma outra pista sobre os avós de Emílio. No batismo de 1883 ficou anotado que Jacob e Luise viviam na Pic
-2 CONC ada Feliz. Em dezembro de 1943, quando Guilherme perdeu Maria Catarina, o escrivão colocou Emílio entre Amalia e Freda na lista dos seis filhos. Consta ali que já era casado. Quando Frida morreu em 1982, a família a
-2 CONC inda lembrava o dia exato do casamento em Roca Sales, mais de meio século antes. No óbito de Emílio, em 1987, aparece até o número da certidão de casamento, 7. No alto da página em que começa o assento de Emílio
-2 CONC , a primeira assinatura de Guilherme pertence à história de outra criança. Ele acabava de ser testemunha do registro de Rosalina Maier. Em dezembro de 1943, o pai voltou a falar dele ao cartório, desta vez em Cochin
-2 CONC ho, quando registrou a morte de Maria Catarina. Emílio aparece entre Amalia e Freda, já casado. Em outubro de 1958, uma declaração de Ivo Petry situa o casal no distrito da sede de Concórdia. Naquele mês eles perder
-2 CONC am uma filha de quinze anos. Para o sepultamento, o cartório indicou o cemitério de Rancho Grande. Anos depois, em Palotina, Elvino contou que o pai era agricultor e tinha morrido em casa, na Rua Monteiro Lobato, e
-2 CONC m 21 de março de 1987. Quando foi ao cartório, dois dias depois, a família já o havia sepultado no cemitério municipal.
+2 CONC r a assinatura de Guilherme Petry Sobrinho e as das duas testemunhas. Em 1920, quando Emílio tinha treze anos, uma página do censo da linha começa com dois Petry, Guilherme e Jacob. O primeiro tem o nome do pai dele
+2 CONC . Não há nomes de filhos nessa lista. O tio Carlos, irmão de sua mãe, guardou uma outra pista sobre os avós de Emílio. No batismo de 1883 ficou anotado que Jacob e Luise viviam na Picada Feliz. Quando Frida morreu e
+2 CONC m 1982, a família ainda lembrava o dia exato do casamento em Roca Sales, mais de meio século antes. No óbito de Emílio, em 1987, aparece até o número da certidão de casamento, 7. No alto da página em que começa o as
+2 CONC sento de Emílio, a primeira assinatura de Guilherme pertence à história de outra criança. Ele acabava de ser testemunha do registro de Rosalina Maier. Em dezembro de 1943, o pai voltou a falar dele ao cartório, dest
+2 CONC a vez em Cochinho, quando registrou a morte de Maria Catarina. Emílio aparece entre Amalia e Freda, já casado. Em outubro de 1958, uma declaração de Ivo Petry situa o casal no distrito da sede de Concórdia. Naquel
+2 CONC e mês eles perderam uma filha de quinze anos. Para o sepultamento, o cartório indicou o cemitério de Rancho Grande. Anos depois, em Palotina, Elvino contou que o pai era agricultor e tinha morrido em casa, na Rua Mo
+2 CONC nteiro Lobato, em 21 de março de 1987. Quando foi ao cartório, dois dias depois, a família já o havia sepultado no cemitério municipal.
+1 SOUR @S254@
 0 @I41@ INDI
 1 NAME Frida /Fahl/
 1 NAME Frida /Petry/
@@ -984,15 +998,17 @@
 1 NOTE A combinação dos dois nomes, Sobrinho e Haupt, aparece no índice do inventário e no nascimento de João, em 1896. A data dos autos não equivale à do falecimento. Falta conferir a relação de herdeiros. O pai de Filipp
 2 CONC ina Horbach do documento 508 tinha outra esposa e outros pais.
 1 SOUR @S516@
-1 NOTE Frida nasceu ao meio-dia de 11 de junho de 1905, na Linha Borges de Medeiros. Quase três meses depois, em 7 de setembro, foi o inspetor Jacob Huppes quem comunicou o nascimento ao cartório de Estrela. Dezesseis ano
-2 CONC s depois, a irmã mais velha, Maria, entregou ao cartório os papéis para casar. Augusto e Rosa ainda moravam na mesma linha. Uma certidão guardada por Maria chama a avó de Catharina e deixa o avô como desconhecido. N
+1 SOUR @S528@
+1 NOTE Frida nasceu ao meio-dia de 11 de junho de 1905, na Linha Borges de Medeiros. Quase três meses depois, em 7 de setembro, foi o inspetor Jacob Huppes quem comunicou o nascimento ao cartório de Estrela. Quinze anos de
+2 CONC pois, no recenseamento agrícola, o nome do inspetor reaparece na mesma lista que o de Augusto. Da entrada de Augusto Fahl até a de Jacob Huppes há apenas oito números. O livro não diz a distância entre as casas. E
+2 CONC m 1922, a irmã mais velha, Maria, entregou ao cartório os papéis para casar. Augusto e Rosa ainda moravam na mesma linha. Uma certidão guardada por Maria chama a avó de Catharina e deixa o avô como desconhecido. N
 2 CONC o registro de Frida leem-se Carolina e Carlos. Em 29 de janeiro de 1929, Frida e Emílio se casaram em Roca Sales, então distrito de Estrela. O casamento ficou com o número 7 no livro do cartório. Entre o casament
 2 CONC o e a mudança para Palotina há uma pista no Diário Oficial. Em 23 de outubro de 1950, a Fazenda de Santa Catarina respondeu favoravelmente ao pedido 6.386, de Frieda Fahl Petry. Os três nomes juntos sugerem que foss
 2 CONC e ela. O jornal só publicou a resposta em maio de 1952 e não contou o que Frieda tinha pedido. O nome completo de Frida volta a aparecer numa página difícil da história do casal. Em outubro de 1958 morreu uma filh
 2 CONC a de quinze anos, no hospital de Alto Bela Vista. Na época, os pais viviam no distrito da sede de Concórdia. Frida morreu em casa, na Rua 5 de Julho, em Palotina, em 1º de agosto de 1982. No dia seguinte, Elvino fo
 2 CONC i ao cartório. Entre os nomes dos irmãos, o escrivão guardou um detalhe da família. Almo e Wilmo eram gêmeos. Um inventário de Montenegro traz o nome dos avós maternos com uma pequena diferença na escrita. Em 1896
 2 CONC , Margarida aparece como inventariante de Felippe Harbach Sobrinho. Em 1905, ao registrar Frida, o inspetor usou Horbach.
-1 SOUR @S528@
+1 SOUR @S254@
 0 @I42@ INDI
 1 NAME Elvino /Petry/
 1 SEX M
@@ -1168,11 +1184,6 @@
 1 NOTE O lugar de falecimento vem da ficha de Wilhelm. O histórico municipal 087 serve para identificar o distrito em 1953. A transferência de Cochinho para Não-Me-Toque ocorreu em dezembro de 1954. A certidão de óbito ainda preci
 2 CONC sa ser localizada.
 1 NOTE No registro 190 da imagem 076, testemunhou o nascimento de Rosalina na Linha Marechal Floriano. A família de Emílio morava na Linha Júlio de Castilhos.
-1 NOTE Wilhelm nasceu em Forromeco, em 25 de março de 1871. O escrivão anotava Guilherme. Ele assinava Wilhelm. Em maio de 1901 esteve duas vezes na mesma sala em Barão. No dia 1º foi testemunha do irmão Luiz. No dia 15, ele próp
-2 CONC rio era o noivo, ao lado de Maria Wentz. Mais tarde os registros dos filhos situam o casal em Estrela, depois em Garibaldi e novamente em Estrela. No fim do casamento de 1901, assinou Wilhelm Petry Sobrinho. Em novembro de 1906
-2 CONC , em Estrela, Guilherme assinou duas vezes na mesma visita ao cartório. No termo 190, testemunhou o registro de Rosalina Maier. No 191, apresentou o próprio filho, Emílio. No dia do seu casamento, em 1901, também assinou o t
-2 CONC ermo seguinte. O noivo Pedro não sabia escrever e pediu a Guilherme que assinasse por ele. A ficha da família situa a morte de Wilhelm em 8 de junho de 1953, na atual Victor Graeff. Para encontrar a certidão, o nome a procura
-2 CONC r nos livros da época é Cochinho, distrito de Carazinho.
 1 OBJE
 2 FILE Album/assinaturas/50.jpg
 3 FORM jpg
@@ -1182,6 +1193,12 @@
 1 SOUR @S478@
 1 NOTE O índice da cobrança 453 de Estrela tem o nome Guilherme Petry, sem o complemento Sobrinho. Cruzar a assinatura ou o endereço antes de identificar o credor.
 1 SOUR @S525@
+1 NOTE Wilhelm nasceu em Forromeco, em 25 de março de 1871. O escrivão anotava Guilherme. Ele assinava Wilhelm. Em maio de 1901 esteve duas vezes na mesma sala em Barão. No dia 1º foi testemunha do irmão Luiz. No dia 15, e
+2 CONC le próprio era o noivo, ao lado de Maria Wentz. Mais tarde os registros dos filhos situam o casal em Estrela, depois em Garibaldi e novamente em Estrela. No fim do casamento de 1901, assinou Wilhelm Petry Sobrinho
+2 CONC . Em novembro de 1906, em Estrela, Guilherme assinou duas vezes na mesma visita ao cartório. No termo 190, testemunhou o registro de Rosalina Maier. No 191, apresentou o próprio filho, Emílio. No dia do seu casament
+2 CONC o, em 1901, também assinou o termo seguinte. O noivo Pedro não sabia escrever e pediu a Guilherme que assinasse por ele. A ficha da família situa a morte de Wilhelm em 8 de junho de 1953, na atual Victor Graeff. Par
+2 CONC a encontrar a certidão, o nome a procurar nos livros da época é Cochinho, distrito de Carazinho. Em 1920, uma página da lista de proprietários da Linha Júlio de Castilhos começa com Guilherme e Jacob Petry. O nome d
+2 CONC a linha é o do nascimento de Emílio. Na lista falta o detalhe que costuma distinguir o pai da criança, a palavra Sobrinho.
 0 @I51@ INDI
 1 NAME Maria Catarina /Wentz/
 1 NAME Maria Catarina /Petry/
@@ -1260,6 +1277,8 @@
 1 NOTE No extrato do batismo 226, em 1883, os pais eram moradores da Picada Feliz. Na petição feita em 1910 o filho os dá como agricultores residentes no distrito. A grafia Giesch do pedido se esclarece na certidão. O inve
 2 CONC ntário 851 de 1900 pode ser de outro casal.
 1 SOUR @S508@
+1 NOTE Na página 33 do censo de 1920 aparecem os nomes Guilherme Petry e Jacob Petry na linha onde nasceu Emílio. A lista não registra esposas nem filhos.
+1 SOUR @S254@
 0 @I52@ INDI
 1 NAME Augusto /Fahl/
 1 NAME Augusto /Vahl/
@@ -1326,16 +1345,20 @@
 2 TYPE Sepultamento previsto
 2 PLAC Cemitério de Lageado Paulino, Concórdia, SC, Brasil
 2 SOUR @S61@
+1 NOTE A declaração de 1922 confirma a data e o país. A Pomerânia ainda é uma pista do perfil colaborativo. Augusto teria 78 anos ao morrer, quatro meses antes de completar 79. O óbito diz 79. A grafia do cemitério no term
+2 CONC o 2637 é Lageado Paulino. Verificar o sepultamento no livro local.
+1 SOUR @S528@
+1 SOUR @S550@
 1 NOTE Augusto nasceu na Alemanha em 30 de setembro de 1873. A data ficou nos papéis que a filha Maria assinou para se casar em 1922. Naquele janeiro, Augusto ainda lavrava a terra na Linha Borges de Medeiros, onde Frida n
 2 CONC ascera dezesseis anos antes. Ao registrar o filho João, Augusto aparece como lavrador de São Vendelino. O escrivão corrigiu a linha sobre a filiação de Augusto e escreveu apenas o nome da mãe. Dois anos depois, no l
 2 CONC ugar do avô paterno de Maria, o escrivão pôs “Desconhecido”. O nome de Carlos aparece nos registros de Frida e do próprio Augusto. Em 1905 o registro da menina situa o casamento dos pais em São Sebastião do Caí. N
 2 CONC a folha de 1896, usou o prenome August na assinatura. Em 1920, o censo agrícola traz o nome Augusto Fahl duas vezes na sequência de propriedades da mesma linha. A coincidência de nome e local reforça a pista, embor
 2 CONC a o censo não nomeie a família. Na noite de 21 de maio de 1952, Augusto morreu na Linha Lauro Müller, em Concórdia, onde morava. No dia seguinte, o comerciante Friedolfo Fahl foi ao cartório e deu o nome dos sete fi
-2 CONC lhos que Augusto deixou. O cemitério indicado para o enterro foi o de Lageado Paulino.
-1 NOTE A declaração de 1922 confirma a data e o país. A Pomerânia ainda é uma pista do perfil colaborativo. Augusto teria 78 anos ao morrer, quatro meses antes de completar 79. O óbito diz 79. A grafia do cemitério no term
-2 CONC o 2637 é Lageado Paulino. Verificar o sepultamento no livro local.
-1 SOUR @S528@
-1 SOUR @S550@
+2 CONC lhos que Augusto deixou. O cemitério indicado para o enterro foi o de Lageado Paulino. O nome de Jacob Huppes, inspetor que declarou o nascimento de Frida, reaparece na mesma página do censo. Abaixo das duas entrada
+2 CONC s de Augusto há seis nomes antes do dele.
+1 NOTE No catálogo de Lajeado, um Augusto Vahl consta em um processo de Estrela em 23 de setembro de 1905. A proximidade com o registro de Frida no dia 7 não prova quem era. Procurar a linha, a assinatura e os nomes de par
+2 CONC entes nas 24 páginas do maço 15.
+1 SOUR @S560@
 0 @I53@ INDI
 1 NAME Rosa /Horbach/
 1 NAME Rosa /Fahl/
@@ -1377,12 +1400,14 @@
 2 DATE 18 JAN 1922
 2 PLAC Linha Borges de Medeiros, 3º distrito de Estrela, Rio Grande do Sul, Brasil
 2 SOUR @S528@
+1 SOUR @S528@
 1 NOTE Rosa nasceu no Rio Grande do Sul, em 29 de julho de 1880. No registro de João, Rosa é lavradora e mora em São Vendelino. O texto menciona tanto os pais de Rosa quanto Margarida Carolina, irmã do recém-nascido. Quand
 2 CONC o Frida nasceu, em 1905, a família cultivava a terra na Linha Borges de Medeiros. O registro da menina situa o casamento dos pais em São Sebastião do Caí. Em 1922, a filha Maria ainda situava os pais na mesma linh
 2 CONC a e deu até a data de nascimento da mãe. Rosa morreu no Hospital São Francisco, em Concórdia, em 5 de maio de 1948. Quando Augusto morreu, quatro anos depois de Rosa, o cartório o descreveu como viúvo de Rosa Fahl
 2 CONC . Frida aparece entre os sete filhos da lista. O processo de inventário do pai traz o nome da mãe de Rosa, Margarida Harbach Haupt. O catálogo dá a data de 24 de julho de 1896. Três meses depois, no nascimento de Jo
-2 CONC ão, o marido de Rosa repetiu ao escrivão os nomes dos dois avós.
-1 SOUR @S528@
+2 CONC ão, o marido de Rosa repetiu ao escrivão os nomes dos dois avós. No levantamento de 1920 voltam a aparecer dois nomes do registro de Frida. O marido e o homem que declarou o nascimento têm homônimos na sequência d
+2 CONC e nomes da Linha Borges de Medeiros.
+1 SOUR @S254@
 0 @I54@ INDI
 1 NAME Johann Adam /Petri/
 1 NAME Adão /Petry Filho/
@@ -1460,6 +1485,9 @@
 1 SOUR @S76@
 1 SOUR @S1425@
 1 SOUR @S1421@
+1 NOTE Um Wilhelm Eichinger ligado a Westhofen e Forromeco tem como pais Wilhelm e Elisabeth Eich na ficha de migração. A diferença entre Elisabeth e Barbara impede tratá-lo como filho do casal sem a certidão de casament
+2 CONC o com Margaretha Menger.
+1 SOUR @S562@
 0 @I56@ INDI
 1 NAME Jacob /Wentz Filho/
 1 NAME Jacob /Wentz/
@@ -1559,14 +1587,17 @@
 2 DATE 28 NOV 1910
 2 PLAC Júlio de Castilhos, São Sebastião do Caí, Rio Grande do Sul, Brasil
 2 SOUR @S508@
-1 NOTE A notícia de Forquetinha menciona três crianças na viagem. A base alemã inclui Louise, nascida em 1853, entre as pessoas que partiram para o Brasil. Ela era a quarta filha do casal registrada em Wolfersweiler. No me
-2 CONC smo dia de maio de 1901, dois de seus filhos se casaram diante do mesmo juiz. No termo 8, Guilherme Wentz desposou Josefina Horbach. No 9, Maria Wentz casou com Guilherme Petry. Nos dois atos a mãe é Luiza Gisch. N
-2 CONC o nascimento do neto Emílio, em 1906, é Luiza Wentz. Quando o filho Carlos foi se casar em 1910, levou uma certidão do livro de batismos de Forromeco. Ali a mãe é Luise, nascida Gisch. Em 1883 morava com Jacob na Pi
-2 CONC cada Feliz, e os padrinhos do menino eram Carl Schrammel e Caroline Engers.
 1 NOTE No extrato do batismo 226, em 1883, os pais eram moradores da Picada Feliz. Na petição feita em 1910 o filho os dá como agricultores residentes no distrito. A grafia Giesch do pedido se esclarece na certidão. O inve
 2 CONC ntário 851 de 1900 pode ser de outro casal.
 1 SOUR @S508@
 1 SOUR @S524@
+1 NOTE A notícia de Forquetinha menciona três crianças na viagem. A base alemã inclui Louise, nascida em 1853, entre as pessoas que partiram para o Brasil. Ela era a quarta filha do casal registrada em Wolfersweiler. No me
+2 CONC smo dia de maio de 1901, dois de seus filhos se casaram diante do mesmo juiz. No termo 8, Guilherme Wentz desposou Josefina Horbach. No 9, Maria Wentz casou com Guilherme Petry. Nos dois atos a mãe é Luiza Gisch. N
+2 CONC o nascimento do neto Emílio, em 1906, é Luiza Wentz. Quando o filho Carlos foi se casar em 1910, levou uma certidão do livro de batismos de Forromeco. Ali a mãe é Luise, nascida Gisch. Em 1883 morava com Jacob na Pi
+2 CONC cada Feliz, e os padrinhos do menino eram Carl Schrammel e Caroline Engers. Uma irmã de Louisa, Elisabeth, já aparecia ligada a Picada Feliz em 1869. O marido dela, Lorenz ten Baas, tinha uma ligação com Gelderland
+2 CONC , nos Países Baixos, segundo a ficha de migração alemã.
+1 SOUR @S251@
+1 SOUR @S561@
 0 @I58@ INDI
 1 NAME Phillip /Horbach Sobrinho/
 1 NAME Felipe /Horbach Sobrinho/
@@ -1743,6 +1774,9 @@
 1 SOUR @S341@
 1 SOUR @S1606@
 1 SOUR @S1425@
+1 NOTE Um Wilhelm Eichinger ligado a Westhofen e Forromeco tem como pais Wilhelm e Elisabeth Eich na ficha de migração. A diferença entre Elisabeth e Barbara impede tratá-lo como filho do casal sem a certidão de casament
+2 CONC o com Margaretha Menger.
+1 SOUR @S562@
 0 @I63@ INDI
 1 NAME Barbara /Eich/
 1 SEX F
@@ -1763,6 +1797,9 @@
 1 SOUR @S341@
 1 SOUR @S1426@
 1 SOUR @S1425@
+1 NOTE Um Wilhelm Eichinger ligado a Westhofen e Forromeco tem como pais Wilhelm e Elisabeth Eich na ficha de migração. A diferença entre Elisabeth e Barbara impede tratá-lo como filho do casal sem a certidão de casament
+2 CONC o com Margaretha Menger.
+1 SOUR @S562@
 0 @I64@ INDI
 1 NAME Jacob /Wentz/
 1 NAME Johann Jacob /Wentz/
@@ -2970,7 +3007,13 @@
 2 CONC . Em 1923, o irmão João informou 38 anos. Entre os dois relatos, Luiz continua sendo o quarto na lista dos filhos. Em setembro de 1913, o irmão João deu o mesmo endereço que Luiz havia declarado em janeiro. Giusto D
 2 CONC al Magro assinou a pedido dos dois, em janeiro e em setembro. Quatro anos antes do nascimento de Luiz, um casal com os nomes dos pais e um menino chamado Ambrogio passaram pelo Rio. A presença dos mesmos companheiro
 2 CONC s de viagem em duas listas reforça a pista da travessia. O registro de Antonio guarda uma diferença de quatro meses. Em julho de 1921 o declarante disse que os pais já eram casados no segundo distrito de Erechim
-2 CONC . A cerimônia que o livro de casamentos descreve foi em novembro. Em setembro de 1941, no casamento de João com Elvira, o pai do noivo aparece com 57 anos, morador do distrito da sede de Getúlio Vargas.
+2 CONC . A cerimônia que o livro de casamentos descreve foi em novembro. Em setembro de 1941, no casamento de João com Elvira, o pai do noivo aparece com 57 anos, morador do distrito da sede de Getúlio Vargas. Às duas da m
+2 CONC anhã Luiz morreu em casa. No canto do impresso veio uma pista da rotina daquele cartório. A Livraria Nacional de Passo Fundo vendia os talões. A mesma oficial, Maria do Carmo da Costa Mattos, já havia assinado quatr
+2 CONC o anos antes a certidão do irmão Vincenzo.
+1 NOTE O nome do médico parece Paulo Rosito. O cemitério do Km 13 fica junto à capela do Sagrado Coração de Jesus. Conferir o livro de sepultamentos, pois a certidão indica intenção futura.
+1 SOUR @S474@
+1 SOUR @S563@
+1 SOUR @S564@
 0 @I109@ INDI
 1 NAME Antonio /Dazzi/
 1 SEX M
@@ -3078,14 +3121,17 @@
 2 SOUR @S474@
 1 FAMS @F901@
 1 NOTE Em 1915 o livro lhe atribui 23 anos e em 1946, 54. Pela data registrada pelo pai, ele tinha 22 e 53. As idades de 17 e 32 anos nos óbitos dos pais também ficam acima das calculadas. O termo de 1893 tem prioridade.
-1 NOTE Vincenzo nasceu por volta das nove da manhã de 3 de abril de 1893. Cinco dias depois, Eugenio foi registrá-lo em Bento Gonçalves. Como o livro não estava disponível, houve primeiro um registro provisório. Em setembr
-2 CONC o de 1915, já lavrador em Monte Belo, Vincenzo casou com Rosa Dal Mas. Ela assinou o próprio nome e José Migliorini assinou por ele. Na família do irmão Luiz estava a irmã de Rosa, Magdalena. Vincenzo morreu em cas
-2 CONC a em Getúlio Vargas, às cinco e meia da manhã de 7 de julho de 1946. No fim da certidão couberam os nomes da viúva e de oito filhos.
 1 SOUR @S469@
 1 SOUR @S472@
 1 SOUR @S473@
 1 SOUR @S474@
 1 SOUR @S480@
+1 NOTE Vincenzo nasceu por volta das nove da manhã de 3 de abril de 1893. Cinco dias depois, Eugenio foi registrá-lo em Bento Gonçalves. Como o livro não estava disponível, houve primeiro um registro provisório. Em setembr
+2 CONC o de 1915, já lavrador em Monte Belo, Vincenzo casou com Rosa Dal Mas. Ela assinou o próprio nome e José Migliorini assinou por ele. Na família do irmão Luiz estava a irmã de Rosa, Magdalena. Vincenzo morreu em cas
+2 CONC a em Getúlio Vargas, às cinco e meia da manhã de 7 de julho de 1946. No fim da certidão couberam os nomes da viúva e de oito filhos. Três dias depois de sua morte, a oficial interina Maria do Carmo da Costa Mattos a
+2 CONC ssinou a certidão. No campo do sepultamento ela indicou que já se realizara na Linha Seis. O nome seguinte parece ser Rio Castilhos.
+1 NOTE O algarismo 4 do número 1456 é aberto como no ano de 1946, no rodapé. Livro 6, folha 226. O sobrenome do médico e o nome completo da localidade têm leitura incerta.
+1 SOUR @S48@
 0 @I113@ INDI
 1 NAME Santina /Mafessoni/
 1 SEX F
@@ -3400,15 +3446,16 @@
 2 DATE 30 JUL 1921
 2 PLAC 2º distrito de Erechim, Rio Grande do Sul, Brasil
 2 SOUR @S355@
+1 NOTE As folhas 199 e 200 do livro 9 da Ilha das Flores cobrem os 64 nomes imediatamente anteriores a Felice. O nº 6398 fecha a folha 200 com Sante. A mãe de Felice não foi identificada nesse trecho. A comparação dos alga
+2 CONC rismos favorece três meses para Maria no nº 6401, contra um mês na lista de embarque.
+1 SOUR @S534@
 1 NOTE Magdalena nasceu em Bento Gonçalves em 14 de maio de 1889. Uma menina chamada Maria talvez tenha feito a travessia que Magdalena já não precisou fazer. Cinco anos e cinco meses antes do nascimento dela, um Felic
 2 CONC e e uma Teresa chegaram ao Rio com a filha de colo. A mãe de Felice também aparece na lista de embarque. Até o fim da relação do Scrivia, no livro seguinte da hospedaria, a leitura não esclarece onde a avó ficou. O
 2 CONC s nomes combinam com os de três gerações da família de Monte Belo. Ainda falta o registro da menina na Itália. O primeiro filho de Magdalena e Luiz, Eugenio, nasceu em Bento Gonçalves em 1913. Segundo o casamento
 2 CONC , a família já estava no segundo distrito de Erechim no ano seguinte, quando José nasceu. Em 1915, Rosa, irmã de Magdalena, casou em Monte Belo com Vincenzo, irmão de Luiz. Em novembro de 1921, Magdalena e Luiz se c
 2 CONC asaram em casa de um comerciante. O caçula de então, Antonio, ainda não tinha quatro meses. Foi no casamento de João, em 1941, que o escrivão anotou o dia em que Magdalena tinha morrido, 1º de abril de 1934. O regis
-2 CONC tro de Antonio guarda uma diferença de quatro meses. Em julho de 1921 o declarante disse que os pais já eram casados no segundo distrito de Erechim. A cerimônia que o livro de casamentos descreve foi em novembro.
-1 NOTE As folhas 199 e 200 do livro 9 da Ilha das Flores cobrem os 64 nomes imediatamente anteriores a Felice. O nº 6398 fecha a folha 200 com Sante. A mãe de Felice não foi identificada nesse trecho. A comparação dos alga
-2 CONC rismos favorece três meses para Maria no nº 6401, contra um mês na lista de embarque.
-1 SOUR @S534@
+2 CONC tro de Antonio guarda uma diferença de quatro meses. Em julho de 1921 o declarante disse que os pais já eram casados no segundo distrito de Erechim. A cerimônia que o livro de casamentos descreve foi em novembro. Na
+2 CONC s duas vezes em que o irmão João foi registrar a morte de um dos pais, o nome de Magdalena abriu a lista dos filhos. Em outubro de 1930 tinha 41 anos. Em agosto de 1933 o escrivão já lhe dava 44.
 0 @I138@ INDI
 1 NAME Felice /Dal Mas/
 1 NAME Felicio /Dal Mas/
@@ -3475,18 +3522,19 @@
 1 NOTE A lista de bordo identifica uma mãe e uma esposa, ambas chamadas Teresa. Na hospedaria, só uma delas está assim nomeada junto de Felice. A ordem 6403 parece trazer outro Felice, de 68 anos, na coluna dos viúvos. Nã
 2 CONC o há segurança para trocar o nome nem para fazer dele outro parente.
 1 SOUR @S500@
-1 NOTE Em 22 de novembro de 1883, três gerações de uma família embarcaram em Gênova. A lista do Scrivia chama o lavrador de Del Mas Felice. Logo abaixo vêm sua mãe Teresa, sua mulher, também Teresa, e Maria, a filha de u
-2 CONC m mês. No Rio, em 15 de dezembro, a hospedaria da Ilha das Flores registrou um Felice de 26 anos junto de Teresa e da pequena Maria. No dia 18 a família saiu com destino a Porto Alegre. A idade combina com a que Joã
-2 CONC o declarou para o pai em 1930. Falta um registro que ligue o passageiro ao lote 4 de Monte Belo. O filho João o chamou de Felix Dal Mas. A família cultivava o lote 4 da Linha Fernandes Lima, em Monte Belo. Foi ali
-2 CONC , em casa, que Felix morreu em 8 de outubro de 1930, aos 73 anos, segundo o registro. João foi ao cartório no dia seguinte e enumerou os cinco filhos que o pai deixava. Magdalena encabeça a lista. Duas das filhas s
-2 CONC e casaram com irmãos. Em 1915, Rosa assinou “Roza Dalmas” ao se casar com Vincenzo Dazzi em Monte Belo. A irmã Magdalena se casou com Luiz Dazzi em 1921. No livro da hospedaria, a indicação de onde vinha o navio qua
-2 CONC se desapareceu na margem. Nas três folhas seguintes a mesma palavra volta a aparecer, provavelmente Gênova. A escrita muda para Lisboa quando começam os passageiros de outro vapor.
 1 NOTE A lista do Scrivia termina no nº 6502, na folha 3 do livro seguinte. A comparação das margens favorece a leitura Genova no nº 6399. É a procedência do navio, sem indicação da aldeia de nascimento. Os últimos 72 nome
 2 CONC s não esclarecem a identidade do nº 6403.
 1 SOUR @S514@
 1 NOTE As folhas 199 e 200 do livro 9 da Ilha das Flores cobrem os 64 nomes imediatamente anteriores a Felice. O nº 6398 fecha a folha 200 com Sante. A mãe de Felice não foi identificada nesse trecho. A comparação dos alga
 2 CONC rismos favorece três meses para Maria no nº 6401, contra um mês na lista de embarque.
 1 SOUR @S534@
+1 NOTE Em 22 de novembro de 1883, três gerações de uma família embarcaram em Gênova. A lista do Scrivia chama o lavrador de Del Mas Felice. Logo abaixo vêm sua mãe Teresa, sua mulher, também Teresa, e Maria, a filha de u
+2 CONC m mês. No Rio, em 15 de dezembro, a hospedaria da Ilha das Flores registrou um Felice de 26 anos junto de Teresa e da pequena Maria. No dia 18 a família saiu com destino a Porto Alegre. A idade combina com a que Joã
+2 CONC o declarou para o pai em 1930. Falta um registro que ligue o passageiro ao lote 4 de Monte Belo. O filho João o chamou de Felix Dal Mas. A família cultivava o lote 4 da Linha Fernandes Lima, em Monte Belo. Foi ali
+2 CONC , em casa, que Felix morreu em 8 de outubro de 1930, aos 73 anos, segundo o registro. João foi ao cartório no dia seguinte e enumerou os cinco filhos que o pai deixava. Magdalena encabeça a lista. Duas das filhas s
+2 CONC e casaram com irmãos. Em 1915, Rosa assinou “Roza Dalmas” ao se casar com Vincenzo Dazzi em Monte Belo. A irmã Magdalena se casou com Luiz Dazzi em 1921. No livro da hospedaria, a indicação de onde vinha o navio qua
+2 CONC se desapareceu na margem. Nas três folhas seguintes a mesma palavra volta a aparecer, provavelmente Gênova. A escrita muda para Lisboa quando começam os passageiros de outro vapor. João, o filho que morava no lot
+2 CONC e 4 da Linha Fernandes Lima, contou que Felix morreu em casa às cinco da tarde. José Migliorini precisou assinar por João. A explicação ficou no fim de uma folha e as assinaturas no começo da outra.
 0 @I139@ INDI
 1 NAME Teresa /Brancher/
 1 NAME Thereza /Branchez/
@@ -3528,9 +3576,9 @@
 2 CONC das ao batismo da mãe e ao da filha.
 1 NOTE As idades dadas no casamento da filha em 1921 divergem dos óbitos. As localidades e os anos de nascimento seguem os perfis e ainda dependem dos registros italianos.
 1 NOTE Thereza Brancher, nascida na Itália, viveu com Felix Dal Mas no lote 4 da Linha Fernandes Lima. Depois de ficar viúva, continuou ali. Em 11 de agosto de 1933, o filho João declarou sua morte em casa, aos 83 anos. O escrivã
-2 CONC o anotou que ela deixou bens e que seria sepultada no cemitério da mesma linha. A filha Magdalena aparece com 44 anos.
+2 CONC o anotou que ela não deixou bens e que seria sepultada no cemitério da mesma linha. A filha Magdalena aparece com 44 anos.
 1 NOTE Thereza Brancher, nascida na Itália, viveu com Felix Dal Mas no lote 4 da Linha Fernandes Lima. Depois de ficar viúva, continuou ali. Em 11 de agosto de 1933, o filho João declarou sua morte em casa, aos 83 anos
-2 CONC . O escrivão anotou que ela deixou bens e que seria sepultada no cemitério da mesma linha. A filha Magdalena aparece com 44 anos. Duas das filhas se casaram com irmãos. Em 1915, Rosa assinou “Roza Dalmas” ao se casa
+2 CONC . O escrivão anotou que ela não deixou bens e que seria sepultada no cemitério da mesma linha. A filha Magdalena aparece com 44 anos. Duas das filhas se casaram com irmãos. Em 1915, Rosa assinou “Roza Dalmas” ao se casa
 2 CONC r com Vincenzo Dazzi em Monte Belo. A irmã Magdalena se casou com Luiz Dazzi em 1921.
 1 SOUR @S472@
 1 SOUR @S473@
@@ -3547,11 +3595,6 @@
 2 DATE 22 NOV 1883
 2 PLAC Genova, Ligúria, Itália
 2 SOUR @S500@
-1 NOTE O pequeno detalhe que distingue as duas Teresas na relação do Scrivia é a palavra antes do nome. A mais jovem, de 23 anos, está identificada como esposa de Felice. Logo abaixo vem Maria, a filha de um mês. Se fore
-2 CONC m os pais de Magdalena, sua mãe teria nascido por volta de 1860. É uma terceira estimativa, entre as que vêm do casamento da filha e do próprio óbito. Thereza Brancher, nascida na Itália, viveu com Felix Dal Mas n
-2 CONC o lote 4 da Linha Fernandes Lima. Depois de ficar viúva, continuou ali. Em 11 de agosto de 1933, o filho João declarou sua morte em casa, aos 83 anos. O escrivão anotou que ela deixou bens e que seria sepultada no c
-2 CONC emitério da mesma linha. A filha Magdalena aparece com 44 anos. Duas das filhas se casaram com irmãos. Em 1915, Rosa assinou “Roza Dalmas” ao se casar com Vincenzo Dazzi em Monte Belo. A irmã Magdalena se casou co
-2 CONC m Luiz Dazzi em 1921.
 1 NOTE No nº 1014 consta “mogl”, abreviação de moglie, esposa. O rol omite o sobrenome de solteira. Procurar o casamento de Felice e Teresa na região de Trichiana e testar a filiação da criança.
 1 SOUR @S500@
 1 NOTE A lista do Scrivia termina no nº 6502, na folha 3 do livro seguinte. A comparação das margens favorece a leitura Genova no nº 6399. É a procedência do navio, sem indicação da aldeia de nascimento. Os últimos 72 nome
@@ -3560,6 +3603,13 @@
 1 NOTE As folhas 199 e 200 do livro 9 da Ilha das Flores cobrem os 64 nomes imediatamente anteriores a Felice. O nº 6398 fecha a folha 200 com Sante. A mãe de Felice não foi identificada nesse trecho. A comparação dos alga
 2 CONC rismos favorece três meses para Maria no nº 6401, contra um mês na lista de embarque.
 1 SOUR @S534@
+1 NOTE O pequeno detalhe que distingue as duas Teresas na relação do Scrivia é a palavra antes do nome. A mais jovem, de 23 anos, está identificada como esposa de Felice. Logo abaixo vem Maria, a filha de um mês. Se fore
+2 CONC m os pais de Magdalena, sua mãe teria nascido por volta de 1860. É uma terceira estimativa, entre as que vêm do casamento da filha e do próprio óbito. Thereza Brancher, nascida na Itália, viveu com Felix Dal Mas n
+2 CONC o lote 4 da Linha Fernandes Lima. Depois de ficar viúva, continuou ali. Em 11 de agosto de 1933, o filho João declarou sua morte em casa, aos 83 anos. Para saber o que João contou ao escrivão é preciso virar a folha
+2 CONC . Depois de listar os cinco filhos, o termo diz que Thereza não deixou bens. O enterro estava previsto no cemitério da linha. A filha Magdalena aparece com 44 anos. Duas das filhas se casaram com irmãos. Em 1915, Ro
+2 CONC sa assinou “Roza Dalmas” ao se casar com Vincenzo Dazzi em Monte Belo. A irmã Magdalena se casou com Luiz Dazzi em 1921.
+1 NOTE A negativa está na folha 158 verso, depois da idade de Antonia. O trecho sobre os bens de José Balbinot fecha o termo anterior. A idade de Thereza foi acrescentada na entrelinha e confirmada no final pelo escrivão
+2 CONC . A hora do falecimento é de leitura incerta.
 0 @I140@ INDI
 1 NAME Davina /Dazzi/
 1 SEX F
@@ -3900,12 +3950,15 @@
 1 NOTE A matrícula paulista é do dia 23 de dezembro de 1888. O Fortunata R. seguiu de Santos para o Rio, onde a visita de bordo foi registrada no dia 26. Os seis passageiros da relação carioca desembarcaram no Rio.
 1 SOUR @S507@
 1 SOUR @S513@
+1 SOUR @S530@
+1 SOUR @S529@
 1 NOTE Giovanni nasceu em Pedergnaga, em 1846. No dia 23 de dezembro de 1888, Giovanni entrou com a família na hospedaria de São Paulo. A matrícula o apresenta como agricultor de 42 anos, vindo de Santos. Em 1906, o filh
 2 CONC o Baptista declarou a morte do pai em Campestre, no Rio Grande do Sul. Em São Paulo, a matrícula 01193 do livro 16 permite localizar os oito viajantes do Fortunata R. À frente do grupo, o nome de Giovanni, de 42 ano
 2 CONC s. No fim, logo depois de Faustina, o de Luigi. Em 1932 o neto Affonso deu o nome do avô na forma portuguesa, João Anselmini. João e Catharina aparecem como avós maternos nas certidões dos irmãos Stefano e João Bapt
-2 CONC ista Malabarba, nascidos na Boa Vista em 1903 e 1910. Uma das certidões ficou guardada por mais de duas décadas até o pedido de casamento.
-1 SOUR @S530@
-1 SOUR @S529@
+2 CONC ista Malabarba, nascidos na Boa Vista em 1903 e 1910. Uma das certidões ficou guardada por mais de duas décadas até o pedido de casamento. Seis anos depois da morte de Giovanni em Campestre, Luiz voltou ao cartóri
+2 CONC o do mesmo distrito. Foi registrar um filho, João Baptista. Na certidão, o nome do avô aparece em português, João Anselmini, ao lado de Catharina Bertoglio. O casal reaparece no nascimento de Albina Angela em 1915.
+1 SOUR @S555@
+1 SOUR @S556@
 0 @I203@ INDI
 1 NAME Catterina /Bertoglio/
 1 NAME Caterina /Bertoglio/
@@ -3929,7 +3982,6 @@
 2 TYPE FamilySearch
 1 NOTE O óbito de Giovanni cita Catterina como esposa. O nascimento da neta Maria Catharina menciona João e Catarina Anselmini como avós paternos. A divergência com Maria no óbito de Battista ainda merece conferência.
 1 NOTE Na hospedaria, a idade registrada foi de 40 anos. O índice registra Santos como procedência e Fortunata R como navio. A matrícula comprova a presença em São Paulo nessa data. O campo de destino está em branco.
-1 NOTE Caterina aparece como esposa, sem sobrenome de solteira na matrícula paulista. Bertoglio vem do perfil.
 1 SOUR @S257@
 1 SOUR @S252@
 1 SOUR @S253@
@@ -3944,12 +3996,16 @@
 1 NOTE A matrícula paulista é do dia 23 de dezembro de 1888. O Fortunata R. seguiu de Santos para o Rio, onde a visita de bordo foi registrada no dia 26. Os seis passageiros da relação carioca desembarcaram no Rio.
 1 SOUR @S507@
 1 SOUR @S513@
-1 NOTE Catterina teria nascido na Itália, em 1848. Na segunda linha da família 01193, Caterina tem 40 anos e aparece como esposa de Giovanni. Em 1906, o registro gaúcho volta a nomear Catterina. O livro paulista não inform
-2 CONC a o sobrenome de solteira. Catterina teria falecido em Montenegro, em 27 de janeiro de 1920. A matrícula 01193 começa com Giovanni e Caterina e termina com o pequeno Luigi. Na folha de São Paulo ela tinha quarenta a
-2 CONC nos, e o filho Battista, treze. O neto Affonso a chamou de Catharina quando declarou o próprio nascimento em 1932. João e Catharina aparecem como avós maternos nas certidões dos irmãos Stefano e João Baptista Malaba
-2 CONC rba, nascidos na Boa Vista em 1903 e 1910. Uma das certidões ficou guardada por mais de duas décadas até o pedido de casamento.
 1 SOUR @S530@
 1 SOUR @S529@
+1 NOTE Filiação de Battista O óbito de Battista dá Maria. A matrícula paulista só traz Caterina. Em Campestre, dois registros dos filhos de Luiz dão João Anselmini e Catharina Bertoglio como avós paternos. Conferir o nasci
+2 CONC mento de Battista ou a habilitação de casamento com Lucia.
+1 NOTE Dois dias antes do Natal de 1888, a família de Catterina já estava em São Paulo. A hospedaria registrou a entrada no dia 23. Ela tinha quarenta anos e viajava com Giovanni e as crianças. O funcionário escreveu só Ca
+2 CONC terina. O sobrenome aparece por extenso em duas certidões do Rio Grande do Sul, apresentadas décadas mais tarde nos casamentos de dois netos. Em 1912, ao registrar João Baptista em Campestre, Luiz deu os nomes dos a
+2 CONC vós paternos do menino. Eram João Anselmini e Catharina Bertoglio. Quando nasceu a irmã Albina Angela, em 1915, o cartório escreveu os mesmos nomes. A folha da menina ficou guardada quase dezenove anos até o casamen
+2 CONC to. O ano de 1848 na Itália e o falecimento em Montenegro em 27 de janeiro de 1920 ainda pedem confirmação.
+1 SOUR @S555@
+1 SOUR @S556@
 0 @I204@ INDI
 1 NAME Giuseppe /Anselmini/
 1 SEX M
@@ -4041,14 +4097,19 @@
 1 NOTE A certidão do filho é uma terceira fonte sobre o nome da mãe de Battista. O informe do navio tem só os passageiros que desembarcaram no Rio. Não comprova que os oito tenham passado pela capital.
 1 SOUR @S507@
 1 SOUR @S513@
+1 SOUR @S529@
+1 SOUR @S530@
+1 NOTE Caterina ou Maria? Em 1932, Affonso deu os nomes João e Catharina Anselmini. Em 1946, o óbito de Battista dá Maria como mãe. Os filhos de Luiz tinham por avó Catharina Bertoglio. Falta confirmar se ela também era mã
+2 CONC e de Battista. Procurar o nascimento de Battista em Pedergnaga, Brescia, entre 1874 e 1876. Verificar o sobrenome da mãe.
 1 NOTE Battista tinha 13 anos na hospedaria de São Paulo. No óbito de 1946, o filho Daniele informou que o pai tinha 71 e era natural da Itália. As duas idades apontam para um nascimento por volta de 1875. Ao registrar o p
 2 CONC róprio nascimento, o filho Affonso nomeou os pais de Battista como João e Catharina Anselmini. A declaração ajuda a explicar quem era a Caterina da matrícula. Ainda falta a certidão italiana de Battista. Em 1932, qu
 2 CONC ando Alfonso se casou, a família morava no nº 25 da Boa Vista. Os pais da noiva viviam no nº 23. Quando foi ao cartório de Campestre em 1906 comunicar a morte do pai, assinou com o sobrenome primeiro, Anselmini Batt
 2 CONC ista. Em 23 de dezembro de 1888, o nome de Battista ficou entre os de Giuseppe e Lucia na folha 184 da hospedaria. Era o quarto dos oito viajantes que o índice do Fortunata R. reúne com Giovanni. Três dias depois d
 2 CONC a matrícula em São Paulo, o Fortunata R. chegou ao Rio, vindo de Santos. O inspetor anotou que não houve mortes na viagem. Na certidão de João Baptista, filho de sua irmã Lucia, os avós maternos também são João e Ca
-2 CONC tharina. Na lista de proprietários da Boa Vista, o nome Baptista Anselmini aparece logo abaixo de Angela Malabarba.
-1 SOUR @S529@
-1 SOUR @S530@
+2 CONC tharina. Na lista de proprietários da Boa Vista, o nome Baptista Anselmini aparece logo abaixo de Angela Malabarba. Ao registrar a morte de Giovanni em 1906, Battista incluiu Luigi entre os filhos. Seis anos depois
+2 CONC , em Campestre, Luiz indicou João e Catharina Bertoglio como avós de seu menino. O nome do bebê também era João Baptista.
+1 SOUR @S555@
+1 SOUR @S556@
 0 @I206@ INDI
 1 NAME Lucia /Anselmini/
 1 SEX F
@@ -4122,6 +4183,46 @@
 1 SOUR @S1625@
 1 NOTE A matrícula paulista é do dia 23 de dezembro de 1888. O Fortunata R. seguiu de Santos para o Rio, onde a visita de bordo foi registrada no dia 26. Os seis passageiros da relação carioca desembarcaram no Rio.
 1 SOUR @S513@
+1 OBJE
+2 FILE Album/assinaturas/207.jpg
+3 FORM jpg
+3 TITL Assinatura de Luigi Anselmini
+1 NAME Luiz /Anselmini/
+1 FAMS @F920@
+1 NOTE Em que ano nasceu Luiz? Os dois filhos deram o mesmo dia e mês, mas dois anos diferentes. A tradição dos Salvi sugere uma terceira data. Conferir o nascimento em Pedergnaga, também grafado Pedernaga, e o casamento r
+2 CONC eligioso de 1920.
+1 EVEN
+2 TYPE Registro do filho João Baptista
+2 DATE 23 OCT 1912
+2 PLAC Campestre, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 EVEN
+2 TYPE Residência
+2 DATE 20 APR 1915
+2 PLAC Campestre, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S556@
+1 EVEN
+2 TYPE Consentimento para o casamento de Albina
+2 DATE 15 FEB 1934
+2 PLAC Estação São Salvador, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S556@
+1 EVEN
+2 TYPE Residência
+2 DATE 1935
+2 PLAC Garibaldi, Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 NOTE Luigi tinha nove anos na matrícula da hospedaria em São Paulo, em dezembro de 1888. A abreviatura junto ao nome é diferente das anteriores. O índice do museu a interpreta como filho adotivo. Em Campestre, em 1906, B
+2 CONC attista incluiu Luigi entre os filhos de Giovanni. Em 1912, o agricultor italiano que o cartório chama de Luiz contou que seu menino João Baptista nascera em casa às três da madrugada. Em 1915 veio Albina Angela, a
+2 CONC o meio-dia. Os dois registros chamam João Anselmini e Catharina Bertoglio de avós paternos. Antonia, a mãe das crianças, morreu em 1919. Quando Albina quis casar, ainda menor, o pai escreveu seu nome sobre as estamp
+2 CONC ilhas da autorização. Ele morava então no município de Garibaldi. Uma história da família Salvi menciona um Luiz Anselmini que se casou com Christina Bianchet em 1920 e morreu em Carlos Barbosa em 1947. O registro d
+2 CONC o segundo casamento poderia esclarecer se era o pai de Albina.
+1 NOTE A identificação de Luiz com Luigi se apoia nos nomes do casal, na origem italiana, no distrito de Campestre e no óbito de Giovanni. A matrícula, as certidões dos netos e o óbito não distinguem filiação biológica d
+2 CONC e adoção formal. As habilitações divergem entre 20 de março de 1878 e 20 de março de 1876. A idade de nove anos em 1888 é compatível com 1879, ano mantido como hipótese.
+1 SOUR @S555@
+1 SOUR @S556@
+1 SOUR @S557@
+1 SOUR @S558@
+1 SOUR @S565@
 0 @I208@ INDI
 1 NAME Augusta /Anselmini/
 1 SEX F
@@ -4141,6 +4242,10 @@
 1 SOUR @S55@
 1 SOUR @S34@
 1 SOUR @S1477@
+1 NOTE Augusta teria nascido em 1880. O perfil de Giovanni traz uma filha chamada Augusta. Ela não aparece com esse nome na matrícula de 1888. A última filha citada em 1906 parece chamar-se Agostina. As grafias e as idade
+2 CONC s pedem uma nova conferência. Augusta teria falecido em 1966. Ao comunicar a morte de Giovanni em 1906, Battista citou uma irmã chamada Agostina. O nome do marido parece ser Ungareto Primo. Um Primo Ongaratto aparec
+2 CONC e na Picada Porco Magro em 1920. A lista não diz com quem ele se casou.
+1 SOUR @S254@
 0 @I209@ INDI
 1 NAME Bonifacio /Anselmini/
 1 SEX M
@@ -4189,6 +4294,10 @@
 1 SOUR @S1622@
 1 NOTE A matrícula paulista é do dia 23 de dezembro de 1888. O Fortunata R. seguiu de Santos para o Rio, onde a visita de bordo foi registrada no dia 26. Os seis passageiros da relação carioca desembarcaram no Rio.
 1 SOUR @S513@
+1 NOTE Faustina teria nascido em 1883. Aos 5 anos, Faustina era a criança mais nova no grupo registrado em São Paulo. Seu nome está entre Bonifacio e Luigi. O nome parecido na certidão de 1906 ainda não permite identifica
+2 CONC r Faustina com Augusta. Ao comunicar a morte de Giovanni em 1906, Battista citou uma irmã chamada Agostina. O nome do marido parece ser Ungareto Primo. Um Primo Ongaratto aparece na Picada Porco Magro em 1920. A lis
+2 CONC ta não diz com quem ele se casou.
+1 SOUR @S254@
 0 @I211@ INDI
 1 NAME Lucia /Malabarba/
 1 SEX F
@@ -5697,8 +5806,9 @@
 1 SOUR @S61@
 1 SOUR @S62@
 1 SOUR @S1467@
-1 NOTE João nasceu em São Vendelino, em 22 de outubro de 1896. No assento de nascimento, o escrivão também mencionou a irmã, Margarida Carolina. O pai, Augusto, assinou no pé da folha. No registro de Augusto, em 1952, lê-se “J
-2 CONC oão, casado” na relação de filhos. João morreu em 1960.
+1 NOTE João nasceu em São Vendelino, em 22 de outubro de 1896. No assento de nascimento, o escrivão também mencionou a irmã, Margarida Carolina. O pai, Augusto, assinou no pé da folha. No registro de Augusto, em 1952, lê-s
+2 CONC e “João, casado” na relação de filhos. João morreu em 1960. A lista de 1920 traz o nome João Fahl duas vezes em Estrela, na Linha Garibaldi e na sequência de Picada Harmonia. Nenhuma das linhas informa a idade o
+2 CONC u a filiação do proprietário. É cedo para escolher uma delas.
 0 @I337@ INDI
 1 NAME Maria /Fahl/
 1 SEX F
@@ -6254,6 +6364,10 @@
 1 SOUR @S251@
 1 SOUR @S91@
 1 SOUR @S108@
+1 NOTE Elisabeth nasceu em Wolfersweiler, em 20 de julho de 1850. A família de Elisabeth aparece no relato do encontro dos Gisch. A ficha de Oldenburg situa Elisabeth em Picada Feliz em 1869. O anuário de St. Wendel tra
+2 CONC z o nome do marido, Lorenz ten Baas. A data do casamento ficou em branco. O arquivo do Palatinado guardou um detalhe do sobrenome do marido. A ficha começa com Baas, mas, no espaço das fontes, alguém lembrou de acre
+2 CONC scentar o pequeno “ten”.
+1 SOUR @S561@
 0 @I409@ INDI
 1 NAME Wilhelmine /Geiß/
 1 SEX F
@@ -6838,6 +6952,9 @@
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S251@
 1 SOUR @S145@
+1 NOTE Lorenz trabalhava como colono. A ficha de Oldenburg o liga a Elisabeth Gisch em Picada Feliz, em 1869. Na ficha que o liga a Elisabeth, o arquivo alemão remete a Gelderland, nos Países Baixos. O título encurta o nom
+2 CONC e para Lorenz Baas e uma nota no fim repõe o “ten”. A ficha não informa a cidade onde nasceu.
+1 SOUR @S561@
 0 @I450@ INDI
 1 NAME Carl /Wentz/
 1 SEX M
@@ -6923,6 +7040,10 @@
 1 NOTE A identificação vem da ficha I177823 da base de emigrantes de Oldenburg.
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S156@
+1 NOTE Peter nasceu em Gimbweiler, em 30 de junho de 1837. Na família de Karl Wenz e Maria Kunz, o nascimento de Peter aconteceu cerca de 2 anos antes do de Christian. Jacob Wentz também fazia parte desse grupo de irmãos
+2 CONC . No batismo de August Friedrich Gens, em julho de 1874, um dos padrinhos se chamava Peter Wentz. A certidão não informa a idade ou os pais do padrinho. Não dá para saber se era este Peter.
+1 SOUR @S554@
+1 SOUR @S566@
 0 @I457@ INDI
 1 NAME Christian /Wentz/
 1 SEX M
@@ -8217,8 +8338,9 @@
 1 SOUR @S353@
 1 SOUR @S359@
 1 NOTE As listas de 1930 e 1933 confirmam a posição na família. O ano de nascimento segue o perfil anterior e pode divergir das idades declaradas.
-1 NOTE Francisco nasceu em 1892. Na família de Felice Dal Mas e Teresa Brancher, Francisco tinha entre os irmãos Maria, Magdalena e Giovanni. Nas listas que João levou ao cartório, Francisco vem depois de Magdalena. Em 1930 aparec
-2 CONC e com 39 anos e em 1933 com 41.
+1 NOTE Francisco aparece em segundo lugar nas duas listas que João deu ao cartório, logo depois de Magdalena. Tinha 39 anos em outubro de 1930 e 41 em agosto de 1933. Se as duas idades estiverem certas, fazia aniversário e
+2 CONC ntre agosto e outubro e nasceu em 1891. A árvore da família sugere 1892.
+1 NOTE Investigar de 12 de agosto a 9 de outubro de 1891. A janela vem das datas em que o irmão declarou os dois óbitos. Manter 1892 apenas como a estimativa anterior.
 0 @I622@ INDI
 1 NAME Giovanni /Dal Mas/
 1 NAME João /Dal Mas/
@@ -8241,10 +8363,21 @@
 1 SOUR @S358@
 1 SOUR @S353@
 1 SOUR @S359@
-1 NOTE O vínculo entre os nomes João e Giovanni se apoia nos pais e nas idades. Em 1930 outra pessoa assinou a rogo. Em 1933 há uma assinatura de João, mantida apenas no registro.
 1 NOTE As listas de 1930 e 1933 confirmam a posição na família. O ano de nascimento segue o perfil anterior e pode divergir das idades declaradas.
-1 NOTE Nos dois óbitos dos pais, o filho que foi ao cartório se apresentou como João Dal Mas, agricultor do lote 4 da Linha Fernandes Lima. Em 1930 declarou ter 36 anos na relação dos filhos. Três anos depois, aparece com 39. A
-2 CONC s idades combinam com o Giovanni de 1894 que consta na árvore da família.
+1 OBJE
+2 FILE Album/assinaturas/622.jpg
+3 FORM jpg
+3 TITL Assinatura de Giovanni Dal Mas
+1 NAME João /Dalmas/
+1 EVEN
+2 TYPE Assinatura no óbito da mãe
+2 DATE 11 AUG 1933
+2 PLAC Monte Belo, Bento Gonçalves, Rio Grande do Sul, Brasil
+2 SOUR @S359@
+1 NOTE Em outubro de 1930, João Dal Mas saiu do lote 4 da Linha Fernandes Lima para comunicar a morte do pai. O escrivão explicou por que o nome de João não estava no fim do termo. José Migliorini assinara a pedido dele, p
+2 CONC or não saber escrever. Em agosto de 1933, no mesmo cartório, a história termina de outro jeito. Depois de registrar a morte da mãe e de dar as idades dos cinco filhos, incluindo a sua, foi o próprio João quem assino
+2 CONC u. Ele tinha 39 anos.
+1 NOTE A identificação com Giovanni vem da filiação, do lote e da idade. A firma de 1933 é a de João Dalmas. O registro de 1930 não contém sua assinatura. Os termos não explicam o que mudou nesses três anos.
 0 @I889@ INDI
 1 NAME Antônia /Dal Mas/
 1 SEX F
@@ -8259,7 +8392,9 @@
 1 SOUR @S353@
 1 SOUR @S359@
 1 NOTE Leitura provisória do nome e da última vogal nos dois manuscritos. O ano é uma estimativa pelas idades declaradas.
-1 NOTE Na relação de filhos de Felix e Teresa, o último nome vem logo depois de Rosa. Em 1930, o escrivão lhe atribuiu 30 anos. Três anos depois, na mesma posição da lista, registrou 33. A leitura mais provável do prenome é Antônia.
+1 NOTE Depois de Rosa, o escrivão anotou Antonia Dal Mas. Ela era a mais nova dos cinco filhos que João enumerou nos dois registros. Em outubro de 1930 tinha trinta anos. Quando perdeu a mãe, em agosto de 1933, tinha trint
+2 CONC a e três.
+1 NOTE Se ambas as idades estiverem exatas, procurar o registro entre outubro de 1899 e agosto de 1900.
 0 @I623@ INDI
 1 NAME Rosa /Dal Mas/
 1 NAME Roza /Dalmas/
@@ -8509,6 +8644,13 @@
 2 DATE 28 APR 1907
 2 PLAC Picada Hartz, Rio Grande do Sul, Brasil
 2 SOUR @S541@
+1 NOTE A ficha de Walter Theodor dá Campo Vicente como lugar do nascimento. No casamento ele declarou Parobé. Guardar a naturalidade declarada até a leitura do termo de março e do batismo de abril de 1907. O terceiro padri
+2 CONC nho proposto, Rudolf Gross, pode ser o irmão de Bertha.
+1 SOUR @S540@
+1 SOUR @S541@
+1 SOUR @S542@
+1 SOUR @S546@
+1 SOUR @S543@
 1 NOTE No casamento com Hilda, Walter declarou que nasceu em Parobé em 10 de março de 1907. Para o batismo, uma anotação de família aponta 28 de abril na comunidade de Picada Hartz. Um dos padrinhos sugeridos, João Peter O
 2 CONC tto Schmidt, tem quase o mesmo nome do negociante que assinou com o pai de Walter em 1902. Onze anos depois, os dois nomes voltaram a aparecer juntos, desta vez num anúncio sobre uma venda em Campo Vicente. Foi o se
 2 CONC gundo dos seis filhos que Germano enumerou no cartório em 1939. Aos três anos e meio, já aparece a cavalo numa foto de 1910. O cavalo era o Petiço. Anos depois, ao se mudar para Rio Ligeiro, Walter foi a pé com o pa
@@ -8517,20 +8659,17 @@
 2 CONC rgas. Em agosto de 1941, o caçula João Henrique se casou num dia de chuva. Ao explicar por que vários irmãos não vieram, ele falou da distância até Santa Catarina. Não disse quais deles já moravam lá. Na Linha Laur
 2 CONC o Müller, em Concórdia, o casal perdeu uma menina ao nascer em 1951. Dois anos depois, no salão de Edvino Jung, tinha sede a Sociedade de Cantores Alegria. Cabia ao diretor de canto, Walter Theodoro Falk, orientar o
 2 CONC s ensaios e indicar quem merecia uma bolsa de estudos. O estatuto previa ainda que o grupo estivesse presente em nascimentos, casamentos e funerais das famílias associadas. Em Lajeado Paulino havia outra sociedade
-2 CONC , a Alerta, com um Reinoldo Fahl na diretoria em 1951. Em 1954, o Estado admitiu um professor com esse nome na escola da linha, por 23 cruzeiros ao dia. A auxiliar Anália dos Santos Zanuner entrou na mesma data, 1
-2 CONC 6 de março. O nome e a pequena localidade sugerem que o professor e o diretor de canto eram o Walter desta família. Em novembro de 1954, o nome de Walter Theodoro Falk abre uma lista de salário-família com o valor d
-2 CONC e Cr$ 1.500,00. Em 1965, num registro do salário-família do professor, aparece um prenome que merece atenção. Harri deixou de constar como dependente por ter atingido a maioridade. Em 1972, a mesma escola de Concórd
-2 CONC ia aparece ao lado de Valter Theodoro Falk e de outra dependente, Alzira. A baixa dela por maioridade tem data de 12 de agosto. Os jornais só dão os prenomes de Harri e Alzira. O parentesco continua em aberto. Quand
-2 CONC o João Henrique escreveu suas lembranças, Walter ainda guardava o baú de tampa chata que os irmãos cobriam com um pelego e disputavam para deitar. Viúvo e aposentado, Walter morreu em Getúlio Vargas em 19 de novembr
-2 CONC o de 1985. O óbito menciona dez filhos. O nome do avô de Walter aparece de duas maneiras no mesmo papel. Na véspera do Natal de 1913, ao autorizar o casamento da filha Frida, ele se apresentou como Eduardo H. Fal
-2 CONC k e assinou Henrique Eduardo Falk.
-1 NOTE A ficha de Walter Theodor dá Campo Vicente como lugar do nascimento. No casamento ele declarou Parobé. Guardar a naturalidade declarada até a leitura do termo de março e do batismo de abril de 1907. O terceiro padri
-2 CONC nho proposto, Rudolf Gross, pode ser o irmão de Bertha.
-1 SOUR @S540@
-1 SOUR @S541@
-1 SOUR @S542@
-1 SOUR @S546@
-1 SOUR @S543@
+2 CONC , a Alerta, com um Reinoldo Fahl na diretoria em 1951. Em 1954, o Estado admitiu Walter Teodoro Falk como professor da escola da Linha Lauro Müller, por 23 cruzeiros ao dia. A auxiliar Anália dos Santos Zanuner entr
+2 CONC ou na mesma data, 16 de março. O nome e a pequena localidade sugerem que o professor e o diretor de canto eram o Walter desta família. Em novembro de 1954, o nome de Walter Theodoro Falk abre uma lista de salário-fa
+2 CONC mília com o valor de Cr$ 1.500,00. Três anos depois, em 1957, uma lei descreveu o terreno destinado a uma escola pública na linha. Eram 2.500 metros quadrados junto à estrada da Barra do Pinhal. Ainda falta descobri
+2 CONC r em que prédio Walter dava aula. Em 1965, num registro do salário-família do professor, aparece um prenome que merece atenção. Harri deixou de constar como dependente por ter atingido a maioridade. Em 1972, a mesm
+2 CONC a escola de Concórdia aparece ao lado de Valter Theodoro Falk e de outra dependente, Alzira. A baixa dela por maioridade tem data de 12 de agosto. Os jornais só dão os prenomes de Harri e Alzira. O parentesco contin
+2 CONC ua em aberto. Quando João Henrique escreveu suas lembranças, Walter ainda guardava o baú de tampa chata que os irmãos cobriam com um pelego e disputavam para deitar. Viúvo e aposentado, Walter morreu em Getúlio Varg
+2 CONC as em 19 de novembro de 1985. O óbito menciona dez filhos. O nome do avô de Walter aparece de duas maneiras no mesmo papel. Na véspera do Natal de 1913, ao autorizar o casamento da filha Frida, ele se apresentou com
+2 CONC o Eduardo H. Falk e assinou Henrique Eduardo Falk. Em 1901, uma viúva chamada Carolina Gross certificou por escrito a idade de um alfaiate que pode ter sido Henrique, o tio mais velho de Walter.
+1 NOTE A Lei nº 1.639 autorizou a doação. Procurar a escritura, as plantas e os registros de obras no lote 1.237. A data no cabeçalho e no fim da lei impressa é 18 de junho de 1957.
+1 SOUR @S567@
+1 SOUR @S553@
 0 @I631@ INDI
 1 NAME Hilda /Klitzke/
 1 NAME Hilda /Falk/
@@ -8601,16 +8740,22 @@
 1 SOUR @S519@
 1 NOTE Onde Hilda morreu? O ano de 1976 aparece na árvore da família. Em 1985 Walter já era viúvo. Conferir o registro em Getúlio Vargas e Concórdia, incluindo as formas Hilda Falk e Hilda Klitzke Falk. Para o nascimento
 2 CONC , procurar em Santo Amaro e Margem de Taquari, com Gustavo e Idalina.
-1 NOTE Hilda nasceu em Santo Amaro, no Rio Grande do Sul, em 7 de setembro de 1914. Hilda tinha quase três meses quando morreu a avó paterna, Margarida. O avô Frederico informou que a sepultaram em Santo Amaro. Naquele mes
-2 CONC mo ano, em Rio Pardo, ele aparece como inventariante de Margarida. Na fotografia do casamento de Irene, em julho de 1934, Hilda tem 19 anos. Ela está em pé, entre Edith Celina e Walter, atrás dos pais da noiva. Sei
-2 CONC s dias antes de completar 22 anos, casou-se com Walter Falk. A família morava então na sede de Sete de Setembro, no município de Getúlio Vargas. No talão do casamento, logo abaixo dos nomes de Gustavo e Idalina, lê-
-2 CONC se o nome que ela passaria a usar, Hilda Klitzke Falk. Em 30 de julho de 1937, foi a vez do irmão mais velho dela, Adolpho, casar com a mesma Edith Celina, irmã de Walter. Até as naturalidades se repetem nos dois ca
-2 CONC samentos. Hilda e Adolpho nasceram em Santo Amaro, Walter e Celina em Parobé. Em 1939, ao registrar a morte do pai, o irmão Baldoino mencionou Hilda em segundo lugar entre catorze filhos. Em outubro de 1951, Hild
-2 CONC a e Walter viviam na Linha Lauro Müller, em Concórdia, onde perderam uma menina ao nascer. A árvore em que a família reconheceu Erica Lorena também menciona Werner Erich. A mesma árvore indica 1976 como ano da mort
-2 CONC e de Hilda. O nome Santo Amaro no casamento deixa em aberto o lugar exato em que Hilda nasceu. Na época, o município incluía tanto a sede quanto o distrito de Margem de Taquari. Vale procurar a menina nos dois livro
-2 CONC s.
 1 SOUR @S548@
 1 SOUR @S543@
+1 NOTE Hilda nasceu em Santo Amaro, no Rio Grande do Sul, em 7 de setembro de 1914. Hilda tinha quase três meses quando morreu a avó paterna, Margarida. O avô Frederico informou que a sepultaram em Santo Amaro. Naquele mes
+2 CONC mo ano, em Rio Pardo, ele aparece como inventariante de Margarida. Hilda estava a poucos dias de completar seis anos quando um Gustavo Klitzke apareceu na lista de Rio do Peixe, em Passo Fundo. Em julho daquele an
+2 CONC o seu pai registrara a irmã Catharina no mesmo município. O censo não menciona as meninas. Na fotografia do casamento de Irene, em julho de 1934, Hilda tem 19 anos. Ela está em pé, entre Edith Celina e Walter, atrá
+2 CONC s dos pais da noiva. Seis dias antes de completar 22 anos, casou-se com Walter Falk. A família morava então na sede de Sete de Setembro, no município de Getúlio Vargas. No talão do casamento, logo abaixo dos nomes d
+2 CONC e Gustavo e Idalina, lê-se o nome que ela passaria a usar, Hilda Klitzke Falk. Em 30 de julho de 1937, foi a vez do irmão mais velho dela, Adolpho, casar com a mesma Edith Celina, irmã de Walter. Até as naturalidade
+2 CONC s se repetem nos dois casamentos. Hilda e Adolpho nasceram em Santo Amaro, Walter e Celina em Parobé. Em 1939, ao registrar a morte do pai, o irmão Baldoino mencionou Hilda em segundo lugar entre catorze filhos. E
+2 CONC m outubro de 1951, Hilda e Walter viviam na Linha Lauro Müller, em Concórdia, onde perderam uma menina ao nascer. Seis anos depois, o lugar reaparece numa lista de terrenos destinados a escolas públicas. Na Linha La
+2 CONC uro Müller a área ficava junto à estrada da Barra do Pinhal. A lei não indica onde ficava a casa dos Falk. A árvore em que a família reconheceu Erica Lorena também menciona Werner Erich. A mesma árvore indica 1976 c
+2 CONC omo ano da morte de Hilda. O nome Santo Amaro no casamento deixa em aberto o lugar exato em que Hilda nasceu. Na época, o município incluía tanto a sede quanto o distrito de Margem de Taquari. Vale procurar a menin
+2 CONC a nos dois livros. Na busca pela família de sua avó Margarida apareceu o nome Grabin, escrito por um pastor na Picada Feliz. Ele estava copiando o batismo de um menino de 1874. Os pais tinham os mesmos prenomes do
+2 CONC s pais de Margarida, mas ela não é citada na certidão.
+1 SOUR @S567@
+1 SOUR @S254@
+1 SOUR @S554@
 0 @I632@ INDI
 1 NAME Werner Erich /Falk/
 1 SEX M
@@ -9727,17 +9872,20 @@
 1 NOTE Quando Bertha nasceu? Nos casamentos de Walter e Celina consta 30 de dezembro de 1879. No de Irene aparece 1881. Os 24 anos declarados pela própria noiva em fevereiro de 1905 são compatíveis com 20 de dezembro de 18
 2 CONC 80, dia indicado em dois repertórios. A idade de 19 anos atribuída em 1902 também diverge. Conferir o batismo indicado em Taquara para 7 de maio de 1881. Procurar Pinhal e os padrinhos August Möller e Luise Wasem. C
 2 CONC onferir também o nascimento do irmão Emil em Sapiranga em setembro de 1879.
-1 NOTE Ao se casar em Sapiranga, em 28 de fevereiro de 1905, Bertha escreveu o sobrenome do seu jeito. No texto do escrivão se lê Groß. Logo abaixo de João Waldemar, ela assinou Grohs. Os pais, o professor Henrique e Catha
-2 CONC rina Carolina Engel, já haviam falecido. O ferreiro Carlos Biehl, sobrinho da mãe, foi uma das testemunhas. Um dos nomes indicados para padrinho de Walter é Rudolf Gross. Pode ser o irmão de Bertha que o primo Carlo
-2 CONC s citou ao registrar a morte da tia. Em São Leopoldo, um inventário de 1925 reúne os nomes Rodolpho e Emilia Gross. Foi na venda da Avenida Brasil, em Passo Fundo, que Bertha cozinhou para os hóspedes durante a grip
-2 CONC e espanhola. Estava grávida do filho João Henrique quando a família arrumou a mudança para Mato Castelhano. O menino cresceu e guardou na memória o caminho da mãe para o trabalho. Durante onze anos ela deu aulas n
-2 CONC a igreja de Rio Ligeiro Baixo. Ia sentada de lado na sela, no cavalo Picasso, que só enxergava de um olho. Em 19 de janeiro de 1939, às sete da manhã, Bertha morreu. Germano, o filho mais velho, deu ao cartório o pr
-2 CONC óprio nome e o dos cinco irmãos, com a idade de cada um. A mãe foi sepultada no cemitério evangélico de Rio Ligeiro.
 1 NOTE Se o irmão Emil nasceu em 3 de setembro de 1879, como indica a ficha alemã, até 30 de dezembro daquele ano seriam só 118 dias. O nascimento proposto para Bertha em 20 de dezembro de 1880 é compatível com os 24 ano
 2 CONC s no casamento. Os 59 anos ao morrer em janeiro de 1939 favorecem 1879.
 1 SOUR @S541@
 1 SOUR @S546@
 1 SOUR @S547@
+1 NOTE Ao se casar em Sapiranga, em 28 de fevereiro de 1905, Bertha escreveu o sobrenome do seu jeito. No texto do escrivão se lê Groß. Logo abaixo de João Waldemar, ela assinou Grohs. Os pais, o professor Henrique e Catha
+2 CONC rina Carolina Engel, já haviam falecido. O ferreiro Carlos Biehl, sobrinho da mãe, foi uma das testemunhas. Um dos nomes indicados para padrinho de Walter é Rudolf Gross. Pode ser o irmão de Bertha que o primo Carlo
+2 CONC s citou ao registrar a morte da tia. Em São Leopoldo, um inventário de 1925 reúne os nomes Rodolpho e Emilia Gross. Foi na venda da Avenida Brasil, em Passo Fundo, que Bertha cozinhou para os hóspedes durante a grip
+2 CONC e espanhola. Estava grávida do filho João Henrique quando a família arrumou a mudança para Mato Castelhano. O menino cresceu e guardou na memória o caminho da mãe para o trabalho. Durante onze anos ela deu aulas n
+2 CONC a igreja de Rio Ligeiro Baixo. Ia sentada de lado na sela, no cavalo Picasso, que só enxergava de um olho. Em 19 de janeiro de 1939, às sete da manhã, Bertha morreu. Germano, o filho mais velho, deu ao cartório o pr
+2 CONC óprio nome e o dos cinco irmãos, com a idade de cada um. A mãe foi sepultada no cemitério evangélico de Rio Ligeiro. Uma das pistas sobre a família de Bertha cabe em poucas linhas. Em 1901, uma viúva chamada Carolin
+2 CONC a Gross assinou em Lomba Grande uma declaração sobre o filho Henrique. O noivo era alfaiate e tinha 31 anos. O irmão mais velho de Bertha, também nascido na Alemanha, teria 32 no ano seguinte. Falta uma prova de qu
+2 CONC e a viúva era sua mãe.
+1 SOUR @S553@
 0 @I916@ INDI
 1 NAME Gustavo /Klitzke/
 1 NAME Gustavo /Klitzki/
@@ -9807,13 +9955,16 @@
 2 FILE Album/assinaturas/916.jpg
 3 FORM jpg
 3 TITL Assinatura no documento 408 de 1912
-1 NOTE Aos vinte anos, Gustavo já tinha assinado o livro de casamentos do Couto. Naquela manhã de agosto de 1909, a noiva era a irmã Hulda e ele foi testemunha. Às onze da manhã de 17 de julho de 1912, Gustavo e Idalina as
-2 CONC sinaram o livro de casamentos do Couto. Os dois eram do mesmo distrito de Rio Pardo, onde também moravam os pais de ambos. Gustavo trabalhava na agricultura. Oito anos depois, em Passo Fundo, foi ele quem registro
-2 CONC u o nascimento de Catharina. Em menos de um ano, dois dos filhos se casaram com dois irmãos Falk em Sete de Setembro. Gustavo morreu em casa na primeira seção do Rio Ligeiro, em 28 de outubro de 1939. Quando o filh
-2 CONC o Baldoino foi ao cartório, começou pelos mais velhos, Adolfo e Hilda, e terminou a lista dos catorze filhos com Arivaldo, que tinha só nove meses. O catálogo de Rio Pardo guarda outra pista sobre a família de Gusta
-2 CONC vo. No ano da morte da mãe, em 1914, o pai aparece como inventariante dela.
 1 NOTE O processo 1270 e o óbito 574 coincidem em ano, casal e comarca. O índice não permite saber se filhos ou netos aparecem no inventário.
 1 SOUR @S518@
+1 NOTE Aos vinte anos, Gustavo já tinha assinado o livro de casamentos do Couto. Naquela manhã de agosto de 1909, a noiva era a irmã Hulda e ele foi testemunha. Às onze da manhã de 17 de julho de 1912, Gustavo e Idalina as
+2 CONC sinaram o livro de casamentos do Couto. Os dois eram do mesmo distrito de Rio Pardo, onde também moravam os pais de ambos. Gustavo trabalhava na agricultura. Oito anos depois, em Passo Fundo, foi ele quem registro
+2 CONC u o nascimento de Catharina. Em setembro de 1920, um Gustavo Klitzke aparece em Rio do Peixe, entre Martins Hurt e Henrique Espig na lista de proprietários. O cartório do nascimento de Catharina só disse o distrito
+2 CONC . Em 1936 e 1937, dois dos filhos se casaram com dois irmãos Falk em Sete de Setembro. Gustavo morreu em casa na primeira seção do Rio Ligeiro, em 28 de outubro de 1939. Quando o filho Baldoino foi ao cartório, come
+2 CONC çou pelos mais velhos, Adolfo e Hilda, e terminou a lista dos catorze filhos com Arivaldo, que tinha só nove meses. O catálogo de Rio Pardo guarda outra pista sobre a família de Gustavo. No ano da morte da mãe, em 1
+2 CONC 914, o pai aparece como inventariante dela. Uma certidão de batismo de 1874 da Picada Cará dá uma pista sobre seus avós maternos. O pai do menino era Ernst Gens. A mãe se chamava Catharina, nascida Grabin. O batism
+2 CONC o da própria Margarida poderá esclarecer se era a mesma família.
+1 SOUR @S554@
 0 @I917@ INDI
 1 NAME Idalina /Meert/
 1 NAME Idalina Mert /Klitzke/
@@ -10041,6 +10192,12 @@
 2 DATE 24 DEC 1913
 2 PLAC Santa Catarina da Feliz, Rio Grande do Sul, Brasil
 2 SOUR @S511@
+1 NOTE A declaração da filha identifica o pastor por data e país de nascimento, 2 de julho de 1842 na Rússia. A cidade de Reval vem das outras fontes. A certidão evangélica de 1878 e a declaração de 1918 concordam sobr
+2 CONC e a mãe, com pequenas diferenças de grafia.
+1 SOUR @S509@
+1 SOUR @S511@
+1 SOUR @S510@
+1 SOUR @S521@
 1 NOTE Heinrich nasceu em Reval, hoje Tallinn, na Estônia. Foi professor antes de entrar na casa missionária de Barmen. O filho mais velho conta que o pai levou cem dias de veleiro de Bremen até Rio Grande. Chegou a São Le
 2 CONC opoldo em dezembro de 1868. Quando a noiva veio ao Brasil, cavalgou vinte léguas em dezenove horas para encontrá-la em Rio Pardo. O vapor chegou sem Johanna. Só depois de muita espera os dois puderam seguir para San
 2 CONC ta Cruz, onde se casaram em 30 de janeiro de 1871. Professor e pastor, Heinrich atendia doentes em casas distantes, às vezes de madrugada. Em 1875, escreveu à mãe de um aluno para lhe contar o orgulho que sentiu n
@@ -10048,13 +10205,9 @@
 2 CONC a primeira vez na tarde em que a filha Helena se casou, em novembro de 1897. No casamento de João Waldemar, em fevereiro de 1905, o escrivão anotou que os pais do noivo moravam na Linha Feliz. Quando a filha Frida p
 2 CONC ediu para se casar, o pastor já era viúvo. Na véspera de Natal de 1913, assinou o consentimento com o nome Henrique Eduardo Falk. A filha Johanna guardou outro papel assinado por ele, a certidão de seu batismo na Li
 2 CONC nha Ferraz em 1878. Quarenta anos depois, ela apresentou a folha com o selo do Império para se casar. Em 1918 celebrou cinquenta anos de ordenação. Passou os últimos anos com a filha Johanna em Alto Feliz e foi sepu
-2 CONC ltado ao lado da esposa em Feliz.
-1 NOTE A declaração da filha identifica o pastor por data e país de nascimento, 2 de julho de 1842 na Rússia. A cidade de Reval vem das outras fontes. A certidão evangélica de 1878 e a declaração de 1918 concordam sobr
-2 CONC e a mãe, com pequenas diferenças de grafia.
-1 SOUR @S509@
-1 SOUR @S511@
-1 SOUR @S510@
-1 SOUR @S521@
+2 CONC ltado ao lado da esposa em Feliz. Um dos caminhos de seu trabalho em Feliz levava à Picada Cará. Em 1912, uma carta já menciona a ida até lá. Da mesma comunidade sobrevive uma certidão de batismo assinada em 1898 po
+2 CONC r Fritz Klasing, seu antecessor. O nome da mãe naquela certidão interessa à família de Hilda, que se casaria com o neto de Heinrich.
+1 SOUR @S554@
 0 @I919@ INDI
 1 NAME Johanna Friederike /Hahl/
 1 NAME Joana /Hahl/
@@ -10261,8 +10414,10 @@
 1 SOUR @S428@
 1 NOTE O ano de 1881 para a morte vem do levantamento de Pedro Almiro Fauth. O óbito da esposa confirma o município e que Henrique já havia falecido em agosto de 1902. A data aproximada de nascimento vem do perfil colaborativo.
 1 NOTE O escrivão do casamento da filha o identifica como professor particular. O talão de 1939 o chama de agricultor. O mesmo talão também omite que a filha dava aulas.
-1 NOTE Dos sete filhos de Henrique e Carolina que o sobrinho dela enumerou, os dois primeiros nasceram na Alemanha. Otto, Elisa, Rodolfo, Emílio e Bertha já nasceram no Rio Grande do Sul. No dia em que Bertha se casou, em 1905, o esc
-2 CONC rivão ainda se lembrou de anotar a profissão do pai, professor particular. A filha também deu aulas, na igreja de Rio Ligeiro Baixo. Henrique morreu no município de São Leopoldo antes da esposa.
+1 NOTE Dos sete filhos de Henrique e Carolina que o sobrinho dela enumerou, os dois primeiros nasceram na Alemanha. Otto, Elisa, Rodolfo, Emílio e Bertha já nasceram no Rio Grande do Sul. No dia em que Bertha se casou, e
+2 CONC m 1905, o escrivão ainda se lembrou de anotar a profissão do pai, professor particular. A filha também deu aulas, na igreja de Rio Ligeiro Baixo. Henrique morreu no município de São Leopoldo antes da esposa. Nos pap
+2 CONC éis de um alfaiate de Lomba Grande que pode ser seu filho, o pai também se chamava Henrique. Já havia morrido em São Leopoldo quando o rapaz foi ao cartório em outubro de 1901.
+1 SOUR @S553@
 0 @I921@ INDI
 1 NAME Catharina Carolina /Engel/
 1 NAME Carolina Catarina Engel /Gross/
@@ -10304,10 +10459,14 @@
 1 NOTE O assento menciona a confissão evangélica e indica o enterro para as 15 horas do dia 6. A data do registro e a prevista para o enterro coincidem. O falecimento foi no dia 5.
 1 NOTE O casamento da filha inverte a ordem dos prenomes para Carolina Catharina. O óbito de Bertha repete a ordem do óbito da mãe e confirma Engel e Grohs.
 1 NOTE A idade de Emma e a de Otto sugerem procurar passageiros por volta de 1873 a 1875. A data de 1873 do repertório ainda depende de uma lista de bordo. Não há indicação de que todos viajaram juntos.
-1 NOTE Catharina Carolina nasceu na Alemanha em 9 de janeiro de 1846, filha de David Engel e Carolina. Os filhos mais velhos, Henrique e Emma, ainda nasceram na Alemanha. Os cinco seguintes nasceram no Rio Grande do Sul. Em Sapiranga f
-2 CONC oi o sobrinho Carlos Biehl, ferreiro, quem contou ao escrivão a história da família. A tia morreu na casa dele às onze e meia do dia 5 de agosto de 1902. No dia seguinte, já se sabia que o enterro seria às três da tarde
-2 CONC . Quase três anos depois, o mesmo Carlos voltou a assinar o livro de registros da vila, desta vez como testemunha do casamento de Bertha, a filha mais nova de Catharina.
 1 NOTE A leitura das duas folhas foi revista. O nome do pastor, Dietsch, reaparece em outros termos. A assinatura do curtidor pode ser João Carlos Zwetsch. A aldeia natal e o final do sobrenome da mãe continuam em dúvida.
+1 NOTE Catharina Carolina nasceu na Alemanha em 9 de janeiro de 1846, filha de David Engel e Carolina. Os filhos mais velhos, Henrique e Emma, ainda nasceram na Alemanha. Os cinco seguintes nasceram no Rio Grande do Sul. E
+2 CONC m Sapiranga foi o sobrinho Carlos Biehl, ferreiro, quem contou ao escrivão a história da família. A tia morreu na casa dele às onze e meia do dia 5 de agosto de 1902. No dia seguinte, já se sabia que o enterro seri
+2 CONC a às três da tarde. Quase três anos depois, o mesmo Carlos voltou a assinar o livro de registros da vila, desta vez como testemunha do casamento de Bertha, a filha mais nova de Catharina. Dez meses antes, em Lomba G
+2 CONC rande, uma viúva de nome Carolina Gross havia dado por escrito a idade do filho Henrique. O nome, a idade dele e o distrito onde a mãe morava combinam com a declaração de Carlos. A folha assinada pela viúva não tra
+2 CONC z o sobrenome Engel.
+1 NOTE A assinatura de 1901 pode ser de Catharina Carolina. Como a identidade ainda é incerta, o recorte acompanha somente a habilitação.
+1 SOUR @S553@
 0 @I922@ INDI
 1 NAME Frederico Guilherme Ernesto /Klitzke/
 1 NAME Frederico /Klitzke/
@@ -10426,12 +10585,17 @@
 2 DATE 1914
 2 PLAC Rio Pardo, Rio Grande do Sul, Brasil
 2 SOUR @S518@
+1 NOTE O processo 1270 e o óbito 574 coincidem em ano, casal e comarca. O índice não permite saber se filhos ou netos aparecem no inventário. O nome do inventariante e o registro do marido no dia 5 se complementam.
+1 SOUR @S518@
+1 NOTE Onde Margarida nasceu? O marido a declarou alemã em 1897 e natural do Rio Grande do Sul em 1914. Em 1920 o assento da neta indica o estado para ambos os avós e em 1939 o neto indica a Alemanha. Conferir o casament
+2 CONC o na paróquia de São Sebastião do Caí e a hipótese de batismo em Venâncio Aires. Ver também o primeiro livro da comunidade evangélica da Picada Cará.
 1 NOTE Margarida era filha de Ernesto e Catharina Genz. O marido, Frederico, contou que os dois se casaram na paróquia de São Sebastião do Caí. Em 1897 a família já estava no Couto, onde nasceu Leonardo, o terceiro filho
 2 CONC . Ali também foram registrados os casamentos de Hulda e Gustavo. No dia 4 de dezembro de 1914, às dez horas, Margarida morreu em casa, aos 51 anos. Frederico foi ao cartório no dia seguinte. O enterro foi num cemité
 2 CONC rio particular de Santo Amaro, município onde a neta Hilda nascera em setembro. Além do assento do cartório, há uma segunda referência ao casal naquele ano. No inventário de Margarida em Rio Pardo, o nome de Frederi
-2 CONC co está no campo reservado ao inventariante.
-1 NOTE O processo 1270 e o óbito 574 coincidem em ano, casal e comarca. O índice não permite saber se filhos ou netos aparecem no inventário. O nome do inventariante e o registro do marido no dia 5 se complementam.
-1 SOUR @S518@
+2 CONC co está no campo reservado ao inventariante. O casamento dos pais de Margarida pode ter uma pista no livro de uma pequena igreja da Picada Cará. Em 1874, August Friedrich aparece como filho de Ernst Gens e Catharin
+2 CONC a nascida Grabin. Se forem os mesmos pais, Margarida teria um irmão onze anos mais novo.
+1 NOTE A certidão de Picada Cará identifica os pais de August Friedrich. A semelhança dos nomes com os dos pais de Margarida Genz, da família de Hilda, ainda precisa ser confirmada pelo casamento ou batismo dela.
+1 SOUR @S554@
 0 @I924@ INDI
 1 NAME Henrique /Meert/
 1 NAME Heinrich /Meert/
@@ -11233,8 +11397,11 @@
 1 SOUR @S394@
 1 SOUR @S409@
 1 NOTE O perfil PQSF-F7Q cita Fridolino Espig e indica que Catarina faleceu em Erechim em 22 de junho de 1998. O nascimento de 1920 confirma os pais e o dia em que nasceu. O casamento e a morte precisam de confirmação.
-1 NOTE Catharina nasceu às seis da tarde, em casa. Em 20 de julho de 1920, Gustavo foi ao cartório de Passo Fundo registrar a menina e informou que os quatro avós moravam em Rio Pardo. Dezenove anos depois, quando Baldoino nomeou o
-2 CONC s filhos do casal, o nome Catharina ficou fora da lista. Irene aparece com uma idade próxima. Ainda não se sabe se eram duas meninas ou se uma usava os dois nomes.
+1 NOTE Catharina nasceu às seis da tarde, em casa. Em 20 de julho de 1920, Gustavo foi ao cartório de Passo Fundo registrar a menina e informou que os quatro avós moravam em Rio Pardo. Dezenove anos depois, quando Baldoin
+2 CONC o nomeou os filhos do casal, o nome Catharina ficou fora da lista. Irene aparece com uma idade próxima. Ainda não se sabe se eram duas meninas ou se uma usava os dois nomes. Poucas semanas depois de seu registro
+2 CONC , a lista de Rio do Peixe trouxe os nomes de Gustavo Klitzke e, logo em seguida, Henrique e João Espig. O sobrenome chama a atenção porque a família associa Catharina a um Fridolino Espig. Ele não aparece nesse trec
+2 CONC ho.
+1 SOUR @S254@
 0 @I959@ INDI
 1 NAME David /Engel/
 1 SEX M
@@ -11279,8 +11446,11 @@
 1 FAMC @F880@
 1 SOUR @S428@
 1 NOTE O óbito traz o prenome. O sobrenome de família foi normalizado como Grohs, também escrito Gross e Groß. As idades são as da declaração, sem calcular uma data de nascimento.
-1 NOTE Henrique era o mais velho dos sete filhos vivos que Carlos Biehl enumerou em Sapiranga. Ele e Emma nasceram na Alemanha. Em 1901 um alfaiate com o mesmo nome e pais de nomes iguais casou na Intendência de São Leopoldo. A relig
-2 CONC ião indicada pede uma segunda prova.
+1 NOTE Henrique era o mais velho dos sete filhos que Carlos Biehl enumerou em Sapiranga em agosto de 1902. Tinha 32 anos e nascera na Alemanha. Em outubro de 1901, um alfaiate de Lomba Grande com o mesmo nome já planejav
+2 CONC a casar com Adolphina Faller. A mãe assinou uma declaração dizendo que o filho tinha 31 anos. O casal se declarou “acatholico” no pedido. No livro de casamento, o escrivão escreveu “Catholica”. A diferença está no
+2 CONC s próprios papéis. O nome de solteira da mãe ainda pode decidir se esse alfaiate era o irmão de Bertha.
+1 SOUR @S553@
+1 SOUR @S559@
 0 @I962@ INDI
 1 NAME Emma /Grohs/
 1 NAME Emma /Gross/
@@ -11418,8 +11588,10 @@
 1 SOUR @S443@
 1 SOUR @S433@
 1 SOUR @S440@
-1 NOTE O nome de Ernesto passou aos livros pelas mãos do genro Frederico. Primeiro apareceu como avô de Leonardo em 1897. Quando a filha Margarida morreu, em dezembro de 1914, Frederico contou que Ernesto já havia falecido em São S
-2 CONC ebastião do Caí.
+1 NOTE O nome de Ernesto passou aos livros pelas mãos do genro Frederico. Primeiro apareceu como avô de Leonardo em 1897. Quando a filha Margarida morreu, em dezembro de 1914, Frederico contou que Ernesto já havia falecid
+2 CONC o em São Sebastião do Caí. O primeiro volume de batismos da Picada Cará cita um Ernst Gens como pai de August Friedrich em 1874. O rapaz assinaria Genz. A mãe era Catharina, como a esposa de Ernesto. Falta confirma
+2 CONC r se era o mesmo casal.
+1 SOUR @S554@
 0 @I970@ INDI
 1 NAME Catharina /Genz/
 1 NAME Catarina /Genz/
@@ -11435,8 +11607,11 @@
 1 SOUR @S433@
 1 SOUR @S440@
 1 NOTE O texto inicialmente diz que ambos os pais haviam morrido. A emenda distingue o pai falecido e a mãe residente no distrito. Genz é o nome registrado, sem indicação do sobrenome de solteira.
-1 NOTE Catharina e Ernesto são os avós maternos de Leonardo na folha que o pai do menino mandou lavrar em 1897. Dezessete anos mais tarde o genro voltou ao cartório do Couto. No fim de uma frase corrigida, o escrivão indica que Cat
-2 CONC harina ainda morava no distrito.
+1 NOTE Catharina e Ernesto são os avós maternos de Leonardo na folha que o pai do menino mandou lavrar em 1897. Dezessete anos mais tarde o genro voltou ao cartório do Couto. No fim de uma frase corrigida, o escrivão indic
+2 CONC a que Catharina ainda morava no distrito. Uma certidão da Picada Cará guarda uma possível resposta sobre o sobrenome de Catharina. Ao identificar a mãe de August Friedrich Gens, nascido em março de 1874, o pastor es
+2 CONC creveu Grabin, com um sinal sobre o a. O pai do menino era Ernst, mas o papel não diz se o casal também teve uma filha chamada Margarida.
+1 NOTE A certidão de Picada Cará identifica os pais de August Friedrich. A semelhança dos nomes com os dos pais de Margarida Genz, da família de Hilda, ainda precisa ser confirmada pelo casamento ou batismo dela.
+1 SOUR @S554@
 0 @I971@ INDI
 1 NAME Hulda Catharina /Klitzke/
 1 NAME Hulda Katharina /Klitzke/
@@ -15166,6 +15341,151 @@
 1 NOTE Em 1922 Maria vivia na Linha Ernesto Alves com Felippe Horbach. A certidão de nascimento do filho dá os nomes de seus pais, Jeremias Dorst e Maria Magdalena Dorst. A declaração dos noivos informa 26 de abril par
 2 CONC a o aniversário de Maria, mas o ano anotado, 1974, é posterior ao próprio documento.
 1 SOUR @S528@
+0 @I1041@ INDI
+1 NAME Antonia /Sbaraini/
+1 NAME Antonia /Esparaini/
+1 SEX F
+1 BIRT
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S556@
+1 EVEN
+2 TYPE Residência
+2 DATE 20 OCT 1912
+2 PLAC Campestre, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 EVEN
+2 TYPE Residência
+2 DATE 20 APR 1915
+2 PLAC Campestre, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S556@
+1 DEAT
+2 DATE 19 JUL 1919
+2 SOUR @S555@
+1 FAMS @F920@
+1 NOTE Antonia era gaúcha. Ela e Luiz viviam em Campestre quando nasceu João Baptista, às três da manhã de 20 de outubro de 1912. Na certidão de Albina, a família aparece na agricultura e o nome de Antonia ganhou outra gra
+2 CONC fia, Esparaini. Os dois filhos deram ao cartório o mesmo dia para a morte da mãe, 19 de julho de 1919. João tinha seis anos e Albina, quatro.
+1 NOTE As duas certidões dão José e Maria como avós maternos. A grafia do sobrenome de Maria diverge e a leitura não é segura. O arrolamento 1560 não especifica no catálogo como cada pessoa se relaciona com Antonia.
+1 SOUR @S556@
+1 SOUR @S555@
+1 SOUR @S557@
+1 SOUR @S558@
+0 @I1042@ INDI
+1 NAME João Baptista /Anselmini/
+1 SEX M
+1 BIRT
+2 DATE 20 OCT 1912
+2 PLAC Campestre, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 EVEN
+2 TYPE Registro
+2 DATE 23 OCT 1912
+2 PLAC Campestre, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 FAMC @F920@
+1 FAMS @F923@
+1 NOTE João nasceu em casa em Campestre em 20 de outubro de 1912. Três dias depois, Luiz, seu pai, foi ao cartório com Jacob e João Emilio Hartmann. A certidão que o escrivão expediu naquela semana reapareceu em março de 1
+2 CONC 935, quando João, então lavrador, pediu para casar. A noiva era Albina Maria Feranti. O irmão dela já era casado com a irmã de João. O casamento aconteceu em 12 de abril, às quatro da tarde.
+1 SOUR @S555@
+1 OBJE
+2 FILE Album/assinaturas/1042.jpg
+3 FORM jpg
+3 TITL Assinatura de João Baptista Anselmini
+0 @I1043@ INDI
+1 NAME Albina Angela /Anselmini/
+1 SEX F
+1 BIRT
+2 DATE 20 APR 1915
+2 PLAC Campestre, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S556@
+1 EVEN
+2 TYPE Consentimento do pai
+2 DATE 15 FEB 1934
+2 PLAC Estação São Salvador, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S556@
+1 FAMC @F920@
+1 FAMS @F922@
+1 NOTE Albina nasceu ao meio-dia de 20 de abril de 1915 em Campestre. Tinha dezoito anos e trabalhava na lavoura quando decidiu casar com José Feranti. Como a mãe já havia morrido, o pai assinou a autorização em 15 de feve
+2 CONC reiro de 1934. A cerimônia foi marcada para as quatro da tarde de 23 de março, na casa de Artur Klein. No ano seguinte, o irmão de Albina se casou com outra Albina, a irmã de José.
+1 SOUR @S556@
+1 OBJE
+2 FILE Album/assinaturas/1043.jpg
+3 FORM jpg
+3 TITL Assinatura de Albina Angela Anselmini
+0 @I1044@ INDI
+1 NAME José /Feranti/
+1 SEX M
+1 BIRT
+2 DATE 4 NOV 1911
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S556@
+1 EVEN
+2 TYPE Certidão de nascimento
+2 DATE 7 NOV 1911
+2 PLAC Carlos Barbosa, Garibaldi, Rio Grande do Sul, Brasil
+2 SOUR @S556@
+1 FAMC @F921@
+1 FAMS @F922@
+1 NOTE Na certidão de José, o escrivão de Carlos Barbosa acrescentou uma linha logo depois do nome. Era o segundo dos gêmeos. Nasceu às dez da manhã de 4 de novembro de 1911. Lavrador, casou-se em março de 1934 com Albin
+2 CONC a Angela Anselmini. No ano seguinte o cunhado João Baptista casou com sua irmã Albina Maria.
+1 SOUR @S556@
+1 OBJE
+2 FILE Album/assinaturas/1044.jpg
+3 FORM jpg
+3 TITL Assinatura de José Feranti
+0 @I1045@ INDI
+1 NAME Albina Maria /Feranti/
+1 SEX F
+1 BIRT
+2 DATE 28 OCT 1913
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 EVEN
+2 TYPE Certidão de nascimento
+2 DATE 30 OCT 1913
+2 PLAC Carlos Barbosa, Garibaldi, Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 FAMC @F921@
+1 FAMS @F923@
+1 NOTE Albina Maria nasceu às nove da noite de 28 de outubro de 1913. Em Carlos Barbosa, o escrivão expediu a certidão dois dias depois. Em abril de 1935, Albina Maria se casou com João Baptista Anselmini. A irmã do noivo
+2 CONC , também chamada Albina, já era sua cunhada desde março de 1934.
+1 SOUR @S555@
+1 OBJE
+2 FILE Album/assinaturas/1045.jpg
+3 FORM jpg
+3 TITL Assinatura de Albina Maria Feranti
+0 @I1046@ INDI
+1 NAME João /Feranti/
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1860
+2 SOUR @S555@
+1 EVEN
+2 TYPE Residência
+2 DATE 1935
+2 PLAC Estação São Salvador, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 FAMS @F921@
+1 NOTE João nasceu em 3 de março de 1860. Em 1911, uma certidão de Carlos Barbosa identifica o filho José como o segundo de um par de gêmeos. Em 1934 e 1935, os filhos José e Albina Maria deram ao cartório os mesmos nome
+2 CONC s e datas de nascimento dos pais. Os dois se casaram com irmãos da família Anselmini.
+1 SOUR @S555@
+1 SOUR @S556@
+0 @I1047@ INDI
+1 NAME Giacoma /Mocelin/
+1 NAME Giacoma /Mocelini/
+1 SEX F
+1 BIRT
+2 DATE 1 APR 1862
+2 SOUR @S555@
+1 EVEN
+2 TYPE Residência
+2 DATE 1935
+2 PLAC Estação São Salvador, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 FAMS @F921@
+1 NOTE Giacoma nasceu em 1º de abril de 1862. Na certidão do filho José, o escrivão escreveu Mocelini. Na da filha Albina Maria, a última letra desapareceu. Em 1934 e 1935, os filhos José e Albina Maria deram ao cartório o
+2 CONC s mesmos nomes e datas de nascimento dos pais. Os dois se casaram com irmãos da família Anselmini.
+1 SOUR @S555@
+1 SOUR @S556@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -16066,6 +16386,9 @@
 1 SOUR @S84@
 1 SOUR @S252@
 1 SOUR @S253@
+1 SOUR @S555@
+1 SOUR @S556@
+1 NOTE Os nomes João Anselmini e Catharina Bertoglio aparecem como avós paternos nas certidões dos filhos de Luiz. As certidões não esclarecem a natureza da filiação de Luiz.
 0 @F202@ FAM
 1 HUSB @I205@
 1 WIFE @I211@
@@ -18212,6 +18535,118 @@
 1 WIFE @I1040@
 1 CHIL @I1028@
 1 SOUR @S528@
+0 @F920@ FAM
+1 HUSB @I207@
+1 WIFE @I1041@
+1 CHIL @I1042@
+1 CHIL @I1043@
+1 SOUR @S556@
+1 SOUR @S555@
+0 @F921@ FAM
+1 HUSB @I1046@
+1 WIFE @I1047@
+1 CHIL @I1044@
+1 CHIL @I1045@
+1 SOUR @S555@
+1 SOUR @S556@
+0 @F922@ FAM
+1 HUSB @I1044@
+1 WIFE @I1043@
+1 MARR
+2 DATE 23 MAR 1934
+2 PLAC Estação São Salvador, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S556@
+1 NOTE Residência de Artur Klein, às 16 horas. Livro 1-B, termo 176.
+1 SOUR @S556@
+0 @F923@ FAM
+1 HUSB @I1042@
+1 WIFE @I1045@
+1 MARR
+2 DATE 12 APR 1935
+2 PLAC Estação São Salvador, 6º distrito de Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S555@
+1 NOTE Livro 1-B, termo 204. Celebração às 16 horas.
+1 SOUR @S555@
+0 @S553@ SOUR
+1 TITL Henrique Gross e Adolphina Faller · 1901
+1 NOTE Acervo — Album/documentos.html#s553
+1 NOTE APERS, habilitação de casamento 164847. Lomba Grande e São Leopoldo. A mãe do noivo assinou a declaração de idade. O memorial dos noivos e o livro civil divergem sobre a religião. A identidade da mãe com Catharina C
+2 CONC arolina Engel ainda depende de prova.
+1 PUBL Consulta em 29 de dezembro de 2026.
+0 @S554@ SOUR
+1 TITL O batismo de August Friedrich Gens · 1874
+1 NOTE Acervo — Album/documentos.html#s554
+1 NOTE APERS, habilitação de casamento 171439. Santa Catharina da Feliz, São Sebastião do Caí. O pastor Fritz Klasing transcreveu o batismo da Picada Cará em 18 de abril de 1898. Na mesma pasta há proclamas de Augusto Fred
+2 CONC erico Genz e Elizabetha Guilhermina Ludwig. O vínculo com a família de Margarida segue em pesquisa.
+1 PUBL Consulta em 29 de dezembro de 2026.
+0 @S555@ SOUR
+1 TITL João Baptista Anselmini e Albina Maria Feranti · 1935
+1 NOTE Acervo — Album/documentos.html#s555
+1 NOTE APERS, habilitação de casamento 122293. Montenegro, 6º distrito. A certidão de Campestre foi passada em 25 de outubro de 1912. Termo 170, livro 6. Casamento em 12 de abril de 1935, livro 1-B, folhas 181 verso e 182
+2 CONC , termo 204.
+1 PUBL Consulta em 29 de dezembro de 2026.
+0 @S556@ SOUR
+1 TITL Albina Angela Anselmini e José Feranti · 1934
+1 NOTE Acervo — Album/documentos.html#s556
+1 NOTE APERS, habilitação de casamento 121245. Montenegro, 6º distrito. Certidão de Campestre de 29 de abril de 1915, livro 7, folha 59, termo 66. Casamento em 23 de março de 1934, livro 1-B, folhas 160 verso e 161, term
+2 CONC o 176.
+1 PUBL Consulta em 29 de dezembro de 2026.
+0 @S557@ SOUR
+1 TITL Catharina Anselmini e Henrique Barbieri · 1925
+1 NOTE Acervo — Album/documentos.html#s557
+1 NOTE APERS, habilitação de casamento 145128. Carlos Barbosa, Garibaldi. O requerimento tem as assinaturas dos noivos. Faltam a filiação e o registro da celebração. O nome de Catharina no arrolamento de Antonia Anselmin
+2 CONC i ainda precisa ser conferido nos autos.
+1 PUBL Consulta em 29 de dezembro de 2026.
+0 @S567@ SOUR
+1 TITL O terreno para a escola na Linha Lauro Müller · 1957
+1 NOTE Acervo — Album/documentos.html#s567
+1 NOTE Arquivo Público do Estado de Santa Catarina. Diário Oficial nº 5.883, 26 de junho de 1957, p. 1. Lei nº 1.639, de 18 de junho de 1957, art. 1º, item 15. O Estado poderia receber do município de Concórdia uma área d
+2 CONC o lote 1.237 para a construção de uma escola pública. A lei não cita a família Falk.
+1 PUBL Consulta em 29 de dezembro de 2026.
+0 @S558@ SOUR
+1 TITL Arrolamento de Antonia Anselmini em Montenegro
+1 NOTE Acervo — Album/referencias.html#s558
+1 NOTE APERS, comarca de Montenegro, processo 1560, maço 48, identificador 1378030. Datado de 30 de março de 1921, com abrangência até 27 de setembro de 1926. As 30 páginas não estão anexadas ao catálogo. Na descrição cons
+2 CONC tam Luiz Anselmini, Maria e Cezario Barbieri, Catharina, José, Pedro, Julia, João e Albina Anselmini. É preciso conferir o parentesco de cada pessoa no processo.
+0 @S559@ SOUR
+1 TITL Henrique e Adolfina no catálogo de São Leopoldo
+1 NOTE Acervo — Album/referencias.html#s559
+1 NOTE APERS, comarca de São Leopoldo, arrolamento 412, 1913. Henrique Gross como inventariado e Adolfina Gross como inventariante. O catálogo não estabelece por si só a identidade do casal.
+0 @S560@ SOUR
+1 TITL Um Augusto Vahl em Estrela em 1905
+1 NOTE Acervo — Album/referencias.html#s560
+1 NOTE APERS, comarca de Lajeado, executiva fiscal 601 da Intendência Municipal, maço 15, 23 de setembro a 19 de dezembro de 1905. Identificador 1331957. O catálogo informa 24 páginas. Sem imagens, profissão, filiação ou l
+2 CONC inha de residência, a identidade fica em aberto.
+0 @S561@ SOUR
+1 TITL O nome de Lorenz em duas fichas da Alemanha
+1 NOTE Acervo — Album/referencias.html#s561
+1 NOTE Instituto de História e Cultura Popular do Palatinado, IPGV, Digitale Migrationskartei, fichas 61762 e 61763. A primeira relaciona Elisabeth Gisch de Wolfersweiler e Lorenz Baas. Indica São Leopoldo e o ano de 1869
+2 CONC . A segunda associa Lorenz a Gelderland, Países Baixos, e corrige o sobrenome para ten Baas. A ficha de Elisabeth cita a compilação de Wolf de 1964. O ano não comprova a data da viagem.
+0 @S562@ SOUR
+1 TITL Outro Wilhelm Eichinger entre Westhofen e Forromeco
+1 NOTE Acervo — Album/referencias.html#s562
+1 NOTE IPGV, Digitale Migrationskartei, ficha 44299. O casamento de Wilhelm Eichinger e Margaretha Menger tem data de 28 de abril de 1867. Pais do noivo na ficha, Wilhelm Eichinger e Elisabeth Eich. Conferir com o livro d
+2 CONC a igreja, pois a mãe de Gertrud aparece como Barbara Eich.
+0 @S563@ SOUR
+1 TITL Uma pista para o sepultamento no Quilômetro 13
+1 NOTE Acervo — Album/referencias.html#s563
+1 NOTE A Prefeitura de Getúlio Vargas identifica a Capela Sagrado Coração de Jesus no Km 13 em um roteiro da Secretaria de Meio Ambiente. A localização ajuda a procurar o livro de sepultamentos. A certidão de Luiz só diz q
+2 CONC ue o enterro estava previsto no cemitério de Kilometro 13.
+0 @S564@ SOUR
+1 TITL O médico de Getúlio Vargas
+1 NOTE Acervo — Album/referencias.html#s564
+1 NOTE Neivo A. T. Fabris, Os médicos de antanho em Getúlio Vargas, A Folha Regional, edição de 17 de outubro de 2025. A presença do médico Paulo Rosito na história local ajuda a interpretar a caligrafia do talão de 1950
+2 CONC . O sobrenome ainda é uma leitura provável.
+0 @S565@ SOUR
+1 TITL Um nome de família na história dos Salvi
+1 NOTE Acervo — Album/referencias.html#s565
+1 NOTE Os Salvi na Colônia Conde d’Eu, família 9. O relato dá 3 de junho de 1879 em Pedernaga, Brescia, união religiosa com Christina Bianchet em 23 de novembro de 1920 e falecimento em Carlos Barbosa em 11 de janeiro de 1
+2 CONC 947. Indicações de pesquisa sem os assentos correspondentes. A data de nascimento difere das duas habilitações.
+0 @S566@ SOUR
+1 TITL O nome de Jacobina na região de Wolfersweiler
+1 NOTE Acervo — Album/referencias.html#s566
+1 NOTE IPGV, Digitale Migrationskartei, ficha 96819. Christian Seibert, de Wolfersweiler, e Jakobine Dietrich, união registrada na compilação em 1869. O nome de uma madrinha da Picada Cará em 1874 coincide com o dela. O ma
+2 CONC rido não é citado no batismo.
 0 @S528@ SOUR
 1 TITL Maria Fahl e os proclamas em três cartórios
 1 NOTE Acervo — Album/documentos.html#s528
@@ -18610,7 +19045,7 @@
 0 @S474@ SOUR
 1 TITL Vicenzo Dazzi · a família em Getúlio Vargas
 1 NOTE Acervo — Album/documentos.html#s474
-1 NOTE Óbito nº 1956, talão 18, página 61, referência ao livro 6, folha 226. Certidão de 10 de julho de 1946. O índice 6B9H-1H61 traz Vicente Dorri. A esposa e ambos os pais permitem identificar o agricultor. Imagem 63. Fa
+1 NOTE Óbito nº 1456, talão 18, página 61, referência ao livro 6, folha 226. Certidão de 10 de julho de 1946. O índice 6B9H-1H61 traz Vicente Dorri. A esposa e ambos os pais permitem identificar o agricultor. Imagem 63. Fa
 2 CONC milySearch, 3:1:3QHV-P3NQ-P9P8-W.
 1 PUBL Consulta em 24 de dezembro de 2026.
 0 @S475@ SOUR
@@ -22118,11 +22553,11 @@
 0 @S352@ SOUR
 1 TITL Óbito de Felix Dal Mas · 1930 · 1 de 2
 1 NOTE Acervo — Album/documentos.html#s352
-1 NOTE Termo 21 · Monte Belo · 9 de outubro de 1930. Registro civil do Rio Grande do Sul, FamilySearch, imagem 1917, identificador 3:1:3QS7-89LD-WV48. A transcrição reúne as imagens 352 e 358.
+1 NOTE Termo 21 · Monte Belo · 9 de outubro de 1930. Registro civil do Rio Grande do Sul, FamilySearch, imagem 1917, identificador 3:1:3QS7-89LD-WV48. O termo começa na imagem 352 e termina na 358.
 0 @S353@ SOUR
 1 TITL Óbito de Thereza Brancher · 1933 · 1 de 2
 1 NOTE Acervo — Album/documentos.html#s353
-1 NOTE Termo [59?] · Monte Belo · 11 de agosto de 1933. Registro civil do Rio Grande do Sul, FamilySearch, imagem 1949, identificador 3:1:3QS7-89LD-WXJM. A transcrição reúne as imagens 353 e 359.
+1 NOTE Termo 59 · Monte Belo · 11 de agosto de 1933. Registro civil do Rio Grande do Sul, FamilySearch, imagem 1949, identificador 3:1:3QS7-89LD-WXJM. O termo começa na imagem 353 e termina na 359.
 0 @S354@ SOUR
 1 TITL Nascimento de Antonio Dazzi · 1921 · 1 de 2
 1 NOTE Acervo — Album/documentos.html#s354
@@ -22134,11 +22569,11 @@
 0 @S358@ SOUR
 1 TITL Óbito de Felix Dal Mas · 1930 · 2 de 2
 1 NOTE Acervo — Album/documentos.html#s358
-1 NOTE Termo 21 · Monte Belo · 9 de outubro de 1930. Registro civil do Rio Grande do Sul, FamilySearch, imagem 1918, identificador 3:1:3QS7-89LD-WV4T. A transcrição reúne as imagens 352 e 358.
+1 NOTE Termo 21 · Monte Belo · 9 de outubro de 1930. Registro civil do Rio Grande do Sul, FamilySearch, imagem 1918, identificador 3:1:3QS7-89LD-WV4T. O termo começa na imagem 352 e termina na 358.
 0 @S359@ SOUR
 1 TITL Óbito de Thereza Brancher · 1933 · 2 de 2
 1 NOTE Acervo — Album/documentos.html#s359
-1 NOTE Termo [59?] · Monte Belo · 11 de agosto de 1933. Registro civil do Rio Grande do Sul, FamilySearch, imagem 1950, identificador 3:1:3QS7-89LD-WF5Z. A transcrição reúne as imagens 353 e 359.
+1 NOTE Termo 59 · Monte Belo · 11 de agosto de 1933. Registro civil do Rio Grande do Sul, FamilySearch, imagem 1950, identificador 3:1:3QS7-89LD-WF5Z. O termo começa na imagem 353 e termina na 359.
 0 @S360@ SOUR
 1 TITL Casamento de Luiz Dazzi e Magdalena Dall Mazzo · 1921 · 1 de 2
 1 NOTE Acervo — Album/documentos.html#s360

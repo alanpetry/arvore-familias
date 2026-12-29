@@ -2,7 +2,7 @@ Estrela e Garibaldi no censo rural de 1920
 
 Texto das 544 páginas do arquivo, na ordem do PDF. A extração automática pode confundir letras, colunas e assinaturas. O texto conserva o idioma do original. Use a busca do navegador para procurar nomes.
 
-
+Novas páginas conferidas nas duas colunas do PDF, 33, 35, 49, 329, 330 e 504. As aspas angulares repetem o campo anterior. Nas linhas muito apagadas, [idem] indica continuidade provável até a próxima localidade impressa. A numeração indica ordem na lista.
 
 Página 1
 
@@ -2252,73 +2252,70 @@ Linha  Júlio  de  Castilhos
 
 Página 33
 
-RECENSEAMENTO  REALIZADO  EM  1   DE  SETEMBRO  DE  1920
-31
+RECENSEAMENTO REALIZADO EM 1 DE SETEMBRO DE 1920            31
+
 Estrella
-PROPRIETÁRIOS
-NOME   DO   ESTABELECIMENTO
-(ou  da  localidade)
-1.482  Guilherme Petry
-1.483  Jacob  Petry...;
-1 .484  Joaquim  Giongo  Martin. .  .
-1 .  485  José  Freisleben
-1.486  Germano  Patzlaff
-1 .487  Rcinholdo  Nilsson
-1 .  488  Francisco  Fassini . . .  •.
-1.489  João  Heffliger
-1 .490  Guilherme  Krohekeke
-1 .491  Alberto  Henning
-1.492  João  Kcrber
-1 .  493  Mathias  Klein  Netto
-1.494  João  Brandt ■.  .  .
-1 .  495  Jacob  Grings
-1 .  496  Jorge  Sipp
-1 .  497  Lewin  Ruckert
-1.498  Luiz  Schoffer
-1 .  499  Alberto  Vnlcken
-1 .  500  Jacob  Schwab
-1.501  Nicolau  Francisco  Sturmir.
-1 .502  Sociedade  Catholica
-1 .  503  João  Algcri  &  Irmãos
-1 .  504  Henriette  Albring
-1 .505  Augusto  Schneider
-1 .506  Germano  Diring
-1 .  507  João  Schoffer  Filho
-1 .508  Germano  Schoffer
-1 .  509  Nicolau  Hartmann
-1.510  João  Rodolpho  Haefliger. .
-1.511  Adão  Brauvefs
-1 .  512  Simão  Therorst
-1 .  513  Jacob  Kerber
-1.514  Carlos  BoUer.:
-1 .515  Rodolpho  HaefHger. ...:..
-1.516  Balduíno  Keller
-1.517  JoãoWolfart
-1 .518  Sebastião  Schoffer
-1 .519  Germano  Schneider
-1 .  520  Amoldo  Wolf art
-1 .  521  Bernardo  Thiemann
-1.522  Miguel  Wilhems
-1 .  523  Henrique  Tiemann
-1 .524  Jorge  Margel
-1 .  525  João  Margel
-1 .  526  José  Schoffer
-1.527  João  Auth
-1.528  João Fahl
-1.529  Leopoldo  Kuhn
-1 .530  Emilio  Zimmermann
-1.531  Pedro  Hofler..
-1 .  532  Avelini  Angeli
-1 .  533  Salomão  Eberard
-1 .  534  José  António  Marques  ......
-1 .535  Óliverio  M.  de  Souza
-1 .536  Venâncio  Ferreira  Brandão
-1 .  537  Frederico  Lamb
-1 .538  Frederico  Spelmej^er
-Linha  Júlio  de  Castilhos
-Linha  Garibaldi
-Linha  Júlio  de  Castilhos
-Linha  Garibaldi
+
+       PROPRIETARIOS                       NOME DO ESTABELECIMENTO
+                                               (ou da localidade)
+
+1.482 Guilherme Petry                     Linha Julio de Castilhos
+1.483 Jacob Petry                         [idem]
+1.484 Joaquim Giongo Martin               [idem]
+1.485 José Freisleben                     [idem]
+1.486 Germano Patzlaff                    [idem]
+1.487 Reinholdo Nilsson                   [idem]
+1.488 Francisco Fassini                   [idem]
+1.489 João Heffliger                      [idem]
+1.490 Guilherme Krohekeke                 [idem]
+1.491 Alberto Henning                     [idem]
+1.492 João Kerber                         [idem]
+1.493 Mathias Klein Netto                 [idem]
+1.494 João Brandt                         Linha Garibaldi
+1.495 Jacob Grings                        Linha Julio de Castilhos
+1.496 Jorge Sipp                          [idem]
+1.497 Lewin Ruckert                       [idem]
+1.498 Luiz Schoffer                       [idem]
+1.499 Alberto Volcken                     [idem]
+1.500 Jacob Schwab                        [idem]
+1.501 Nicolau Francisco Sturmir           [idem]
+1.502 Sociedade Catholica                 [idem]
+1.503 João Algeri & Irmãos                [idem]
+1.504 Henriette Albring                   [idem]
+1.505 Augusto Schneider                   [idem]
+1.506 Germano Diring                      [idem]
+1.507 João Schoffer Filho                 [idem]
+1.508 Germano Schoffer                    [idem]
+1.509 Nicolau Hartmann                    [idem]
+1.510 João Rodolpho Haefliger             [idem]
+1.511 Adão Brauwers                       [idem]
+1.512 Simão Therorst                      [idem]
+1.513 Jacob Kerber                        [idem]
+1.514 Carlos Boller                       [idem]
+1.515 Rodolpho Haefliger                  [idem]
+1.516 Balduino Keller                     [idem]
+1.517 João Wolfart                        [idem]
+1.518 Sebastião Schoffer                  [idem]
+1.519 Germano Schneider                   [idem]
+1.520 Arnoldo Wolfart                     [idem]
+1.521 Bernardo Thiemann                   [idem]
+1.522 Miguel Wilhems                      [idem]
+1.523 Henrique Tiemann                    [idem]
+1.524 Jorge Margel                        Linha Garibaldi
+1.525 João Margel                         [idem]
+1.526 José Schoffer                       [idem]
+1.527 João Auth                           [idem]
+1.528 João Fahl                           [idem]
+1.529 Leopoldo Kuhn                       [idem]
+1.530 Emilio Zimmermann                   [idem]
+1.531 Pedro Hofler                        [idem]
+1.532 Avelin[o] Angeli                    [idem]
+1.533 Salomão Eberard                     [idem]
+1.534 José Antonio Marques                [idem]
+1.535 Oliverio M. de Souza                [idem]
+1.536 Venancio Ferreira Brandão           [idem]
+1.537 Frederico Lamb                      [idem]
+1.538 Frederico Spelmeyer                 [idem]
 
 Página 34
 
@@ -2395,75 +2392,72 @@ Linha  Rio  Branco
 
 Página 35
 
-RECENSEAMENTO  REALIZADO  EM  1  DE  SETEMBRO  DE  1920
+RECENSEAMENTO REALIZADO EM 1 DE SETEMBRO DE 1920            33
+
 Estrella
-PROPRIETÁRIOS
-NOME  DO  ESTABELECIMENTO
-(ou  da  localidade)
-1 .  Õ96  João  Schultz
-1 .  597  Leopoldo  Scheibe
-1 .  598  Germano  José  Christo
-1 .599  Balduíno  Spengler  e  outros. . .
-1 .  600  Augusto  Generoso
-1 .601  CamiUo  Gedoz >
-1.602  ToséPrediger
-1.603  "  :.       
-1 .  604  José  Locatelli
-1 .  605  José  Sestori
-1 .  606  Erasmo  Gedoz
-1 . 607  Manoel  Francisco  da  Silva. . . .
-1 .  608  Frederico  Ebbeling
-1 .  609  Maria  Luiza  Rodrigues
-1 .  610  José  Prediger
-1 .  611  Guilherme  Winck
-1 .  612  José  Prediger
-1 .  613  Raymundo  Ensta
-1 .  614  José  Prediger
-1.615       •> 
-1 .  616  Leopoldo  Lutz
-1 .  617  Reinholdo  Ruppel, '
-1.618  Carlos  Kalkmann. . . .'
-1 .  619  Jacob  Screpancki  
-1 .620  Gustavo  Ulricli
-1 .  621  Juliana  Erpen
-1 .  622  Oreste  Piccinini
-1 .623  Francisco  Giacomelli
-1 .  624  Manoel  Francisco  da  Silva. . . .
-1 .625  Germano  Magedonz
-1.626  Jorge Brandt
-1.627  Augusto Fahl.
-1.628  »  »  [Augusto Fahl]
-1 .  629  João  Stevens
-1 .  630  Augusto  Guilherme  Magedonz
-1 .631  Francisco  Stefens
-1 .  632  Gustavo  Ensta
-1 .  633  Guilherme  Ensta
-1 .  634  Guilherme  Baller
-1 .635  Jacob  Huppes
-1 .  636  Maciel  M.  de  Souza
-1 .  637  João  Erpen
-1 .  638  Reinhold  Meinenn
-1 .  639  Germano  Ulrich
-1 .  640  Augusto  Magedonz
-1.641  Stefano  Bellini
-1.642  Pedro  Weinrich
-1 .  643  Germano  Magedonz  Filho ....
-1 .644  Fernando  Wolter
-1 .  645  Henrique  Schure
-1 .  646  Pedro  Stevens
-1 .647  Pedro  João  Magedonz
-1 .  648  Carlos  Rossoni
-1 .  649  João  Benini
-1 .6' O  Leonardo  Giongo
-1 .  651  Angelo  Jora
-1 .652  Elia  Zanchio
-Povoado  Rocca  Salles
-Linha  Borges  de  Medeiros
-Linha  Benjamn  Constam
-Linha  Marechal  Deodoro
-Linha  Rio  Branco
-Linha  Borges  de  Medeiros
-R.  Grande  do  Sul  — 3
+
+       PROPRIETARIOS                       NOME DO ESTABELECIMENTO
+                                               (ou da localidade)
+
+1.596 João Schultz                        Povoado Rocca Salles
+1.597 Leopoldo Scheibe                    [idem]
+1.598 Germano José Christo                [idem]
+1.599 Balduino Spengler e outros          [idem]
+1.600 Augusto Generoso                    Linha Borges de M[e]deiros
+1.601 Camillo Gedoz                       [idem]
+1.602 José Prediger                       [idem]
+1.603 »  »                                [idem]
+1.604 José Locatelli                      [idem]
+1.605 José Sestori                        [idem]
+1.606 Erasmo Gedoz                        [idem]
+1.607 Manoel Francisco da Silva           [idem]
+1.608 Frederico Ebbeling                  [idem]
+1.609 Maria Luiza Rodrigues               [idem]
+1.610 José Prediger                       [idem]
+1.611 Guilherme Winck                     [idem]
+1.612 José Prediger                       [idem]
+1.613 Raymundo Ensta                      [idem]
+1.614 José Prediger                       [idem]
+1.615 »  »                                [idem]
+1.616 Leopoldo Lutz                       [idem]
+1.617 Reinholdo Ruppel                    [idem]
+1.618 Carlos Kalkmann                     [idem]
+1.619 Jacob Screpancki                    [idem]
+1.620 Gustavo Ulrich                      [idem]
+1.621 Juliana Erpen                       Linha Benjam[i]n Constant
+1.622 Oreste Piccinini                    Linha Marechal Deodoro
+1.623 Francisco Giacomelli                Linha Rio Branco
+1.624 Manoel Francisco da Silva           Linha Borges de Medeiros
+1.625 Germano Magedonz                    [idem]
+1.626 Jorge Brandt                        [idem]
+1.627 Augusto Fahl                        [idem]
+1.628 »  »                                [idem]
+1.629 João Stevens                        [idem]
+1.630 Augusto Guilherme Magedonz          [idem]
+1.631 Francisco Stefens                   [idem]
+1.632 Gustavo Ensta                       [idem]
+1.633 Guilherme Ensta                     [idem]
+1.634 Guilherme Baller                    [idem]
+1.635 Jacob Huppes                        [idem]
+1.636 Maciel M. de Souza                  [idem]
+1.637 João Erpen                          [idem]
+1.638 Reinhold Meinenn                    [idem]
+1.639 Germano Ulrich                      [idem]
+1.640 Augusto Magedonz                    [idem]
+1.641 Stefano Bellini                     [idem]
+1.642 Pedro Weinrich                      [idem]
+1.643 Germano Magedonz Filho              [idem]
+1.644 Fernando Wolter                     [idem]
+1.645 Henrique Schure                     [idem]
+1.646 Pedro Stevens                       [idem]
+1.647 Pedro João Magedonz                 [idem]
+1.648 Carlos Rossoni                      [idem]
+1.649 João Benini                         [idem]
+1.650 Leonardo Giongo                     [idem]
+1.651 Angelo Jora                         [idem]
+1.652 Elia Zanchio                        [idem]
+
+R. Grande do Sul — 3                                      Vol. 2º
 
 Página 36
 
@@ -3553,70 +3547,70 @@ Picada  Harmonia
 
 Página 49
 
-RECENSEAMENTO  REALIZADO  EM  1  DE  SETEMBRO  DE  1920
+RECENSEAMENTO REALIZADO EM 1 DE SETEMBRO DE 1920            47
+
 Estrella
-PROPRIETÁRIOS
-NOME  DO  ESTABELECIMENTO
-(ou  da  localidade)
-2.394  Alberto  Cref
-2.395  Roberto  Scholz
-2 .  396     Henrique  Lagemann
-2.397     Felippe  Gehm
-2 .  398      Guilherme  Altmann
-2.399  Guilherme  Brockmann
-2 .400  Carlos  Klepker '
-V  2 .  401     Guilherme  Klepker
-2 .  402     João  Stein
-2 .  403     Edmundo  Lagemann ■.
-2 .  404     Guilherme  Welp
-2.405     Elisa  Dicbl
-2 .  406     Guilliermina  Gehm : .
-2.407     Júlio  Gref
-2 .  408     Gusta^'o    Budke
-2 .  409     Germano   Heinrichs
-2 .410  Erancolin  Muller
-2 .411  Henrique  R.  Lammers
-2  .  412     Augusto  Markus
-2 .  413     Frederico  \^"albrinck
-2.414  Frederico  Ruhmrem. .......
-2 .415  Augusto  Hamester
-2 .  416     Henrique  Larsen
-2.417     Carlos  Brune
-2 .  418     Guilherme  Hunschc
-2 .  419     Jacob  Wolckmann
-2.420     João  Fahl
-2 .  421     Gtiilherme  Kord
-2.422     Carlos  Larsen
-2 .  423     Henrique  Meiring
-2  -  424     Frederico  Grave
-2 .  425     Guilherme  Rhein
-2 .  426     Guilherme  Heinrichs
-2.427     José  Rodiúgues  da  Silva
-2 .  428     Elisabetl-!  Koefender
-2.429     Leopoldo   Hunemeyer
-2 .  430     Guilherme  Klein
-2.431     Charlotte  Muller
-2 .  432     Augusto  Plegge
-2 .433  Henrique  R.  Strubbe
-2.434  Henrique  Lagemann  Filho...
-2 .  435  Carios  Schwamback  Filho . . .
-2 .  436  João  Lagemann  Sobrinho . .  .
-2 .437  Guilherme  Bronstrop
-2.438  Frederico  Hepp
-2 .  439     Emílio  Hunemeyer
-2 .440  Alfredo  Schneider
-2.441  Frederico  Stapenhorst  Filho.
-2.442  Jorge  Schneider
-2 .  443     Theobaldo  Schneider
-2.444     Henrique  Fregenbaum
-2 .  445     Balduino  Giinzcl
-2 .  446     Guilherme  Stapenhorst
-2 .  447     Bernardo  Lagemann
-2.448     Martin  Huwe
-2 .  449     Augusto  Schneider
-24g0    Adolpho  Horst
-Pii.'ada  He
-Picada  Wc!
+
+       PROPRIETARIOS                       NOME DO ESTABELECIMENTO
+                                               (ou da localidade)
+
+2.394 Alberto Gref                        Pi[c]ada Harmoni[a]
+2.395 Roberto Scholz                      [idem]
+2.396 Henrique Lagemann                   [idem]
+2.397 Felippe Gehm                        [idem]
+2.398 Guilherme Altmann                   [idem]
+2.399 Guilherme Brockmann                 [idem]
+2.400 Carlos Klepker                      [idem]
+2.401 Guilherme Klepker                   [idem]
+2.402 João Stein                          [idem]
+2.403 Edmundo Lagemann                    [idem]
+2.404 Guilherme Welp                      [idem]
+2.405 Elisa Diehl                         [idem]
+2.406 Guilhermina Gehm                    [idem]
+2.407 Julio Gref                          [idem]
+2.408 Gustavo Budke                       [idem]
+2.409 Germano Heinrichs                   [idem]
+2.410 Francolin Muller                    [idem]
+2.411 Henrique R. Lammers                 [idem]
+2.412 Augusto Markus                      [idem]
+2.413 Frederico Walbrinck                 [idem]
+2.414 Frederico Ruhrnrem [?]              [idem]
+2.415 Augusto Hamester                    [idem]
+2.416 Henrique Larsen                     [idem]
+2.417 Carlos Brune                        [idem]
+2.418 Guilherme Hunsche                   [idem]
+2.419 Jacob Wolckmann                     [idem]
+2.420 João Fahl                           [idem]
+2.421 Guilherme Kord                      [idem]
+2.422 Carlos Larsen                       [idem]
+2.423 Henrique Meiring                    [idem]
+2.424 Frederico Grave                     [idem]
+2.425 Guilherme Rhein                     [idem]
+2.426 Guilherme Heinrichs                 [idem]
+2.427 José Rodrigues da Silva             [idem]
+2.428 Elisabeth Koefender                 [idem]
+2.429 Leopoldo Hunemeyer                  [idem]
+2.430 Guilherme Klein                     [idem]
+2.431 Charlotte Muller                    [idem]
+2.432 Augusto Plegge                      Picada Welp
+2.433 Henrique R. Strubbe                 [idem]
+2.434 Henrique Lagemann Filho             [idem]
+2.435 Carlos Schwamback Filho             [idem]
+2.436 João Lagemann Sobrinho              [idem]
+2.437 Guilherme Bronstrop                 [idem]
+2.438 Frederico Hepp                      [idem]
+2.439 Emilio Hunemeyer                    [idem]
+2.440 Alfredo Schneider                   [idem]
+2.441 Frederico Stapenhorst Filho         [idem]
+2.442 Jorge Schneider                     [idem]
+2.443 Theobaldo Schneider                 [idem]
+2.444 Henrique Fregenbaum                 [idem]
+2.445 Balduino Gunzel                     [idem]
+2.446 Guilherme Stapenhorst               [idem]
+2.447 Bernardo Lagemann                   [idem]
+2.448 Martin Huwe                         [idem]
+2.449 Augusto Schneider                   [idem]
+2[.4]50 Adolpho Horst                       [idem]
 
 Página 50
 
@@ -27598,242 +27592,137 @@ Picada  Forqueta
 
 Página 329
 
-i<.ECENSEAMENTO  REALIZADO  EM   1   DE  SETEMBRO  DE  192(J
-327
+RECENSEAMENTO REALIZADO EM 1 DE SETEMBRO DE 1920             327
+
 Lageado
-PROPRIETÁRIOS
-NOME   DO   ESTABELECIMENTO
-(ou  da  localidade)
-2.710
-2.711
-2.712
-2.713
-2.714
-2.715
-2.716
-2.717
-2.718
-2.719
-2.720
-2.721
-2.722
-2.723
-2.724
-2.725
-2.726
-2.727
-2.728
-2.729
-2.730
-2.731
-2.732
-2.733
-2.734
-2.735
-2.736
-2.737
-2.738
-2.739
-2.740
-2.741
-2.742
-2.743
-2.744
-2.745
-2.746
-2.747
-2.748
-2.749
-2.750
-2.751
-.752
-.753
-.754
-.755
-.756
-2.757
-2.758
-2.759
-2.760
-2.761
-2.762
-2.763
-2.764
-2.765
-2.766
-Donato  José  d' Ávila
-Albino  Ferreira  Brandão
-Matheus  Marianno  Nunes. . . .
-Evaristo  Zanini
-Clementa  Mariani
-Manoel  Claro  de  Lima. ..'....
-Amâncio  de  Pádua  Monteiro..
-João  Trindade
-António  Cardoso  da  Silva ....
-Martim  Borges  de  Castilhos. .
-Pedro  Timotheo  dos  Santos...
-Santo  Palludo
-Aristides  Bonaldo
-Gabino  de  Azambuja  Lisboa. .
-João  Cordeiro  dos  Santos
-Flaubiano  António  dos  Santos
-João  Salvador
-Faustino  Rigo
-Luiz  Valler
-Primo  Casaril
-Constante  Caussi
-Serafim  Bonfadini .
-Dr.  José  Luiz  Paixão  Cortes.  .
-Guilherm.e  Espich
-Dr.  José  Luiz  Paixão  Cortes. .
-Cândido  Cesário  Flores
-Josephino  Cesário  Flores
-Gregório  José  Lourenço
-Geraldo  Henrique  de  Oliveira.
-Felippe  Petry
-Nicolau  Henrique  Kafer
-João  Palludo ' '.
-Luiz  Palludo
-João  Schuck  Sobrinho
-Jacob  Schuck
-Jacob  Schuck  Sobrinho
-An.gelo  Cela
-Felippe  Kel
-Margarida  Kel
-Boaventura  Lourenço  Luz ....
-João  Francisco  Rodrigues ....
-Frederico  Lange
-Alfredo  Kloss
-Dr.  José  Luiz  Paixão  Cortes. .
-José  Pedro  Rodrigues
-Benevenuto  Pramio
-Isaco  Caumo ■.  .  .
-Primo  Mocellin
-Angelo  Depaoli
-Luiz  Pramio
-Primo  Ongaratto
-Bonifácio  Bertolho
-Pedro  Ongaratto
-Primo  Mocellin
-Pedro  Ongaratto
-Angelo  Sandri
-Picada  Barro  Preto
-Picada
-Picada
-Picada
-Picada
-Forqueia
-Barro  Preto
-Forqueta
-Barro  Preto
-Picada  Medorema
-Picada
-Picada
-Orlando
-Medorema
-Picada  Pouso  Novo  .
-Picada
-Picada
-Picada
-Picada
-Picada
-Picada
-Aíedorema
-Pouso  Novo
-Medorema
-Pouso  Novo
-»  »
-Medorema
-Pouso  Novo
-Picada  Porco  Gordo
-Picada
-Picada
-Porco  Magro
-»  »■
-»  »
-Pilão
+
+     PROPRIETARIOS                 NOME DO ESTABELECIMENTO
+                                     (ou da localidade)
+
+2.710 Donato José d’Avila          Picada Barro Preto
+2.711 Albino Ferreira Brandão      »    »    »
+2.712 Matheus Marianno Nunes       »    »    »
+2.713 Evaristo Zanini              »    »    »
+2.714 Clementa Mariani             »    »    »
+2.715 Manoel Claro de Lima         Picada Forqueta
+2.716 Amancio de Padua Monteiro    Picada Barro Preto
+2.717 João Tiritan                 »    »    »
+2.718 Antonio Cardoso da Silva     »    »    »
+2.719 Martim Borges de Castilhos   Picada Forqueta
+2.720 Pedro Timotheo dos Santos    Picada Barro Preto
+2.721 Santo Palludo                »    »    »
+2.722 Aristides Bonaldo            »    »    »
+2.723 Gabino de Azambuja Lisbôa    »    »    »
+2.724 João Cordeiro dos Santos     Picada Medorema
+2.725 Flaubiano Antonio dos Santos »    »
+2.726 João Salvador                »    »
+2.727 Faustino Rigo                »    »
+2.728 Luiz Valler                  »    »
+2.729 Primo Casaril                »    »
+2.730 Constante Caussi             »    »
+2.731 Serafim Bonfadini            »    »
+2.732 Dr. José Luiz Paixão Côrtes  »    »
+2.733 Guilherme Espich             Picada Orlando
+2.734 Dr. José Luiz Paixão Côrtes  Picada Medorema
+2.735 »     »     »     »     »    »    »
+2.736 Candido Cesario Flôres       »    »
+2.737 Josephino Cesario Flôres     »    »
+2.738 Gregorio José Lourenço       »    »
+2.739 Geraldo Henrique de Oliveira »    »
+2.740 Felippe Petry                Picada Pouso Novo
+2.741 Nicolau Henrique Kafer       »    »    »
+2.742 João Palludo                 »    »    »
+2.743 Luiz Palludo                 »    »    »
+2.744 João Schuck Sobrinho         »    »    »
+2.745 Jacob Schuck                 Picada Medorema
+2.746 Jacob Schuck Sobrinho        Picada Pouso Novo
+2.747 Angelo Cela                  »    »    »
+2.748 Felippe Kel                  »    »    »
+2.749 Margarida Kel                »    »    »
+2.750 Boaventura Lourenço Luz      Picada Medorema
+2.751 João Francisco Rodrigues     Picada Pouso Novo
+2.752 Frederico Lange              »    »    »
+2.753 Alfredo Kloss                Picada Medorema
+2.754 Dr. José Luiz Paixão Côrtes  Picada Pouso Novo
+2.755 José Pedro Rodrigues         »    »    »
+2.756 Benevenuto Pramio            Picada Porco Gordo
+2.757 Isaco Caumo                  »    »    »
+2.758 Primo Mocellin               »    »    »
+2.759 Angelo Depaoli               »    »    »
+2.760 Luiz Pramio                  »    »    »
+2.761 Primo Ongaratto              Picada Porco Magro
+2.762 Bonifacio Bertolho           »    »    »
+2.763 Pedro Ongaratto              »    »    »
+2.764 Primo Mocellin               Picada Pilão
+2.765 Pedro Ongaratto              »    »
+2.766 Angelo Sandri                »    »
 
 Página 330
 
-328
-DIRECTORIA  GERAL  DE  ESTATÍSTICA
-La?eado
-PROPRIETÁRIOS
-NOME  DO  ESTABELECIMENTO
-(ou  da  localidade)
-2 .  767  Domingos  Mocellin
-2.768  Victorío  Reck
-2 .769  Angelo  Checci
-2.770  Ernesto  Checci
-2.771  Luiz  Mocellin
-2 .772  Paulo  Talamini
-2 .773  Humberto  Checci -.  .
-2 .  774  Felisberto  Anê
-2  .775  Paulo  Talamini
-2 .  776  João  Pedrosini
-2.777  Leopoldo  Luiz  de  Castro.
-2 .  778  Caetano  RadaelU
-2 .  779  Germano  Marchetti
-2.780  JospAnÔ
-2 .  781  Constante  Turatti
-2 .  782  Attilio  Ongaratto
-2.783  Paschoal  Salvi
-2 .  784  Santa  Cantu  e  filhos
-2 .785  Romano  Ongaratto
-2.786  César  Barbieri
-2.787  Fioravanti  Barbieri
-2.788  Attilio  Mocellin
-2 .789  Liberale  Costantin
-2 .790  Fioravanti  Mocellin
-2 .  791  João  Euphrasio  da  Silva .
-2 .  792  Pedro  Costantin
-2.793  João  Mocellin
-2 .  794  António  Ongaratto
-2 .  795  Bernardo  Mocellin
-2 .796  Adão  Ongaratto
-2 .  797  Galdino  Soares
-2 .  798  João  Jacob  de  Castro . . .  .
-2.799  Bernardo  Rodrigues
-2 .800  Xisto  Costantin
-2 .  801  Francisco  Calvi
-2 .802  Germano  Pretto
-2.803  José  Bozetto
-2 .804  Izidoro  Piovezani
-2 .  805  Emilio  Zamboni
-2 .  806  Ernesto  Tabaldi
-2 .  807  Baptista  Alberti
-2 .808  António  José  da  Silva. . .
-2.809  JoãoRadaelli
-2 .810  Ignacio  Depaoli
-2 .811  Honorato  Passini
-2  .812  António  Baiocco .........
-2 .813  Rosália  Baiocco '.  .
-2  .  814  João   Degasperin
-2.815  João  Conte
-2.816  João   Berticelli  e  irmão .  .
-2 .817  Fernando  Subbrak   
-2.818  João  Berticelli  &  Irmão. .
-2 .  819  Estevão  Caumo
-2.820  Jacob  Anderle
-2.821  Maximino  Frederizzi.  .  .  .
-2 .  822  Francisco  Nicoiini
-2.823  Constante  Dalpian
-Ficada  Pilão
-Picada  Porco  Magro
-Picada  Pilão
-Picada  Porco  Magro
-Picada  Pilão
-Picada  Porco  Magro
-Picada  Filão
-Picada  Porco  Gordo  •
-Picada  Pilão
-Picada  Porco  Magro
-Picada  Pilão
-Picada  Porco  Gordo
-Picada  Porco  Magro
-»  y>  »
-Picada  Pilão
-Picada  Pedras  Brancas
+328                   DIRECTORIA GERAL DE ESTATISTICA
+
+Lageado
+
+     PROPRIETARIOS                 NOME DO ESTABELECIMENTO
+                                     (ou da localidade)
+
+2.767 Domingos Mocellin            Picada Pilão
+2.768 Victorio Reck                »    »
+2.769 Angelo Checci                »    »
+2.770 Ernesto Checci               »    »
+2.771 Luiz Mocellin                »    »
+2.772 Paulo Talamini               »    »
+2.773 Humberto Checci              »    »
+2.774 Felisberto Anê               »    »
+2.775 Paulo Talamini               »    »
+2.776 João Pedrosini               »    »
+2.777 Leopoldo Luiz de Castro      »    »
+2.778 Caetano Radaelli             »    »
+2.779 Germano Marchetti            »    »
+2.780 José Anê                     »    »
+2.781 Constante Turatti            »    »
+2.782 Attilio Ongaratto            Picada Porco Magro
+2.783 Paschoal Salvi               Picada Pilão
+2.784 Santa Cantu e filhos         Picada Porco Magro
+2.785 Romano Ongaratto             »    »    »
+2.786 Cesar Barbieri               »    »    »
+2.787 Fioravanti Barbieri          »    »    »
+2.788 Attilio Mocellin             »    »    »
+2.789 Liberale Costantin           »    »    »
+2.790 Fioravanti Mocellin          »    »    »
+2.791 João Euphrasio da Silva      Picada Pilão
+2.792 Pedro Costantin              Picada Porco Magro
+2.793 João Mocellin                »    »    »
+2.794 Antonio Ongaratto            »    »    »
+2.795 Bernardo Mocellin            »    »    »
+2.796 Adão Ongaratto               »    »    »
+2.797 Galdino Soares               Picada Pilão
+2.798 João Jacob de Castro         Picada Porco Gordo
+2.799 Bernardo Rodrigues           Picada Pilão
+2.800 Xisto Costantin              Picada Porco Magro
+2.801 Francisco Calvi              »    »    »
+2.802 Germano Pretto               »    »    »
+2.803 José Bozetto                 Picada Pilão
+2.804 Izidoro Piovezani            »    »
+2.805 Emilio Zamboni               »    »
+2.806 Ernesto Tabaldi              »    »
+2.807 Baptista Alberti             »    »
+2.808 Antonio José da Silva        »    »
+2.809 João Radaelli                »    »
+2.810 Ignacio Depaoli              Picada Porco Gordo
+2.811 Honorato Passini             »    »    »
+2.812 Antonio Baiocco              Picada Porco Magro
+2.813 Rosalia Baiocco              »    »    »
+2.814 João Degasperin              »    »    »
+2.815 João Conte                   »    »    »
+2.816 João Berticelli e irmão      Picada Pilão
+2.817 Fernando Subbrak             »    »
+2.818 João Berticelli & Irmão      »    »
+2.819 Estevão Caumo                Picada Pedras Brancas
+2.820 Jacob Anderle                »    »    »
+2.821 Maximino Frederizzi          »    »    »
+2.822 Francisco Nicolini           »    »    »
+2.823 Constante Dalpian            »    »    »
 
 Página 331
 
@@ -44496,67 +44385,70 @@ Rio  do  Peixe
 
 Página 504
 
-502    DIRECTORIA GERAL DE ESTATISTICA
-Passo Fundo
-PROPRIETARIOS | NOME DO ESTABELECIMENTO (ou da localidade)
-1.196 Gustavo Choaner | Rio do Peixe
-1.197 Emilio Muchan | » » »
-1.198 João Gramez | » » »
-1.199 Raynoldo Kepsel | » » »
-1.200 João Wisman | » » »
-1.201 Carlos Kepsel | » » »
-1.202 Gustavo Mendel | » » »
-1.203 Guilherme Rane | » » »
-1.204 Miguel Müller | » » »
-1.205 João Bischoff | » » »
-1.206 João Zeiss | » » »
-1.207 Emilio Gateclaf | » » »
-1.208 Holdina Garzlaff | » » »
-1.209 Frederico Dayti | » » »
-1.210 Francelina da Silva | » » »
-1.211 Ignacio Polon | » » »
-1.212 Antonio Plutinki | » » »
-1.213 Paulo Biscek | » » »
-1.214 Ignacio Chikorski | » » »
-1.215 Henrique A. Bons | —
-1.216 Nicolau Praier | Rio do Peixe
-1.217 Vicente Biscek | » » »
-1.218 Theodoro Lomplas | » » »
-1.219 Gustavo Braatz | » » »
-1.220 Christiano Braatz | » » »
-1.221 Ernesto Braatz | » » »
-1.222 Eduardo Soutach | » » »
-1.223 Otto Krincasldt | » » »
-1.224 Theobaldo Wilbert | » » »
-1.225 Luiz Wilbert | » » »
-1.226 Martins Hurt | » » »
-1.227 Gustavo Klitzke | » » »
-1.228 Henrique Espig | » » »
-1.229 João Espig | » » »
-1.230 Frederico Hurt | » » »
-1.231 Hilberto Espig | » » »
-1.232 Frederico Freis | » » »
-1.233 Arthur Roymam | » » »
-1.234 Altino Friez | » » »
-1.235 Miguel Espig | » » »
-1.236 Carlos Witt | » » »
-1.237 Frederico Musskopf | » » »
-1.238 Jorge Voos | » » »
-1.239 Frederico Kurtz | » » »
-1.240 Edelmiro Schirnecz | » » »
-1.241 Ernesto Jantz | » » »
-1.242 Jorge Fors | » » »
-1.243 Paulina Bahrner | » » »
-1.244 Carlos Schinelphenix | » » »
-1.245 Frederico Franch | » » »
-1.246 Pedro Schinelphenix | » » »
-1.247 Theophilo Bischoff | » » »
-1.248 João Marcant | » » »
-1.249 Pedro Jung | » » »
-1.250 Antonio Jung | » » »
-1.251 Ambrosio Rozemnicz | » » »
-1.252 Adolpho Schell | » » »
+502                         DIRECTORIA GERAL DE ESTATISTICA
 
+Passo Fundo
+
+       PROPRIETARIOS                       NOME DO ESTABELECIMENTO
+                                               (ou da localidade)
+
+1.196 Gustavo Choaner                     Rio do Peixe
+1.197 Emilio Muchan                       »  »  »
+1.198 João Gramez                         »  »  »
+1.199 Raynoldo Kepsel                     »  »  »
+1.200 João Wisman                         »  »  »
+1.201 Carlos Kepsel                       »  »  »
+1.202 Gustavo Mendel                      »  »  »
+1.203 Guilherme Rane                      »  »  »
+1.204 Miguel Müller                       »  »  »
+1.205 João Bischoff                       »  »  »
+1.206 João Zeiss                          »  »  »
+1.207 Emilio Gateclaf                     »  »  »
+1.208 Holdina Garzlaff                    »  »  »
+1.209 Frederico Dayti                     »  »  »
+1.210 Francelina da Silva                 »  »  »
+1.211 Ignacio Polon                       »  »  »
+1.212 Antonio Plutinki                    »  »  »
+1.213 Paulo Biscek                        »  »  »
+1.214 Ignacio Chikonski                   »  »  »
+1.215 Henrique A. Bons                    —
+1.216 Nicolau Praier                      Rio do Peixe
+1.217 Vicente Biscek                      »  »  »
+1.218 Theodoro Lomplas                    »  »  »
+1.219 Gustavo Braatz                      »  »  »
+1.220 Christiano Braatz                   »  »  »
+1.221 Ernesto Braatz                      »  »  »
+1.222 Eduardo Soutach                     »  »  »
+1.223 Otto Krincsaldt                     »  »  »
+1.224 Theobaldo Wilbert                   »  »  »
+1.225 Luiz Wilbert                        »  »  »
+1.226 Martins Hurt                        »  »  »
+1.227 Gustavo Klitzke                     »  »  »
+1.228 Henrique Espig                      »  »  »
+1.229 João Espig                          »  »  »
+1.230 Frederico Hurt                      »  »  »
+1.231 Hilberto Espig                      »  »  »
+1.232 Frederico Freis                     »  »  »
+1.233 Arthur Roymam                       »  »  »
+1.234 Altino Friez                        »  »  »
+1.235 Miguel Espig                        »  »  »
+1.236 Carlos Witt                         »  »  »
+1.237 Frederico Musskopf                  »  »  »
+1.238 Jorge Voos                          »  »  »
+1.239 Frederico Kurtz                     »  »  »
+1.240 Edelmiro Schirnecz                  »  »  »
+1.241 Ernesto Jantz                       »  »  »
+1.242 Jorge Fors                          »  »  »
+1.243 Paulina Bohrer                      »  »  »
+1.244 Carlos Schinelphenix                »  »  »
+1.245 Frederico Franch                    »  »  »
+1.246 Pedro Schinelphenix                 »  »  »
+1.247 Theophilo Bischoff                  »  »  »
+1.248 João Marcant                        »  »  »
+1.249 Pedro Jung                          »  »  »
+1.250 Antonio Jung                        »  »  »
+1.251 Ambrosio Rozzoni                    »  »  »
+1.252 Adolpho Schell                      »  »  »
 
 Página 505
 
