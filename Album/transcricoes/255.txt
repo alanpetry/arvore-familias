@@ -1,6 +1,6 @@
 São Sebastião do Caí no censo rural de 1920
 
-Texto das 515 páginas do arquivo, na ordem do PDF. A extração automática pode confundir letras, colunas e assinaturas. O texto conserva o idioma do original. Use a busca do navegador para procurar nomes.
+Texto das 515 páginas do arquivo, na ordem do PDF. As páginas 203, 206 e 208 foram lidas nas imagens. Nas outras páginas a extração automática pode confundir letras, colunas e assinaturas. O texto conserva o idioma do original. Use a busca do navegador para procurar nomes.
 
 
 
@@ -18737,75 +18737,69 @@ irMÍVii  r' íié  -
 
 Página 203
 
-204
-DIRECTORIA  GERAL  DE  ESTATÍSTICA
-São  Sebastião  do  Cahy
-PROPRIETÁRIOS
-NOME  DO  ESTABELECIMENTO
-(ou  tia  localidade)
-2.701  Jacob    Peleuz
-2.702  João   Schneider
-2.703  João    Schneider    Filho...
-2.704  Izabella  Dahmer
-2.705  Guilherme    Peleuz
-2.706  Mathias   G.    Gerlach
-2.707  Miguel   Weber   Sobrinho.
-2.708  Fernando   Klein
-2.709  Nicolau    Schmer
-2.710  António  Viet ••..
-2.711  Nicolau Atz
-2.712  Anna  Hendges
-2.713  Jacob  Wentz  Netto
-2.714  Jacob   Bracht
-2.715  Luiz  Weschenfelder
-2.716  Jacob   Wentz   Filho
-2.717  »  »  »  [Jacob Wentz Filho]   
-2.718  Leonardo  Bracht....
-2.719  Augusto  Fusiger  e  outros
-2.720  João  Felter
-2.721  João  Flach  Filho
-2.722  Carlos    Zimmer
-2.723  Jacob  Zimmer
-2.724  Leonardo    Bracht  Filho..
-2 .  725  Augusto  Fusiger
-2.726  Miguel    Andrioli
-2.727  Mathias    Griebeler
-2.728  Nicolau    John
-2 .  729  Mathias  Schneider
-2.730  Pedro  KIrch •
-2.731  Jacob    Berwanger
-2.732  "Carlos   Weinheimer
-2. 733  António  Becker
-2.734  João  Spagniol
-2. 735  Adolplio  Schalíemberger..
-2.736  Tose  Klering
-2.737  Nicolau  Dresch
-2.738  João   Junges
-2.739  José   Puhl
-2.740  Pedro  Puhl
-2.741  Ludwina  Dresch
-2.742  Jorge    Schfer
-2.743  Tose  Finger
-2.744  Jacob  Schaeffer
-2.745  Mathias  Klering
-2.746  Francisco  X.  Neiss
-2.747  João   Ost
-2. 748  Jacob    Klering
-2.749  Mathias   Schneider
-2.750  Stefano  Schneider  Filho.
-2.751  »  »  »     ■
-2.752  João  Ost
-2.753  Wenceslau  Festner
-2.754  António  Werner
-2.755  Júlio    Martini
-Temerária
-Bomfim
-Forromecco
-Estrada  Río  Branco
-»  »  »
-»  »  »
-»  »
-Forromecco
+204                      DIRECTORIA GERAL DE ESTATISTICA
+
+São Sebastião do Cahy
+
+PROPRIETARIOS                           NOME DO ESTABELECIMENTO
+                                        (ou da localidade)
+2.701  Jacob Peleuz                     Temeraria
+2.702  João Schneider                   »
+2.703  João Schneider Filho             »
+2.704  Izabella Dahmer                  »
+2.705  Guilherme Peleuz                 »
+2.706  Mathias G. Gerlach               »
+2.707  Miguel Weber Sobrinho            »
+2.708  Fernando Klein                   »
+2.709  Nicolau Schmer                   »
+2.710  Antonio Viet                     Bomfim
+2.711  Nicolau Atz                      Forromecco
+2.712  Anna Hendges                     »
+2.713  Jacob Wentz Netto                »
+2.714  Jacob Bracht                     »
+2.715  Luiz Weschenfelder               »
+2.716  Jacob Wentz Filho                »
+2.717  »  »  » [Jacob Wentz Filho]      »
+2.718  Leonardo Bracht                  »
+2.719  Augusto Fusiger e outros         »
+2.720  João Felter                      »
+2.721  João Flach Filho                 »
+2.722  Carlos Zimmer                    »
+2.723  Jacob Zimmer                     »
+2.724  Leonardo Bracht Filho            »
+2.725  Augusto Fusiger                  »
+2.726  Miguel Andrioli                  »
+2.727  Mathias Griebeler                »
+2.728  Nicolau John                     »
+2.729  Mathias Schneider                »
+2.730  Pedro Kirch                      »
+2.731  Jacob Berwanger                  Estrada Rio Branco
+2.732  Carlos Weinheimer                »   »   »
+2.733  Antonio Becker                   »   »   »
+2.734  João Spagniol                    »   »   »
+2.735  Adolpho Schallemberger           »   »   »
+2.736  José Klering                     Forromecco
+2.737  Nicolau Dresch                   »
+2.738  João Junges                      »
+2.739  José Puhl                        »
+2.740  Pedro Puhl                       »
+2.741  Ludwina Dresch                   »
+2.742  Jorge Schfer                     »
+2.743  José Finger                      »
+2.744  Jacob Schaeffer                  »
+2.745  Mathias Klering                  »
+2.746  Francisco X. Neiss               »
+2.747  João Ost                         »
+2.748  Jacob Klering                    »
+2.749  Mathias Schneider                »
+2.750  Stefano Schneider Filho          »
+2.751  » » » [Stefano Schneider Filho]  »
+2.752  João Ost                         »
+2.753  Wenceslau Festner                »
+2.754  Antonio Werner                   »
+2.755  Julio Martini                    »
+
+[As colunas reproduzem as 55 entradas da página impressa 204. Os sinais » repetem as palavras da linha anterior na mesma coluna. Os pontilhados entre as colunas deram lugar a espaços. Na coluna dos proprietários, os nomes entre colchetes desenvolvem as repetições impressas. A linha 2.742 traz Schfer. Pequenos pontos junto a alguns nomes e nas margens, sem outra inscrição legível.]
 
 Página 204
 
@@ -19007,83 +19001,69 @@ Arroio  do  Baixãc
 
 Página 206
 
-RECENSEAMENTO  REALIZADO  EM  1   DE  SETEMBRO  DE  1920
-207
-São  Sebastião  do  Cahy
-PROPRIETÁRIOS
-NOME  DO  ESTABELECIMENTO
-(ou  da  localidade)
-2.866  João   Baumgarten
-2.867  Pedro  Petry
-2.868  Maria    Papke
-2.869  Alíredo   Zanatta
-2.870  Nicolau  Bohnemberger.
-2.871  Nicolau  Maning
-2.872  Felippe  Karling
-2.873  Jacob   Auler
-2.874  Guilherme    Miiller
-2.875  Adolpho   Pielke
-2.876  Eduardo    Schaeffer
-2.877  Frederico   Martins
-2.878  Mathias  Hendges
-2.879  Mathias  Zimmer
-2.880  Alberto  Tanielto
-2.881  Jacob    Hendges
-2  882  António   Palavro
-2.883  Jacob   Orlandini
-2.884  João  Palavro
-2.885  W.    João    Orlandini....
-2.886  Nicolau  Griebeler
-2.887  Catharina  Karling
-2.888  Felippe  Peleuz
-2.889  Pedro   Frohlich
-2.890  Jacob    Stumm
-2.891  Miguel  Scholl
-2.892  Felippe  Koch
-2.893  Nicolau   Gauber
-2.894  Pedro  Hanauer
-2.895  Guilherme    Schmidt
-2.896  António  Peleuz
-2.897  João  Reisderfer
-2.898  João   Scholl   Filho
-2.899  Eduardo    Peleuz
-2.900  Raymundo  Peleuz
-2.901  Emilio  Zimmermann . . .
-2.902  Carlos    Peleuz
-2.903  Gustavo  Zimmermann . .
-2.904  Augusto  Pinow
-2.905  Guilherme  J.  Kikow...
-2.906  Germano  Gerke
-2.907  Conrado    Gerke
-2.908  H.  Gustavo  Kussler....
-2.909  Nicolau  Welter
-2  910  Emilio  Rossler
-2.911  Sebastião  Scherer
-2.912  João  Roth
-2913  Toão    Jungblut
-2.914  Mathias    Tenroller
-2.915  Guilherme   Wenz
-2.916  Alexandre  Baumgarten.
-2.917  João   Baumgarten
-2.918  Henrique    Barth    Filho.
-2.919  João  Rochembach
-2.920  Eeopoldo  Rochembach..
-Arroio  do  Baixão
-»        »  »
-»        »  »
-»        »  »
-Morro  do   Gaúcho
-»        »         »
-Temerária
-Alto    da   Feliz
-»      »        s>
-»      »
-»      »
-»      »
-■»      »
-asasses.
-.fe^Lw,.;"^^.,.^:^^.
-,':..c  .'::J*L-:
+RECENSEAMENTO REALIZADO EM 1 DE SETEMBRO DE 1920                         207
+
+São Sebastião do Cahy
+
+PROPRIETARIOS                           NOME DO ESTABELECIMENTO
+                                        (ou da localidade)
+2.866  João Baumgarten                  Arroio do Baixão
+2.867  Pedro Petry                      »   »   »
+2.868  Maria Papke                      »   »   »
+2.869  Alfredo Zanatta                  »   »   »
+2.870  Nicolau Bohnemberger             »   »   »
+2.871  Nicolau Maning                   »   »   »
+2.872  Felippe Karling                  »   »   »
+2.873  Jacob Auler                      »   »   »
+2.874  Guilherme Müller                 »   »   »
+2.875  Adolpho Pielke                   »   »   »
+2.876  Eduardo Schaeffer                »   »   »
+2.877  Frederico Martins                Morro do Gaucho
+2.878  Mathias Hendges                  »   »   »
+2.879  Mathias Zimmer                   »   »   »
+2.880  Alberto Tanielto                 »   »   »
+2.881  Jacob Hendges                    »   »   »
+2.882  Antonio Palavro                  »   »   »
+2.883  Jacob Orlandini                  »   »   »
+2.884  João Palavro                     »   »   »
+2.885  W. João Orlandini                »   »   »
+2.886  Nicolau Griebeler                Temeraria
+2.887  Catharina Karling                »
+2.888  Felippe Peleuz                   »
+2.889  Pedro Frohlich                   »
+2.890  Jacob Stumm                      »
+2.891  Miguel Scholl                    »
+2.892  Felippe Koch                     »
+2.893  Nicolau Gauber                   »
+2.894  Pedro Hanauer                    »
+2.895  Guilherme Schmidt                »
+2.896  Antonio Peleuz                   »
+2.897  João Reisderfer                  »
+2.898  João Scholl Filho                »
+2.899  Eduardo Peleuz                   »
+2.900  Raymundo Peleuz                  »
+2.901  Emilio Zimmermann                »
+2.902  Carlos Peleuz                    »
+2.903  Gustavo Zimmermann               »
+2.904  Augusto Pinow                    »
+2.905  Guilherme J. Kikow               »
+2.906  Germano Gerke                    »
+2.907  Conrado Gerke                    »
+2.908  H. Gustavo Kussler               »
+2.909  Nicolau Welter                   »
+2.910  Emilio Rossler                   Alto da Feliz
+2.911  Sebastião Scherer                »   »   »
+2.912  João Roth                        »   »   »
+2.913  João Jungblut                    »   »   »
+2.914  Mathias Tenroller                »   »   »
+2.915  Guilherme Wenz                   »   »   »
+2.916  Alexandre Baumgarten             »   »   »
+2.917  João Baumgarten                  »   »   »
+2.918  Henrique Barth Filho             »   »   »
+2.919  João Rochembach                  »   »   »
+2.920  Leopoldo Rochembach              »   »   »
+
+[As colunas reproduzem as 55 entradas da página impressa 207. Os sinais » repetem as palavras da linha anterior na mesma coluna. Os pontilhados entre as colunas deram lugar a espaços. Na linha 2.915 a grafia impressa é Wenz. Em alguns números, como 2.882 e 2.910, o ponto separador está falho. Pequenos pontos de tinta e marcas nas margens, sem outra inscrição legível.]
 
 Página 207
 
@@ -19187,87 +19167,71 @@ J>        »  »
 
 Página 208
 
-RErENSEAMENTO  REALIZADO  EM   i   DE  SRTEMIMíO  DE  1920
-209
-São  Sebastião  do  Cahy
-PROPRIETÁRIOS
-NOME   DO   ESTABELECIMENTO
-(ou  da  localidade)
-2.976  Nicolau  Hahn   Filho
-2.977  José  Hahn  Sobrinho
-2.978  João    Hahn
-2.979  Henrique   Hahn
-2.980  João  F.   Hahn
-2.981  Pedro  Hahn  Filho
-2.982  Carlos  Tem  Pass
-2.983  Germano  Staudt
-2.984  João   Bohn   Filho
-2. 985  Franklin  Meyser
-2.986  Mathias    Scherer    Filho
-2.987  José  Hess
-2.988  Mathias   Hess
-2.989  Nicolau   Kirch
-2.990  Celestino   Palavro
-2.991  Caetano  Finimundi
-2  992  João  Schenatti
-2.993  Francisco    Finimundi
-2.994  João    Colombo
-2 .  995  João    Palavro   Sobrinho
-2.996  Fortunato  Postai  Sobrinho..
-2.997  Attilio   Postai
-2.998  Celeste    Palavro
-2.999  Paulo    Masinani
-3.000  António  Radau
-? .  001  Luiz   Mengatto
-3.002  António   Bertuol
-3.003  José    Preto.. ••
-3.004  Carolina   Colle
-3 .  005  António   Segonello
-3.006  João   Corso •■.
-3 .  007 '  Guilherme  Mengatto
-3.008  Manoel  Sangalo
-3.009  José  Benevenuto
-3.010  João  Both  Filho-  •
-3.011  Christiano  Martins  Sobrinho
-3 .  012  Romão  Varella
-3.013  Pedro   Bohn
-3.014  Jacob  Tem  Pass
-3.015  Albino   Miiller
-3.016  Carlos   Schallemberg
-3.017  Ignacio    Juwer
-3.018  Frederico  Miiller
-3.019  Henrique    Martins    Sobrinho
-3 .  020  Henrique  Kíingheil
-3.021  Augusto   Wentz
-3 .  022  Margarida   Jacoby
-3.023  Reynaldo  Felter
-3  024  Jorge    Walter
-3 .  025  Sebastião   Griebeler
-3.026  Viuva  Jacob  Diemer
-3  027  Suzana  Flack
-3.028  Affonso   Flack
-3  029  Odorico    Aguinel    da    Silva..
-3.030  João   Kaspari
-R'  Grande  do  Sul  — 14
-Alto  da  Feliz
-»  »  s>
-»  »  »
-»  »  »
-»  s>  »
-»  2>  J>
-»  »  3>
-Kronenthal
-Alto  da  Feliz
-»        »
-»        ■»
-5>  »
-»        »  »
-»        »  J.
-Vol.  4«
-íBÉa
-^-^  ■"-■'■
-^m
--■■  -^  ■
+RECENSEAMENTO REALIZADO EM 1 DE SETEMBRO DE 1920                         209
+
+São Sebastião do Cahy
+
+PROPRIETARIOS                           NOME DO ESTABELECIMENTO
+                                        (ou da localidade)
+2.976  Nicolau Hahn Filho               Alto da Feliz
+2.977  José Hahn Sobrinho               »   »   »
+2.978  João Hahn                        »   »   »
+2.979  Henrique Hahn                    »   »   »
+2.980  João F. Hahn                     »   »   »
+2.981  Pedro Hahn Filho                 »   »   »
+2.982  Carlos Tem Pass                  »   »   »
+2.983  Germano Staudt                   Kronenthal
+2.984  João Bohn Filho                  Alto da Feliz
+2.985  Franklin Meyser                  »   »   »
+2.986  Mathias Scherer Filho            »   »   »
+2.987  José Hess                        »   »   »
+2.988  Mathias Hess                     »   »   »
+2.989  Nicolau Kirch                    »   »   »
+2.990  Celestino Palavro                »   »   »
+2.991  Caetano Finimundi                »   »   »
+2.992  João Schenatti                   »   »   »
+2.993  Francisco Finimundi              »   »   »
+2.994  João Colombo                     »   »   »
+2.995  João Palavro Sobrinho            »   »   »
+2.996  Fortunato Postai Sobrinho        »   »   »
+2.997  Attilio Postai                   »   »   »
+2.998  Celeste Palavro                  »   »   »
+2.999  Paulo Masinani                   »   »   »
+3.000  Antonio Radau                    »   »   »
+3.001  Luiz Mengatto                    »   »   »
+3.002  Antonio Bertuol                  »   »   »
+3.003  José Preto                       »   »   »
+3.004  Carolina Colle                   »   »   »
+3.005  Antonio Segonello                »   »   »
+3.006  João Corso                       »   »   »
+3.007  Guilherme Mengatto               »   »   »
+3.008  Manoel Sangalo                   »   »   »
+3.009  José Benevenuto                  »   »   »
+3.010  João Both Filho                  »   »   »
+3.011  Christiano Martins Sobrinho      »   »   »
+3.012  Romão Varella                    »   »   »
+3.013  Pedro Bohn                       »   »   »
+3.014  Jacob Tem Pass                   »   »   »
+3.015  Albino Müller                    »   »   »
+3.016  Carlos Schallemberg              »   »   »
+3.017  Ignacio Juwer                    »   »   »
+3.018  Frederico Müller                 »   »   »
+3.019  Henrique Martins Sobrinho        »   »   »
+3.020  Henrique Klingbeil               »   »   »
+3.021  Augusto Wentz                    »   »   »
+3.022  Margarida Jacoby                 »   »   »
+3.023  Reynaldo Felter                  »   »   »
+3.024  Jorge Walter                     »   »   »
+3.025  Sebastião Griebeler              »   »   »
+3.026  Viuva Jacob Diemer               »   »   »
+3.027  Suzana Flack                     »   »   »
+3.028  Affonso Flack                    »   »   »
+3.029  Odorico Aguinel da Silva         »   »   »
+3.030  João Kaspari                     »   »   »
+
+R. Grande do Sul — 14                                      Vol. 4º
+
+[As colunas reproduzem as 55 entradas da página impressa 209. Os sinais » repetem as palavras da localidade acima. A partir da linha 2.984, inclusive, todas as entradas estão em Alto da Feliz. Os pontilhados entre as colunas deram lugar a espaços. Nos números da série 3.001 a 3.030 há falhas de impressão no primeiro algarismo e em alguns pontos separadores. A sequência permite restituí-los. Há um pequeno sinal depois de 3.007, dois pontos isolados à direita dos sinais de repetição nas linhas 3.019 e 3.020 e pequenas manchas nas margens. Sem outra inscrição legível.]
 
 Página 209
 

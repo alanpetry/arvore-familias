@@ -1467,20 +1467,20 @@ Página 33 de 41
 
 [N.º | Porto d’imbarco | Nome e cognome | Età | Nazione | Condizione | Classe | Destino | Osservazioni]
 1037 |  | De Biasi Francesco | 46 |  | Villico |  |  |
-1038 |  | Dal Moro Anna | 40 |  |  |  |  |
+1038 |  | D[a?]l Moro Anna | 40 |  |  |  |  |
 1039 |  | Gregorio | 11 |  |  |  |  |
 1040 |  | Maria | 8 |  |  |  |  |
 1041 |  | Luigia | 6 |  |  |  |  |
 1042 |  | Luigi | 6 |  |  |  |  |
 1043 |  | Lucia | 4 |  |  |  |  |
 1044 |  | Benedetta | 1 |  |  |  |  |
-1045 |  | De Biasi [Berto?] | 26 |  | 〃 |  |  |
+1045 |  | De Biasi [Berio?] | 26 |  | 〃 |  |  |
 1046 |  | Sartori Luigi | 44 |  | 〃 |  |  |
 1047 |  | Della Libera Teresa |  |  |  |  |  |
 1048 |  | Sebastiano | 11 |  |  |  |  |
 1049 |  | Orsolina | 8 |  |  |  |  |
 1050 |  | Ottavio | 3 |  |  |  |  |
-1051 |  | Bibiano | ¾ |  | [ponto] |  |  |
+1051 |  | [Bibbiano?] | ¾ |  | [ponto] |  |  |
 1052 |  | Bernardi Giovanni | 29 |  | 〃 |  |  |
 1053 |  | [Cavallo?] Margherita | [32?] |  |  |  |  |
 1054 |  | G. Batta. | 7 |  |  |  |  |
@@ -1491,23 +1491,24 @@ Página 33 de 41
 1059 |  | Ceccato Giovanna | 63 |  |  |  |  |
 1060 |  | Eugenio Fortun. | 24 |  |  |  |  |
 1061 |  | Luigia | 17 |  |  |  |  |
-1062 |  | Zambon [Goffre.?] | 43 |  | 〃 |  |  |
-1063 |  | [Legherolo?] Maria |  |  |  |  |  |
-1064 |  | Cognat. Del [Maso?] |  |  |  |  |  |
+1062 |  | Zambon [Eusebio?] | 43 |  | 〃 |  |  |
+1063 |  | [Lighessole?] Maria |  |  |  |  |  |
+1064 |  | Cognat[a?]. Del maſo. |  |  |  |  |  |
 1065 |  | Bianchini Tom. | 26 |  | 〃 |  |  |
 1066 |  | Zen Pietro | 46 |  |  |  |  |
 1067 |  | Ratti Teresa |  |  |  |  |  |
 1068 |  | G. Batta | 17 |  |  |  |  |
 1069 |  | Giuseppe | 13 |  |  |  |  |
-1070 |  | [Clementina?] | 11 |  |  |  |  |
+1070 |  | [Cesarina?] | 11 |  |  |  |  |
 1071 |  | Teresa | 5 |  |  |  |  |
 1072 |  | Pasqua | 2 |  |  |  |  |
 1073 |  | Zen G. Batt. | 79 |  | 〃 |  |  |
 
-[Dobra nos lançamentos 1052 e 1053. Vestígios de tinta no alto da coluna de profissão.]
+[Dobra nos lançamentos 1052 e 1053. Vestígios de tinta e traços diagonais no alto das colunas centrais. Sinal junto à idade de 1072. Margens sem outros nomes ou anotações. Sem assinatura.]
 
 [Ao pé, de lado] Ft. 3154
 
+[Etiqueta no canto inferior direito junto a desenho de um livro]
 TEXTO DETERIORADO E/OU
 ENCADERNAÇÃO DEFEITUOSA
 Damaged text.
