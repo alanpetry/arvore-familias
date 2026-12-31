@@ -2,7 +2,7 @@
 1 SOUR Familias
 2 VERS 10.0
 2 NAME Árvore das famílias Dassi, Petry, Falk e Anselmini
-1 DATE 30 DEC 2026
+1 DATE 31 DEC 2026
 1 SUBM @U1@
 1 GEDC
 2 VERS 5.5.1
@@ -190,6 +190,9 @@
 1 SOUR @S567@
 1 SOUR @S409@
 1 SOUR @S254@
+1 NOTE A Erica do termo 1634 é filha de João Henrique e Alzira. O índice de 1958 conduz ao assento de 1948. Tampouco é a menina sem prenome do registro de 1951.
+1 SOUR @S568@
+1 SOUR @S569@
 1 NOTE Erika teria nascido em Concórdia, em 1941. Na infância de sua mãe, os avós Gustavo e Idalina já viviam no terceiro distrito de Passo Fundo. Foi ali que o avô registrou Catharina, irmã de Hilda, em 1920. Um tio de Er
 2 CONC ika, João Henrique, lembrou que em agosto de 1941 parte dos irmãos já morava em Santa Catarina. Ele não disse a cidade nem quais irmãos eram. Em 1994, na certidão de casamento de Jandir, a mãe do noivo aparece com
 2 CONC o Lorena Falk Petry, agricultora de Concórdia que morava em Palotina. Anos depois, a família reconheceu Erika entre os filhos de Hilda Klitzke. Ali ela é Erica Lorena Petry, nascida Falk. As árvores da família suger
@@ -197,10 +200,12 @@
 2 CONC ioteca da escola da linha em 1951. Naquele ano Erika teria por volta de dez anos. Em 1957, o Diário Oficial descreveu o terreno que o município podia doar para uma escola junto à estrada da Barra do Pinhal. Ainda nã
 2 CONC o sabemos se Erika foi aluna da escola da linha. O avô de Wilmo, Augusto Fahl, vivia na mesma localidade em 1952. Um parecer de 1955 dá uma pista para esclarecer a data de nascimento de Erika. Se o Walter daquele pr
 2 CONC ocesso for seu pai e a tiver declarado como dependente, a data e o lugar devem constar da declaração. Do lado gaúcho da família havia outra menina com quase o mesmo nome. Em fevereiro de 1948, João Henrique, irmão d
-2 CONC e Walter, registrou em Getúlio Vargas a morte da filha Erica. A filiação indica que as duas eram primas.
-1 NOTE A Erica do termo 1634 é filha de João Henrique e Alzira. O índice de 1958 conduz ao assento de 1948. Tampouco é a menina sem prenome do registro de 1951.
-1 SOUR @S568@
-1 SOUR @S569@
+2 CONC e Walter, registrou em Getúlio Vargas a morte da filha Erica. A filiação indica que as duas eram primas. Entre os irmãos de Erika, os registros dão duas pistas para seguir o caminho da família. Werner Erich aparec
+2 CONC e no índice de nascimentos de Charrua em 1937. Roberto Osmar nasceu em julho de 1949. O registro do óbito dele, em Getúlio Vargas, traz os nomes de Walter e Hilda.
+1 NOTE A entrada de Roberto nomeia pai e mãe. A de Werner permite comparar também o nome do avô Gustavo. O casamento de Walter e Hilda continua datado de 1º de setembro de 1936, conforme o talão, apesar do mês e ano diverg
+2 CONC entes no índice de Charrua.
+1 SOUR @S600@
+1 SOUR @S601@
 0 @I6@ INDI
 1 NAME Angelo /Dassi/
 1 NAME Ângelo /Dazzi/
@@ -256,7 +261,10 @@
 2 CONC istória da fundação do Empório. Quando Rosimar se casou, em 1994, o pai ainda aparecia na certidão como comerciante em Palotina. No casamento do irmão João, o cartório informa que a mãe, Magdalena, morreu em abril d
 2 CONC e 1934. Pelas datas disponíveis, Angelo tinha sete anos. Quando o irmão João casou com Elvira, em setembro de 1941, o registro dava o pai, Luiz, como morador do distrito de Getúlio Vargas. O primo Reynaldo tinha s
 2 CONC e casado nove anos antes em Rio Novo. No dia 9 de fevereiro de 1950 a oficial de Getúlio Vargas passou a certidão de óbito de Luiz. No fim da folha, Angelo é o último dos sete filhos maiores de idade. Abaixo dele ap
-2 CONC arecem Amalia, de vinte anos, e Luciano, de dezoito.
+2 CONC arecem Amalia, de vinte anos, e Luciano, de dezoito. Numa lista rural de Bento Gonçalves de seis anos antes do nascimento atribuído a Angelo aparecem os nomes dos dois possíveis avôs, Eugenio Dozzi e Felice Dalmas
+2 CONC . Entre eles o recenseador anotou um só nome. Os pais de Angelo se casaram no ano seguinte ao censo, já em Erechim.
+1 NOTE A relação de 1920 organiza estabelecimentos por localidade. Os números 1178 e 1180 são posições na lista. Ela não permite localizar as casas nem afirmar que as propriedades faziam divisa.
+1 SOUR @S591@
 0 @I7@ INDI
 1 NAME Jurema /Anselmini Dassi/
 1 SEX F
@@ -489,16 +497,18 @@
 1 SOUR @S512@
 1 NOTE Paschoa morreu em Itá em 1949? O índice de 3 de agosto traz um nome parecido, a idade de 39 anos e parentes em papéis contraditórios. O óbito do pai, em 1960, pode incluir filhos já falecidos. Conferir o termo 292 d
 2 CONC e Itá, grupo 004144392, item 6, imagem 118. Comparar marido e filiação com a habilitação de 1932. Se a morte se confirmar em Itá, conferir as listas de traslado dos cemitérios.
+1 SOUR @S529@
+1 NOTE O índice de Itá também contém Affonso Ancelmino. Ali ele figura como filho, não como marido. O nome dos pais e a idade reforçam a busca da imagem. O dia 3 de agosto de 1949 continua em aberto.
+1 SOUR @S574@
+1 SOUR @S583@
 1 NOTE Paschoa nasceu às duas da madrugada de 27 de março de 1910, no nº 23 da Linha Boa Vista, no dia em que a mãe completou dezenove anos. O pai registrou a menina três dias depois. A certidão expedida quando ela tinha c
 2 CONC inco anos reapareceu dezessete anos mais tarde entre os papéis do casamento. Nela se lê Pascoa Maria. No mesmo dia, 28 de agosto de 1915, o mesmo oficial assinou a certidão do primo João Baptista. Ele nascera no mes
 2 CONC mo nº 23 da Boa Vista, apenas 24 dias antes dela. No pedido de 1932, Paschoa já morava com Affonso no nº 25. A mãe de Affonso, Lucia, e o pai de Paschoa, Angelo, aparecem nos registros como filhos de Stefano e Catha
 2 CONC rina Malabarba. Isso indica que os noivos eram primos em primeiro grau, embora duas testemunhas tenham declarado que não eram parentes. Cinco anos depois, no dia em que Paschoa fez 27 anos, a irmã Nair se casou co
 2 CONC m Domingos João Piacentini. Em 1940, a família de Paschoa já estava em Itá. Falta verificar o óbito atribuído a ela em 1949. Em 1960 seu cunhado Domingos citou uma filha de Angelo cujo nome parece ser Pascoina. A id
-2 CONC ade de 50 anos coincide, mas a lista de filhos contém erros de idade e não esclarece quem ainda vivia.
-1 SOUR @S529@
-1 NOTE O índice de Itá também contém Affonso Ancelmino. Ali ele figura como filho, não como marido. O nome dos pais e a idade reforçam a busca da imagem. O dia 3 de agosto de 1949 continua em aberto.
-1 SOUR @S574@
-1 SOUR @S583@
+2 CONC ade de 50 anos coincide, mas a lista de filhos contém erros de idade e não esclarece quem ainda vivia. Quando Angelo foi ao cartório para dar à filha o nome de Pascoa Maria, dois homens assinaram com ele, Alessandr
+2 CONC o Bonacina e João Constantin. O nascimento que o escrivão anotou logo em seguida também se passou na Boa Vista. Era o de Faustina, filha de outro Angelo, do lote 14.
+1 SOUR @S590@
 0 @I12@ INDI
 1 NAME Rosane Neiva /Petry/
 1 SEX F
@@ -1012,6 +1022,7 @@
 2 CONC ina Horbach do documento 508 tinha outra esposa e outros pais.
 1 SOUR @S516@
 1 SOUR @S528@
+1 SOUR @S254@
 1 NOTE Frida nasceu ao meio-dia de 11 de junho de 1905, na Linha Borges de Medeiros. Quase três meses depois, em 7 de setembro, foi o inspetor Jacob Huppes quem comunicou o nascimento ao cartório de Estrela. Quinze anos de
 2 CONC pois, no recenseamento agrícola, o nome do inspetor reaparece na mesma lista que o de Augusto. Da entrada de Augusto Fahl até a de Jacob Huppes há apenas oito números. O livro não diz a distância entre as casas. E
 2 CONC m 1922, a irmã mais velha, Maria, entregou ao cartório os papéis para casar. Augusto e Rosa ainda moravam na mesma linha. Uma certidão guardada por Maria chama a avó de Catharina e deixa o avô como desconhecido. N
@@ -1020,8 +1031,12 @@
 2 CONC e ela. O jornal só publicou a resposta em maio de 1952 e não contou o que Frieda tinha pedido. O nome completo de Frida volta a aparecer numa página difícil da história do casal. Em outubro de 1958 morreu uma filh
 2 CONC a de quinze anos, no hospital de Alto Bela Vista. Na época, os pais viviam no distrito da sede de Concórdia. Frida morreu em casa, na Rua 5 de Julho, em Palotina, em 1º de agosto de 1982. No dia seguinte, Elvino fo
 2 CONC i ao cartório. Entre os nomes dos irmãos, o escrivão guardou um detalhe da família. Almo e Wilmo eram gêmeos. Um inventário de Montenegro traz o nome dos avós maternos com uma pequena diferença na escrita. Em 1896
-2 CONC , Margarida aparece como inventariante de Felippe Harbach Sobrinho. Em 1905, ao registrar Frida, o inspetor usou Horbach.
-1 SOUR @S254@
+2 CONC , Margarida aparece como inventariante de Felippe Harbach Sobrinho. Em 1905, ao registrar Frida, o inspetor usou Horbach. O livro em que o inspetor registrou Frida chama os avós paternos de Carlos e Carolina. Quinz
+2 CONC e anos antes, uma noiva de Nova Petrópolis apresentou ao cartório a história de um casal com esses prenomes e o sobrenome Vahl. A noiva se chamava Bertha. Falta descobrir se era parente de Augusto.
+1 NOTE O nascimento de João em 1896 tem correção na filiação paterna de Augusto. A certidão da filha Maria, imagem 8 do documento 528, traz Desconhecido e Catharina. As identificações de Carlos e Carolina em 1905 e 1952 nã
+2 CONC o resolvem essas diferenças.
+1 SOUR @S588@
+1 SOUR @S589@
 0 @I42@ INDI
 1 NAME Elvino /Petry/
 1 SEX M
@@ -1348,9 +1363,6 @@
 1 NOTE Dezesseis dias após o registro de Frida, o índice judicial de Estrela traz um Augusto Vahl. No registro de João o pai é Vahl e assina Fahl. Procurar no processo 601 a Linha Borges de Medeiros ou o nome de Rosa. Se
 2 CONC m esses elementos a coincidência fica em aberto.
 1 SOUR @S517@
-1 NOTE Quem eram os pais de Augusto Fahl? Em 1896 o pai de João foi identificado como filho de Carolina Vahl. A certidão da filha Maria, de 1898, traz “Desconhecido e Catharina Fahl” entre os avós paternos. Em 1905 o regis
-2 CONC tro de Frida dá Carlos e Carolina. O óbito de Augusto, em 1952, dá Carlos e Carolin. Comparar o termo 237 de Estrela com a certidão de 1898. Procurar o casamento de Augusto e Rosa no Caí e o batismo de August Fahl o
-2 CONC u Vahl na Alemanha em 1872 ou 1873. O índice parcial da Pomerânia ainda não dá uma identificação segura.
 1 EVEN
 2 TYPE Residência
 2 DATE 18 JAN 1922
@@ -1364,16 +1376,25 @@
 2 CONC o 2637 é Lageado Paulino. Verificar o sepultamento no livro local.
 1 SOUR @S528@
 1 SOUR @S550@
+1 NOTE No catálogo de Lajeado, um Augusto Vahl consta em um processo de Estrela em 23 de setembro de 1905. A proximidade com o registro de Frida no dia 7 não prova quem era. Procurar a linha, a assinatura e os nomes de par
+2 CONC entes nas 24 páginas do maço 15.
+1 SOUR @S560@
+1 NOTE Quem eram os pais de Augusto Fahl? Em 1896 o pai de João foi identificado como filho de Carolina Vahl. A certidão da filha Maria, de 1898, traz “Desconhecido e Catharina Fahl” entre os avós paternos. Em 1905 o regis
+2 CONC tro de Frida dá Carlos e Carolina. O óbito de Augusto, em 1952, dá Carlos e Carolin. Na cópia paroquial de Cordeshagen não apareceu um nascimento compatível entre os 72 de 1873. Em Strippow faltam justamente as pági
+2 CONC nas do segundo semestre. Conferir as páginas 454 e 455 no microfilme H-3780 e pesquisar o casamento de Augusto e Rosa em São Sebastião do Caí. Comparar o termo 237 de Estrela com a certidão de Maria de 1898.
 1 NOTE Augusto nasceu na Alemanha em 30 de setembro de 1873. A data ficou nos papéis que a filha Maria assinou para se casar em 1922. Naquele janeiro, Augusto ainda lavrava a terra na Linha Borges de Medeiros, onde Frida n
 2 CONC ascera dezesseis anos antes. Ao registrar o filho João, Augusto aparece como lavrador de São Vendelino. O escrivão corrigiu a linha sobre a filiação de Augusto e escreveu apenas o nome da mãe. Dois anos depois, no l
 2 CONC ugar do avô paterno de Maria, o escrivão pôs “Desconhecido”. O nome de Carlos aparece nos registros de Frida e do próprio Augusto. Em 1905 o registro da menina situa o casamento dos pais em São Sebastião do Caí. N
 2 CONC a folha de 1896, usou o prenome August na assinatura. Em 1920, o censo agrícola traz o nome Augusto Fahl duas vezes na sequência de propriedades da mesma linha. A coincidência de nome e local reforça a pista, embor
 2 CONC a o censo não nomeie a família. Na noite de 21 de maio de 1952, Augusto morreu na Linha Lauro Müller, em Concórdia, onde morava. No dia seguinte, o comerciante Friedolfo Fahl foi ao cartório e deu o nome dos sete fi
 2 CONC lhos que Augusto deixou. O cemitério indicado para o enterro foi o de Lageado Paulino. O nome de Jacob Huppes, inspetor que declarou o nascimento de Frida, reaparece na mesma página do censo. Abaixo das duas entrada
-2 CONC s de Augusto há seis nomes antes do dele.
-1 NOTE No catálogo de Lajeado, um Augusto Vahl consta em um processo de Estrela em 23 de setembro de 1905. A proximidade com o registro de Frida no dia 7 não prova quem era. Procurar a linha, a assinatura e os nomes de par
-2 CONC entes nas 24 páginas do maço 15.
-1 SOUR @S560@
+2 CONC s de Augusto há seis nomes antes do dele. Uma pista sobre os pais de Augusto atravessa o oceano. Em 1890, em São José do Hortêncio, duas pessoas declararam que Carlos Guilherme Vahl vivia em Nova Petrópolis e qu
+2 CONC e a mulher dele, Maria Carolina, já tinha morrido ali. Falavam da filha do casal, Bertha. O batismo dela na Pomerânia dá o sobrenome de solteira da mãe, Braasch. Ainda falta um registro que ligue Augusto a essa casa
+2 CONC .
+1 NOTE O nascimento de João em 1896 tem correção na filiação paterna de Augusto. A certidão da filha Maria, imagem 8 do documento 528, traz Desconhecido e Catharina. As identificações de Carlos e Carolina em 1905 e 1952 nã
+2 CONC o resolvem essas diferenças.
+1 SOUR @S588@
+1 SOUR @S589@
 0 @I53@ INDI
 1 NAME Rosa /Horbach/
 1 NAME Rosa /Fahl/
@@ -1975,10 +1996,16 @@
 1 NOTE Quem eram os pais de Augusto Fahl? Em 1896 o pai de João foi identificado como filho de Carolina Vahl. A certidão da filha Maria, de 1898, traz “Desconhecido e Catharina Fahl” entre os avós paternos. Em 1905 o regis
 2 CONC tro de Frida dá Carlos e Carolina. O óbito de Augusto, em 1952, dá Carlos e Carolin. Comparar o termo 237 de Estrela com a certidão de 1898. Procurar o casamento de Augusto e Rosa no Caí e o batismo de August Fahl o
 2 CONC u Vahl na Alemanha em 1872 ou 1873.
+1 SOUR @S528@
 1 NOTE O nome de Carlos Fahl já estava no livro de nascimentos de Estrela em 1905. Quando o inspetor registrou Frida, indicou Carlos e Carolina como os avós paternos da menina. Quarenta e sete anos mais tarde, os dois nome
 2 CONC s voltaram a aparecer no óbito de Augusto, em Concórdia. A declaração de Friedolfo no cartório de Concórdia, em 1952, descreve Carlos como lavrador e Carolina como doméstica, ambos nascidos na Alemanha. Na certidã
-2 CONC o de Maria, irmã de Frida, o escrivão anotou apenas “Desconhecido e Catharina Fahl” naquele mesmo espaço reservado aos avós. A diferença continua sem explicação.
-1 SOUR @S528@
+2 CONC o de Maria, irmã de Frida, o escrivão anotou apenas “Desconhecido e Catharina Fahl” naquele mesmo espaço reservado aos avós. A diferença continua sem explicação. Em 1890, uma viúva de Nova Petrópolis chamada Berth
+2 CONC a apresentou uma certidão traduzida em Linha Nova. O pai dela era Carlos Guilherme Vahl, de Cordeshagen. No batismo alemão há dois homens de nome Carl Vahl, o pai proprietário e um padrinho que trabalhava por dia e
+2 CONC m Strippow. O nome sozinho ainda não identifica o pai de Augusto.
+1 NOTE O nascimento de João em 1896 tem correção na filiação paterna de Augusto. A certidão da filha Maria, imagem 8 do documento 528, traz Desconhecido e Catharina. As identificações de Carlos e Carolina em 1905 e 1952 nã
+2 CONC o resolvem essas diferenças.
+1 SOUR @S588@
+1 SOUR @S589@
 0 @I69@ INDI
 1 NAME Carolin /Fahl/
 1 NAME Carolina /Vahl/
@@ -1999,10 +2026,16 @@
 1 NOTE Quem eram os pais de Augusto Fahl? Em 1896 o pai de João foi identificado como filho de Carolina Vahl. A certidão da filha Maria, de 1898, traz “Desconhecido e Catharina Fahl” entre os avós paternos. Em 1905 o regis
 2 CONC tro de Frida dá Carlos e Carolina. O óbito de Augusto, em 1952, dá Carlos e Carolin. Comparar o termo 237 de Estrela com a certidão de 1898. Procurar o casamento de Augusto e Rosa no Caí e o batismo de August Fahl o
 2 CONC u Vahl na Alemanha em 1872 ou 1873.
+1 SOUR @S528@
 1 NOTE Ao registrar o neto João em outubro de 1896, o cartório já descrevia Carolina como falecida. É um limite para a pesquisa do óbito. As grafias de seu sobrenome variam entre Vahl e Fahl. O registro da neta Frida, em 1
 2 CONC 905, traz a forma Carolina Fahl ao lado de Carlos. A declaração de Friedolfo no cartório de Concórdia, em 1952, descreve Carlos como lavrador e Carolina como doméstica, ambos nascidos na Alemanha. Na certidão de Mar
-2 CONC ia, irmã de Frida, o escrivão anotou apenas “Desconhecido e Catharina Fahl” naquele mesmo espaço reservado aos avós. A diferença continua sem explicação.
-1 SOUR @S528@
+2 CONC ia, irmã de Frida, o escrivão anotou apenas “Desconhecido e Catharina Fahl” naquele mesmo espaço reservado aos avós. A diferença continua sem explicação. Em outubro de 1890, as testemunhas da habilitação de Bertha V
+2 CONC ahl diziam que a mãe dela, Maria Carolina, já havia morrido em Nova Petrópolis. No livro alemão do batismo de Bertha, lê-se Maria Caroline Braasch. A data é compatível com a notícia de 1896, mas falta descobrir se a
+2 CONC s duas Carolinas eram a mesma pessoa.
+1 NOTE O nascimento de João em 1896 tem correção na filiação paterna de Augusto. A certidão da filha Maria, imagem 8 do documento 528, traz Desconhecido e Catharina. As identificações de Carlos e Carolina em 1905 e 1952 nã
+2 CONC o resolvem essas diferenças.
+1 SOUR @S588@
+1 SOUR @S589@
 0 @I70@ INDI
 1 NAME Johann Heinrich /Haupt/
 1 NAME Heinrich /Haupt/
@@ -2729,16 +2762,20 @@
 1 SOUR @S498@
 1 SOUR @S468@
 1 SOUR @S469@
+1 NOTE No livro do porto, Eugenio, Rosa e Ambrogio são seguidos por Giovanni Dotta e seis pessoas da família Dorz. Os dez também aparecem, em outra ordem, no índice de julho, grupo 41 RS. O sobrenome no livro admite Bazzi
+2 CONC . Ainda falta a relação original de julho e o nome do vapor que seguiu para o Sul.
+1 SOUR @S522@
 1 NOTE Eugenio veio da Itália. Uma pista da travessia está na última linha da folha 68 do livro do porto do Rio, em junho de 1880. Ali há um Eugenio de 27 anos. Ao virar a folha, aparecem Rosa e o pequeno Ambrogio. A pist
 2 CONC a se estende por mais sete linhas. Giovanni Dotta e seis viajantes de sobrenome Dorz vêm logo depois. Em julho os mesmos grupos aparecem juntos outra vez, entre os encaminhados ao Rio Grande do Sul. Em 1890, Eugeni
 2 CONC o e Rosa já moravam no lote 1 da Linha Fernandes Lima. O lavrador deu esse mesmo endereço ao registrar Vincenzo em abril de 1893. Em 1901, o filho Ambrosio contou no cartório que Eugenio e Rosa viviam no distrito d
 2 CONC e Monte Belo. O menino que acabara de nascer ganhou os nomes dos dois avôs, Eugenio e Bortolo. Em 1908, Eugenio assinou “Dazzi Eugenio” ao declarar a morte de Rosa Polito. Em 1913, o filho Luiz voltou a dar o nº 1 d
 2 CONC a Linha Fernandes Lima ao registrar um menino chamado Eugenio. João também deu o nome do pai a um filho, em 1917. No ano seguinte, o nascimento de Verginia situa o avô em Guaporé. Eugenio morreu em Monte Belo em 2
 2 CONC 0 de abril de 1923. João, que já morava em Encantado, foi registrar a morte e contou que o pai de Eugenio também se chamava João. A pista que levava a Trento perdeu força. Para os mesmos prenomes e data de nasciment
-2 CONC o do suposto irmão de Eugenio, dois índices divergem sobre o sobrenome e a mãe. As certidões dos próprios filhos de Eugenio continuam sendo o melhor caminho para identificar os avós.
-1 NOTE No livro do porto, Eugenio, Rosa e Ambrogio são seguidos por Giovanni Dotta e seis pessoas da família Dorz. Os dez também aparecem, em outra ordem, no índice de julho, grupo 41 RS. O sobrenome no livro admite Bazzi
-2 CONC . Ainda falta a relação original de julho e o nome do vapor que seguiu para o Sul.
-1 SOUR @S522@
+2 CONC o do suposto irmão de Eugenio, dois índices divergem sobre o sobrenome e a mãe. As certidões dos próprios filhos de Eugenio continuam sendo o melhor caminho para identificar os avós. Em 1920, a lista de propriedade
+2 CONC s rurais de Bento Gonçalves traz um Eugenio Dozzi na Linha Fernandes Lima. Dois números depois aparece Felice Dalmas. Os nomes e a localidade combinam com as famílias de Luiz e Magdalena, que se casariam no ano segu
+2 CONC inte.
+1 NOTE A relação de 1920 organiza estabelecimentos por localidade. Os números 1178 e 1180 são posições na lista. Ela não permite localizar as casas nem afirmar que as propriedades faziam divisa.
+1 SOUR @S591@
 0 @I104@ INDI
 1 NAME Rosa /Polito/
 1 NAME Rosa /Pollito/
@@ -2888,10 +2925,13 @@
 2 DATE 17 JUN 1932
 2 PLAC 2º distrito de Erechim, Rio Grande do Sul, Brasil
 2 SOUR @S531@
+1 SOUR @S531@
 1 NOTE José nasceu em 1881. Dois registros conservam o nome de José na família de Eugenio e Rosa. No falecimento da mãe, o cartório anotou 27 anos. Quando o pai morreu, anotou 42. As listas ajudam a distinguir os irmãos me
 2 CONC smo com as variações entre Dazzi e Dassi. José morreu em 1935. Em junho de 1932 José e Santina ainda moravam no segundo distrito de Erechim. O filho Reynaldo trabalhava como açougueiro em Rio Novo, no sétimo distrit
-2 CONC o. O edital de casamento de Reynaldo é que distingue os dois endereços.
-1 SOUR @S531@
+2 CONC o. O edital de casamento de Reynaldo é que distingue os dois endereços. Em Erechim, a lista rural de 1920 traz um José Dasci. A localidade ficou em branco, mas vários nomes da mesma página e da seguinte voltam a apa
+2 CONC recer nos títulos da Linha 5 de Castilhos. É uma pista para procurar o irmão de Luiz.
+1 NOTE Conferir livro 206, folha 48, de 12 de novembro de 1920, lote 132. Ainda não há identificação segura do proprietário.
+1 SOUR @S591@
 0 @I107@ INDI
 1 NAME João /Dazzi/
 1 SEX M
@@ -3024,6 +3064,10 @@
 2 DATE 3 SEP 1941
 2 PLAC Getúlio Vargas, Rio Grande do Sul, Brasil
 2 SOUR @S363@
+1 NOTE O nome do médico parece Paulo Rosito. O cemitério do Km 13 fica junto à capela do Sagrado Coração de Jesus. Conferir o livro de sepultamentos, pois a certidão indica intenção futura.
+1 SOUR @S474@
+1 SOUR @S563@
+1 SOUR @S564@
 1 NOTE Luiz nasceu em Bento Gonçalves em 20 de agosto de 1884, segundo o próprio casamento. Em 1913, ao registrar o filho Eugenio, Luiz deu o endereço do nº 1 da Linha Fernandes Lima. Era o mesmo número que aparecia para s
 2 CONC eus pais quando nasceram Elisabetta e Vincenzo, em 1890 e 1893. Vincenzo também se casaria com uma Dal Mas, Rosa, irmã de Magdalena. No dia 19 de novembro de 1921, Luiz e Magdalena se casaram na casa do comerciant
 2 CONC e Andrea Maffessoni, no quilômetro 13 da estrada para Paiol Grande. Os noivos disseram o nome e o aniversário dos cinco filhos que já tinham. Na hora de contar os anos do próprio Luiz, o livro traz uma diferença d
@@ -3034,11 +3078,10 @@
 2 CONC s de viagem em duas listas reforça a pista da travessia. O registro de Antonio guarda uma diferença de quatro meses. Em julho de 1921 o declarante disse que os pais já eram casados no segundo distrito de Erechim
 2 CONC . A cerimônia que o livro de casamentos descreve foi em novembro. Em setembro de 1941, no casamento de João com Elvira, o pai do noivo aparece com 57 anos, morador do distrito da sede de Getúlio Vargas. Às duas da m
 2 CONC anhã Luiz morreu em casa. No canto do impresso veio uma pista da rotina daquele cartório. A Livraria Nacional de Passo Fundo vendia os talões. A mesma oficial, Maria do Carmo da Costa Mattos, já havia assinado quatr
-2 CONC o anos antes a certidão do irmão Vincenzo.
-1 NOTE O nome do médico parece Paulo Rosito. O cemitério do Km 13 fica junto à capela do Sagrado Coração de Jesus. Conferir o livro de sepultamentos, pois a certidão indica intenção futura.
-1 SOUR @S474@
-1 SOUR @S563@
-1 SOUR @S564@
+2 CONC o anos antes a certidão do irmão Vincenzo. Em 1920, um ano antes do casamento, a relação dos proprietários da Linha Fernandes Lima põe os nomes dos prováveis pais dos noivos quase lado a lado. No dia da cerimônia, j
+2 CONC á em Erechim, Andrea Maffessoni abriu a casa para recebê-los. Um André Maffessoni consta na parte da mesma relação dedicada a Castilhos.
+1 NOTE A relação de 1920 organiza estabelecimentos por localidade. Os números 1178 e 1180 são posições na lista. Ela não permite localizar as casas nem afirmar que as propriedades faziam divisa.
+1 SOUR @S591@
 0 @I109@ INDI
 1 NAME Antonio /Dazzi/
 1 SEX M
@@ -3480,6 +3523,7 @@
 1 NOTE As folhas 199 e 200 do livro 9 da Ilha das Flores cobrem os 64 nomes imediatamente anteriores a Felice. O nº 6398 fecha a folha 200 com Sante. A mãe de Felice não foi identificada nesse trecho. A comparação dos alga
 2 CONC rismos favorece três meses para Maria no nº 6401, contra um mês na lista de embarque.
 1 SOUR @S534@
+1 SOUR @S575@
 1 NOTE Magdalena nasceu em Bento Gonçalves em 14 de maio de 1889. Uma menina chamada Maria talvez tenha feito a travessia que Magdalena já não precisou fazer. Cinco anos e cinco meses antes do nascimento dela, um Felic
 2 CONC e e uma Teresa chegaram ao Rio com a filha de colo. A mãe de Felice também aparece na lista de embarque. Até o fim da relação do Scrivia, no livro seguinte da hospedaria, a leitura não esclarece onde a avó ficou. O
 2 CONC s nomes combinam com os de três gerações da família de Monte Belo. Ainda falta o registro da menina na Itália. O primeiro filho de Magdalena e Luiz, Eugenio, nasceu em Bento Gonçalves em 1913. Segundo o casamento
@@ -3488,8 +3532,10 @@
 2 CONC tro de Antonio guarda uma diferença de quatro meses. Em julho de 1921 o declarante disse que os pais já eram casados no segundo distrito de Erechim. A cerimônia que o livro de casamentos descreve foi em novembro. Na
 2 CONC s duas vezes em que o irmão João foi registrar a morte de um dos pais, o nome de Magdalena abriu a lista dos filhos. Em outubro de 1930 tinha 41 anos. Em agosto de 1933 o escrivão já lhe dava 44. Uma anotação da hos
 2 CONC pedaria menciona uma Teresa enviada ao hospital. Seguir os dois nomes anteriores até a lista do navio sugere que essa mulher viajava com os Zambon. O destino da avó de Magdalena depois do desembarque continua em abe
-2 CONC rto.
-1 SOUR @S575@
+2 CONC rto. Antes de Magdalena se casar em Erechim, os caminhos das duas famílias já podiam ter se cruzado em Bento Gonçalves. Na lista rural de 1920, o nome de Felice Dalmas está a duas linhas de Eugenio Dozzi, na mesma L
+2 CONC inha Fernandes Lima.
+1 NOTE A relação de 1920 organiza estabelecimentos por localidade. Os números 1178 e 1180 são posições na lista. Ela não permite localizar as casas nem afirmar que as propriedades faziam divisa.
+1 SOUR @S591@
 0 @I138@ INDI
 1 NAME Felice /Dal Mas/
 1 NAME Felicio /Dal Mas/
@@ -3562,15 +3608,19 @@
 1 NOTE As folhas 199 e 200 do livro 9 da Ilha das Flores cobrem os 64 nomes imediatamente anteriores a Felice. O nº 6398 fecha a folha 200 com Sante. A mãe de Felice não foi identificada nesse trecho. A comparação dos alga
 2 CONC rismos favorece três meses para Maria no nº 6401, contra um mês na lista de embarque.
 1 SOUR @S534@
+1 NOTE O nº 6403 traz outro Felice com 68 anos. O itinerário da mãe continua desconhecido.
+1 SOUR @S575@
 1 NOTE Em 22 de novembro de 1883, três gerações de uma família embarcaram em Gênova. A lista do Scrivia chama o lavrador de Del Mas Felice. Logo abaixo vêm sua mãe Teresa, sua mulher, também Teresa, e Maria, a filha de u
 2 CONC m mês. No Rio, em 15 de dezembro, a hospedaria da Ilha das Flores registrou um Felice de 26 anos junto de Teresa e da pequena Maria. No dia 18, o casal e a menina saíram com destino a Porto Alegre. A idade combina c
 2 CONC om a que João declarou para o pai em 1930. Falta um registro que ligue o passageiro ao lote 4 de Monte Belo. O filho João o chamou de Felix Dal Mas. A família cultivava o lote 4 da Linha Fernandes Lima, em Monte Bel
 2 CONC o. Foi ali, em casa, que Felix morreu em 8 de outubro de 1930, aos 73 anos, segundo o registro. João foi ao cartório no dia seguinte e enumerou os cinco filhos que o pai deixava. Magdalena encabeça a lista. Duas da
 2 CONC s filhas se casaram com irmãos. Em 1915, Rosa assinou “Roza Dalmas” ao se casar com Vincenzo Dazzi em Monte Belo. A irmã Magdalena se casou com Luiz Dazzi em 1921. No livro da hospedaria, a indicação de onde vinh
 2 CONC a o navio quase desapareceu na margem. Nas três folhas seguintes a mesma palavra volta a aparecer, provavelmente Gênova. A escrita muda para Lisboa quando começam os passageiros de outro vapor. João, o filho que mor
-2 CONC ava no lote 4 da Linha Fernandes Lima, contou que Felix morreu em casa às cinco da tarde. José Migliorini precisou assinar por João. A explicação ficou no fim de uma folha e as assinaturas no começo da outra.
-1 NOTE O nº 6403 traz outro Felice com 68 anos. O itinerário da mãe continua desconhecido.
-1 SOUR @S575@
+2 CONC ava no lote 4 da Linha Fernandes Lima, contou que Felix morreu em casa às cinco da tarde. José Migliorini precisou assinar por João. A explicação ficou no fim de uma folha e as assinaturas no começo da outra. Na Lin
+2 CONC ha Fernandes Lima, um Felice Dalmas aparece no recenseamento de 1920. Entre ele e Eugenio Dozzi, possível pai do futuro genro Luiz, o recenseador anotou só mais um nome, Luiz Framia. O livro de óbitos volta a situa
+2 CONC r a família na mesma linha rural.
+1 NOTE A relação de 1920 organiza estabelecimentos por localidade. Os números 1178 e 1180 são posições na lista. Ela não permite localizar as casas nem afirmar que as propriedades faziam divisa.
+1 SOUR @S591@
 0 @I139@ INDI
 1 NAME Teresa /Brancher/
 1 NAME Thereza /Branchez/
@@ -4459,13 +4509,14 @@
 2 CONC o há prova suficiente para trocar os números entre as irmãs.
 1 SOUR @S512@
 1 SOUR @S507@
+1 SOUR @S529@
+1 SOUR @S530@
 1 NOTE Angelo nasceu em 6 de janeiro de 1890. Ele se casou com Angelica em Garibaldi em 1909. Quando a filha Pascoa nasceu, em março do ano seguinte, foi ele quem saiu do lote 23 da Boa Vista para dar a notícia ao cartório
 2 CONC . Sua assinatura está logo abaixo da do oficial. Em 1937, a filha Nair informou a data de nascimento do pai ao se habilitar para casar com Domingos João Piacentini. Foi esse mesmo genro quem comunicou a morte de Ang
 2 CONC elo em 4 de junho de 1960. Ele lembrou o casamento dos sogros como celebrado em Montenegro, mas o registro de 1909 e a declaração de Angelo em 1910 situam a cerimônia em Garibaldi. Pela data informada por Nair, Ange
 2 CONC lo tinha 70 anos. No óbito ficaram escritos 72. Vinte e quatro dias antes de nascer Paschoa, o irmão José também se tornara pai no mesmo nº 23 da Boa Vista. As certidões dos primos saíram juntas no calendário do car
-2 CONC tório, em 28 de agosto de 1915.
-1 SOUR @S529@
-1 SOUR @S530@
+2 CONC tório, em 28 de agosto de 1915. Alessandro Bonacina e João Constantin são os dois nomes logo abaixo da assinatura de Angelo no registro da filha Paschoa. Ao lado, o pai de Faustina também assina Angelo, mas é um Ong
+2 CONC aratto do lote 14.
 0 @I213@ INDI
 1 NAME Angelica /Ongaratto/
 1 NAME Angelica /Ongaratti/
@@ -4498,16 +4549,20 @@
 2 CONC o há prova suficiente para trocar os números entre as irmãs.
 1 SOUR @S512@
 1 SOUR @S507@
-1 NOTE Três vezes o dia 27 de março marcou a família. Angelica nasceu nessa data em 1891. Quando completou dezenove anos, deu à luz Paschoa, às duas da madrugada, na Linha Boa Vista. Ao completar 46, em 1937, era a vez d
-2 CONC e outra filha, Nair, casar com Domingos João Piacentini. Foi no pedido de casamento de Nair que ficou escrita a data de nascimento da mãe. No próprio casamento de Angelica, em Garibaldi em 1909, o escrivão anotou On
-2 CONC garatti e explicou que outra pessoa assinou a pedido dela. Na certidão da filha o nome aparece como Ongaratto. Em 1960, quando Domingos comunicou a morte do sogro, Angelica ainda era citada como esposa de Angelo. Na
-2 CONC quele março de 1910 houve dois bebês no nº 23 da Boa Vista. Quando nasceu Paschoa, o primo João Baptista tinha 24 dias.
 1 SOUR @S529@
 1 SOUR @S530@
 1 NOTE Frederico Ongaratto morava no lote 14 em 1912. Os pais aparecem como José Ongaratto e Luiza Saretta. A certidão de Nair traz Luisa Tiepo. Saretta é o sobrenome atribuído à mãe de Maria Luigia. Procurar o batism
 2 CONC o e o óbito de Frederico antes de decidir se as duas mulheres são a mesma. O pai assinou Giuseppe. Outro homem assinou por Luiza.
 1 SOUR @S574@
 1 SOUR @S586@
+1 NOTE Três vezes o dia 27 de março marcou a família. Angelica nasceu nessa data em 1891. Quando completou dezenove anos, deu à luz Paschoa, às duas da madrugada, na Linha Boa Vista. Ao completar 46, em 1937, era a vez d
+2 CONC e outra filha, Nair, casar com Domingos João Piacentini. Foi no pedido de casamento de Nair que ficou escrita a data de nascimento da mãe. No próprio casamento de Angelica, em Garibaldi em 1909, o escrivão anotou On
+2 CONC garatti e explicou que outra pessoa assinou a pedido dela. Na certidão da filha o nome aparece como Ongaratto. Em 1960, quando Domingos comunicou a morte do sogro, Angelica ainda era citada como esposa de Angelo. Na
+2 CONC quele março de 1910 houve dois bebês no nº 23 da Boa Vista. Quando nasceu Paschoa, o primo João Baptista tinha 24 dias. Na mesma página dupla em que o marido registrou Paschoa, outro casal da Boa Vista deu à filh
+2 CONC a o nome de Faustina. A menina nasceu quatro dias depois de Paschoa, no lote 14. Em 1912 o endereço voltaria a aparecer, dessa vez no nascimento de Domingos Ongaratto. Saber quem eram os avós dessas crianças ajud
+2 CONC a a distinguir os vários ramos de sobrenome Ongaratto.
+1 SOUR @S590@
+1 SOUR @S592@
 0 @I214@ INDI
 1 NAME Steffano Giovanni Battista /Malabarba/
 1 NAME Stefano /Malabarba/
@@ -4666,15 +4721,18 @@
 2 SOUR @S47@
 1 SOUR @S351@
 1 NOTE O casamento da filha em 1909 identifica José e Luigia Ongaratti como moradores da Linha Boa Vista. No nascimento de Pascoa em 1910, Angelo dá os nomes José e Luiza Ongarato para os avós maternos.
-1 NOTE Natale nasceu em Castelfranco Veneto, em 15 de março de 1847. A homenagem de Arcoverde distingue dois grupos Ongaratto. Natale Giuseppe e Luigia Tieppo aparecem no grupo dos cinco irmãos vindos de Castelfranco. A fa
-2 CONC mília se estabeleceu nos lotes 13 e 14 da Linha Boa Vista. Natale morreu em Carlos Barbosa, em 28 de agosto de 1933. No registro de Pascoa, em março de 1910, o escrivão registrou os avós maternos como José e Luiza O
-2 CONC ngarato. Em janeiro de 1915 a certidão da neta Nair traz a forma José Ongaratto.
 1 NOTE A certidão integra os documentos que Nair apresentou para se casar com Domingos. O livro de nascimento é o 2, folha 130 e verso, termo 8.
 1 SOUR @S512@
 1 NOTE Frederico Ongaratto morava no lote 14 em 1912. Os pais aparecem como José Ongaratto e Luiza Saretta. A certidão de Nair traz Luisa Tiepo. Saretta é o sobrenome atribuído à mãe de Maria Luigia. Procurar o batism
 2 CONC o e o óbito de Frederico antes de decidir se as duas mulheres são a mesma. O pai assinou Giuseppe. Outro homem assinou por Luiza.
 1 SOUR @S574@
 1 SOUR @S586@
+1 NOTE Natale nasceu em Castelfranco Veneto, em 15 de março de 1847. A homenagem de Arcoverde distingue dois grupos Ongaratto. Natale Giuseppe e Luigia Tieppo aparecem no grupo dos cinco irmãos vindos de Castelfranco. A fa
+2 CONC mília se estabeleceu nos lotes 13 e 14 da Linha Boa Vista. Natale morreu em Carlos Barbosa, em 28 de agosto de 1933. No registro de Pascoa, em março de 1910, o escrivão registrou os avós maternos como José e Luiza O
+2 CONC ngarato. Em janeiro de 1915 a certidão da neta Nair traz a forma José Ongaratto. Um detalhe complica a procura pelos filhos de Natale. Em 1912, o pai de Frederico Ongaratto assinou Giuseppe na declaração de idade d
+2 CONC o filho. Em 1937, quando Domingos, filho de Frederico, foi casar, a certidão chamou o avô de João. As duas famílias estavam ligadas ao lote 14.
+1 NOTE Por ora, manter Frederico e Domingos fora da descendência atribuída a Natale Giuseppe e Maria Luigia. Conferir nascimento nº 83, livro 1, folha 132, Carlos Barbosa.
+1 SOUR @S590@
 0 @I217@ INDI
 1 NAME Maria Luigia /Tieppo/
 1 SEX F
@@ -4708,14 +4766,17 @@
 1 NOTE O casamento da filha em 1909 identifica José e Luigia Ongaratti como moradores da Linha Boa Vista. No nascimento de Pascoa em 1910, Angelo dá os nomes José e Luiza Ongarato para os avós maternos.
 1 NOTE A certidão integra os documentos que Nair apresentou para se casar com Domingos. O livro de nascimento é o 2, folha 130 e verso, termo 8.
 1 SOUR @S512@
-1 NOTE Maria nasceu em Vallà, em 16 de maio de 1853. Luigia Tieppo aparece ao lado de Natale Giuseppe nos relatos sobre a colonização da Linha Boa Vista. Na fotografia publicada com a notícia está o casal de outro ramo, Do
-2 CONC menico e Elisabeta. Maria morreu em Carlos Barbosa, em 22 de fevereiro de 1922. No registro de Pascoa, em março de 1910, o escrivão registrou os avós maternos como José e Luiza Ongarato. Em janeiro de 1915 a certidã
-2 CONC o da neta Nair traz a forma Luisa Tiepo. No lote 14 da Boa Vista, os papéis de um possível filho, Frederico, dão à mãe o nome Luiza Saretta. É o sobrenome de uma geração anterior da família. A dúvida é se o escrivã
-2 CONC o misturou as gerações ou se ali morava outro casal.
 1 NOTE Frederico Ongaratto morava no lote 14 em 1912. Os pais aparecem como José Ongaratto e Luiza Saretta. A certidão de Nair traz Luisa Tiepo. Saretta é o sobrenome atribuído à mãe de Maria Luigia. Procurar o batism
 2 CONC o e o óbito de Frederico antes de decidir se as duas mulheres são a mesma. O pai assinou Giuseppe. Outro homem assinou por Luiza.
 1 SOUR @S574@
 1 SOUR @S586@
+1 NOTE Maria nasceu em Vallà, em 16 de maio de 1853. Luigia Tieppo aparece ao lado de Natale Giuseppe nos relatos sobre a colonização da Linha Boa Vista. Na fotografia publicada com a notícia está o casal de outro ramo, Do
+2 CONC menico e Elisabeta. Maria morreu em Carlos Barbosa, em 22 de fevereiro de 1922. No registro de Pascoa, em março de 1910, o escrivão registrou os avós maternos como José e Luiza Ongarato. Em janeiro de 1915 a certidã
+2 CONC o da neta Nair traz a forma Luisa Tiepo. No lote 14 da Boa Vista, os papéis de um possível filho, Frederico, dão à mãe o nome Luiza Saretta. É o sobrenome de uma geração anterior da família. A dúvida é se o escrivã
+2 CONC o misturou as gerações ou se ali morava outro casal. A certidão que Domingos apresentou para casar em 1937 volta a chamar a avó paterna de Luiza Saretta. O nome se repete, mas o avô aparece como João, enquanto em 19
+2 CONC 12 o pai de Frederico assinou Giuseppe. É preciso voltar ao livro de nascimentos antes de concluir que Frederico era filho de Maria Luigia.
+1 NOTE Por ora, manter Frederico e Domingos fora da descendência atribuída a Natale Giuseppe e Maria Luigia. Conferir nascimento nº 83, livro 1, folha 132, Carlos Barbosa.
+1 SOUR @S590@
 0 @I218@ INDI
 1 NAME Giovanni /Malabarba/
 1 SEX M
@@ -5308,6 +5369,10 @@
 2 CONC o e o óbito de Frederico antes de decidir se as duas mulheres são a mesma. O pai assinou Giuseppe. Outro homem assinou por Luiza.
 1 SOUR @S574@
 1 SOUR @S586@
+1 NOTE Angelica e Ferdinando Tieppo aparecem juntos na história de Maria Luigia Tieppo. O sobrenome Saretta reapareceu na mesma linha rural em duas ocasiões. No casamento de Frederico, em 1912, Luiza Saretta é mãe do noivo
+2 CONC . Na certidão apresentada em 1937 pelo filho dele, Domingos, ela aparece como avó. Está em aberto a relação dessa Luiza com a filha de Angelica.
+1 NOTE Por ora, manter Frederico e Domingos fora da descendência atribuída a Natale Giuseppe e Maria Luigia. Conferir nascimento nº 83, livro 1, folha 132, Carlos Barbosa.
+1 SOUR @S590@
 0 @I251@ INDI
 1 NAME Antonio /Ongarato/
 1 SEX M
@@ -6309,8 +6374,11 @@
 1 SOUR @S254@
 1 SOUR @S93@
 1 SOUR @S92@
-1 NOTE Luigi e Maria Fantinatto aparecem junto aos irmãos de Luigi no relato da homenagem de Arcoverde. O povoado era conhecido como Linha Boa Vista. Na página ao lado do registro de Paschoa, o nascimento de Faustina Maria em 1910 si
-2 CONC tua Angelo Ongarato no lote 14 da Boa Vista. O casal de avós paternos aparece como Luiz e Maria Ongarato. A identificação com Luigi e Maria Fantinatto ainda precisa do casamento de Angelo.
+1 NOTE Luigi e Maria Fantinatto aparecem junto aos irmãos de Luigi no relato da homenagem de Arcoverde. O povoado era conhecido como Linha Boa Vista. Na página ao lado do registro de Paschoa, o nascimento de Faustina Mari
+2 CONC a em 1910 situa Angelo Ongarato no lote 14 da Boa Vista. O casal de avós paternos aparece como Luiz e Maria Ongarato. A identificação com Luigi e Maria Fantinatto ainda precisa do casamento de Angelo. Em 1922, outr
+2 CONC a jovem da Boa Vista, Zelinda, declarou que os pais, Luiz e Maria Ongaratto, moravam no lote 12. Os nomes lembram os avós de Faustina, mas o endereço é diferente do lote 14 onde morava o pai da menina.
+1 NOTE O processo é de Zelinda Ongaratto e Francisco Beneduzi. A mulher de Frederico era Zelinda Fassioni. Faltam documentos que identifiquem o sobrenome de solteira de Maria e os pais de Angelo.
+1 SOUR @S592@
 0 @I373@ INDI
 1 NAME Maria /Fantinatto/
 1 SEX F
@@ -6318,8 +6386,12 @@
 1 NOTE Nome atribuído pelos organizadores da homenagem de Arcoverde em 2019. O parentesco ainda precisa de confirmação em registros civis ou paroquiais.
 1 SOUR @S93@
 1 SOUR @S92@
-1 NOTE Na história reunida em Arcoverde, Maria é lembrada junto a Luigi Ongaratto. Fantinatto é a pista que permite distinguir esta Maria entre as famílias citadas na homenagem de 2019. Na página ao lado do registro de Paschoa
-2 CONC , o nascimento de Faustina Maria em 1910 situa Angelo Ongarato no lote 14 da Boa Vista. O casal de avós paternos aparece como Luiz e Maria Ongarato. A identificação com Luigi e Maria Fantinatto ainda precisa do casamento de Angelo.
+1 NOTE Na história reunida em Arcoverde, Maria é lembrada junto a Luigi Ongaratto. Fantinatto é a pista que permite distinguir esta Maria entre as famílias citadas na homenagem de 2019. Na página ao lado do registro de Pas
+2 CONC choa, o nascimento de Faustina Maria em 1910 situa Angelo Ongarato no lote 14 da Boa Vista. O casal de avós paternos aparece como Luiz e Maria Ongarato. A identificação com Luigi e Maria Fantinatto ainda precisa d
+2 CONC o casamento de Angelo. Em 1922, outra jovem da Boa Vista, Zelinda, declarou que os pais, Luiz e Maria Ongaratto, moravam no lote 12. Os nomes lembram os avós de Faustina, mas o endereço é diferente do lote 14 onde m
+2 CONC orava o pai da menina.
+1 NOTE O processo é de Zelinda Ongaratto e Francisco Beneduzi. A mulher de Frederico era Zelinda Fassioni. Faltam documentos que identifiquem o sobrenome de solteira de Maria e os pais de Angelo.
+1 SOUR @S592@
 0 @I374@ INDI
 1 NAME Santo /Ongaratto/
 1 SEX M
@@ -8561,6 +8633,8 @@
 1 NOTE Dados de compilação genealógica ou de pesquisa anterior. Verificar nos documentos originais antes de considerar esta ligação comprovada.
 1 SOUR @S269@
 1 SOUR @S1442@
+1 NOTE Na ficha 2691 de Belluno, o viajante de 1876 tem a mesma idade, mas a mãe se chama Angela. A viagem no San Martin não está comprovada para o irmão de Felice.
+1 SOUR @S603@
 0 @I625@ INDI
 1 NAME Francesco /Dal Mas/
 1 SEX M
@@ -8767,6 +8841,12 @@
 1 NOTE A Lei nº 1.639 autorizou a doação. Procurar a escritura, as plantas e os registros de obras no lote 1.237. A data no cabeçalho e no fim da lei impressa é 18 de junho de 1957.
 1 SOUR @S567@
 1 SOUR @S553@
+1 NOTE A combinação de quatro avós reforça a identificação da imagem 123. O dia 12 de março de 1907 pode ser o do registro. Mantido o dia 10 que Walter declarou ao casar.
+1 SOUR @S568@
+1 SOUR @S580@
+1 SOUR @S581@
+1 NOTE Quem eram os dez filhos mencionados no óbito? Três filhos já têm nome na árvore, Werner, Erika e Roberto Osmar. A menina de 1951 nasceu sem vida. Harri e Alzira aparecem como dependentes, sem sobrenome ou filiação
+2 CONC . Localizar as fichas de salário-família e os registros de nascimento em Concórdia. Conferir o casamento de Erika e Wilmo. Ver as atas do Círculo de Pais e Professores, a começar pelo volume 416, p. 228.
 1 NOTE No casamento com Hilda, Walter declarou que nasceu em Parobé em 10 de março de 1907. Para o batismo, uma anotação de família aponta 28 de abril na comunidade de Picada Hartz. Um dos padrinhos sugeridos, João Peter O
 2 CONC tto Schmidt, tem quase o mesmo nome do negociante que assinou com o pai de Walter em 1902. Onze anos depois, os dois nomes voltaram a aparecer juntos, desta vez num anúncio sobre uma venda em Campo Vicente. Foi o se
 2 CONC gundo dos seis filhos que Germano enumerou no cartório em 1939. Aos três anos e meio, já aparece a cavalo numa foto de 1910. O cavalo era o Petiço. Anos depois, ao se mudar para Rio Ligeiro, Walter foi a pé com o pa
@@ -8784,11 +8864,13 @@
 2 CONC as em 19 de novembro de 1985. O óbito menciona dez filhos. O nome do avô de Walter aparece de duas maneiras no mesmo papel. Na véspera do Natal de 1913, ao autorizar o casamento da filha Frida, ele se apresentou com
 2 CONC o Eduardo H. Falk e assinou Henrique Eduardo Falk. Em 1901, uma viúva chamada Carolina Gross certificou por escrito a idade de um alfaiate que pode ter sido Henrique, o tio mais velho de Walter. Quando Walter nasceu
 2 CONC , dois irmãos de sua mãe já tinham atravessado o Atlântico na infância. O repertório de emigrantes de Birkenfeld situa a saída dos quatro por Hamburgo em junho de 1873. Na geração seguinte, os nomes dos quatro avó
-2 CONC s de Walter reaparecem, com grafias difíceis de reconhecer, num índice de Parobé de dois dias depois do seu nascimento.
-1 NOTE A combinação de quatro avós reforça a identificação da imagem 123. O dia 12 de março de 1907 pode ser o do registro. Mantido o dia 10 que Walter declarou ao casar.
-1 SOUR @S568@
-1 SOUR @S580@
-1 SOUR @S581@
+2 CONC s de Walter reaparecem, com grafias difíceis de reconhecer, num índice de Parobé de dois dias depois do seu nascimento. A história dos filhos passa por dois cartórios gaúchos. O nome de Werner Erich aparece entre o
+2 CONC s nascimentos de Charrua em 1937. Cerca de 84 anos separam aquela anotação do registro em Getúlio Vargas que identifica Walter como pai de Roberto Osmar, nascido em julho de 1949.
+1 NOTE A entrada de Roberto nomeia pai e mãe. A de Werner permite comparar também o nome do avô Gustavo. O casamento de Walter e Hilda continua datado de 1º de setembro de 1936, conforme o talão, apesar do mês e ano diverg
+2 CONC entes no índice de Charrua.
+1 SOUR @S600@
+1 SOUR @S601@
+1 SOUR @S602@
 0 @I631@ INDI
 1 NAME Hilda /Klitzke/
 1 NAME Hilda /Falk/
@@ -8857,10 +8939,16 @@
 2 CONC ais presentes.
 1 SOUR @S518@
 1 SOUR @S519@
-1 NOTE Onde Hilda morreu? O ano de 1976 aparece na árvore da família. Em 1985 Walter já era viúvo. Conferir o registro em Getúlio Vargas e Concórdia, incluindo as formas Hilda Falk e Hilda Klitzke Falk. Para o nascimento
-2 CONC , procurar em Santo Amaro e Margem de Taquari, com Gustavo e Idalina.
 1 SOUR @S548@
 1 SOUR @S543@
+1 SOUR @S567@
+1 SOUR @S254@
+1 SOUR @S554@
+1 NOTE A menina Erica Falk do termo 1634 era filha de João Henrique e Alzira. O termo não pertence a nenhum dos filhos de Hilda e Walter. O João Luiz Genz certificado pelo avô de Walter tinha pais diferentes dos de Margari
+2 CONC da Genz.
+1 SOUR @S568@
+1 NOTE Onde Hilda morreu? O ano de 1976 aparece na árvore da família. Em 1985 Walter já era viúvo. Conferir o registro em Getúlio Vargas e Concórdia, incluindo as formas Hilda Falk, Hilda Klitzke Falk e Hilda Klutzke Falk
+2 CONC . Para o nascimento, procurar em Santo Amaro e Margem de Taquari, com Gustavo e Idalina.
 1 NOTE Hilda nasceu em Santo Amaro, no Rio Grande do Sul, em 7 de setembro de 1914. Hilda tinha quase três meses quando morreu a avó paterna, Margarida. O avô Frederico informou que a sepultaram em Santo Amaro. Naquele mes
 2 CONC mo ano, em Rio Pardo, ele aparece como inventariante de Margarida. Hilda estava a poucos dias de completar seis anos quando um Gustavo Klitzke apareceu na lista de Rio do Peixe, em Passo Fundo. Em julho daquele an
 2 CONC o seu pai registrara a irmã Catharina no mesmo município. O censo não menciona as meninas. Na fotografia do casamento de Irene, em julho de 1934, Hilda tem 19 anos. Ela está em pé, entre Edith Celina e Walter, atrá
@@ -8871,18 +8959,21 @@
 2 CONC uro Müller a área ficava junto à estrada da Barra do Pinhal. A lei não indica onde ficava a casa dos Falk. A árvore em que a família reconheceu Erica Lorena também menciona Werner Erich. A mesma árvore indica 1976 c
 2 CONC omo ano da morte de Hilda. O nome Santo Amaro no casamento deixa em aberto o lugar exato em que Hilda nasceu. Na época, o município incluía tanto a sede quanto o distrito de Margem de Taquari. Vale procurar a menin
 2 CONC a nos dois livros. Na busca pela família de sua avó Margarida apareceu o nome Grabin, escrito por um pastor na Picada Feliz. Ele estava copiando o batismo de um menino de 1874. Os pais tinham os mesmos prenomes do
-2 CONC s pais de Margarida, mas ela não é citada na certidão.
-1 SOUR @S567@
-1 SOUR @S254@
-1 SOUR @S554@
-1 NOTE A menina Erica Falk do termo 1634 era filha de João Henrique e Alzira. O termo não pertence a nenhum dos filhos de Hilda e Walter. O João Luiz Genz certificado pelo avô de Walter tinha pais diferentes dos de Margari
-2 CONC da Genz.
-1 SOUR @S568@
+2 CONC s pais de Margarida, mas ela não é citada na certidão. No casamento, Hilda anunciou o nome que passaria a usar, Hilda Klitzke Falk. É quase assim que aparece no índice do óbito de Roberto Osmar, com um “u” no luga
+2 CONC r do “i”. Roberto nasceu em 1949. Doze anos antes, o nome de Werner Erich já aparece em Charrua.
+1 NOTE A entrada de Roberto nomeia pai e mãe. A de Werner permite comparar também o nome do avô Gustavo. O casamento de Walter e Hilda continua datado de 1º de setembro de 1936, conforme o talão, apesar do mês e ano diverg
+2 CONC entes no índice de Charrua.
+1 SOUR @S600@
+1 SOUR @S601@
+1 SOUR @S602@
 0 @I632@ INDI
 1 NAME Werner Erich /Falk/
 1 SEX M
 1 BIRT
 2 DATE 1937
+2 PLAC Charrua, Getúlio Vargas, Rio Grande do Sul, Brasil
+2 NOTE Localidade do índice. Conferir a identificação e o lugar no original.
+2 SOUR @S601@
 2 SOUR @S321@
 1 DEAT
 2 DATE 2018
@@ -8897,6 +8988,14 @@
 1 SOUR @S318@
 1 SOUR @S271@
 1 NOTE A árvore de Hilda menciona onze filhos e o óbito de Walter diz que deixou dez. As contagens têm sentidos distintos. Falta a lista nominal para conciliá-las. A certidão de Erika que nomeie os pais ainda é procurada.
+1 NAME Werner Erich /Valk/
+1 NOTE Em que dia nasceu Werner? O índice de Charrua indica 1937. Os prenomes e as relações coincidem, apesar das diferenças de grafia. Ler a imagem 13 do grupo 107178783 e procurar o óbito de 2018.
+1 NOTE Um ano depois de Walter e Hilda se casarem, o nome de Werner Erich aparece em Charrua, no município de Getúlio Vargas. É fácil passar por ele sem perceber. O índice de nascimento de 1937 chama o menino de Valk, o pa
+2 CONC i de Falke e o avô Gustavo de Klidgke. A combinação dos nomes e do lugar é a melhor pista para o nascimento do irmão de Erika. Nas árvores de família, Werner e Erica Lorena Petry aparecem como irmãos. O ano de sua m
+2 CONC orte, 2018, ainda vem dessas árvores.
+1 NOTE Conferir o DGS 107178783, imagem 13, para verificar as grafias e a data. O índice mistura campos do casamento dos pais com o nascimento. Charrua é a localidade indexada. Falta identificar o endereço da família.
+1 SOUR @S601@
+1 SOUR @S600@
 0 @I633@ INDI
 1 NAME Germano Carlos /Falk/
 1 NAME Germano Carlos /Falck/
@@ -10084,14 +10183,18 @@
 3 TITL Assinatura no documento 408 de 1912
 1 NOTE O processo 1270 e o óbito 574 coincidem em ano, casal e comarca. O índice não permite saber se filhos ou netos aparecem no inventário.
 1 SOUR @S518@
+1 SOUR @S554@
 1 NOTE Aos vinte anos, Gustavo já tinha assinado o livro de casamentos do Couto. Naquela manhã de agosto de 1909, a noiva era a irmã Hulda e ele foi testemunha. Às onze da manhã de 17 de julho de 1912, Gustavo e Idalina as
 2 CONC sinaram o livro de casamentos do Couto. Os dois eram do mesmo distrito de Rio Pardo, onde também moravam os pais de ambos. Gustavo trabalhava na agricultura. Oito anos depois, em Passo Fundo, foi ele quem registro
 2 CONC u o nascimento de Catharina. Em setembro de 1920, um Gustavo Klitzke aparece em Rio do Peixe, entre Martins Hurt e Henrique Espig na lista de proprietários. O cartório do nascimento de Catharina só disse o distrito
 2 CONC . Em 1936 e 1937, dois dos filhos se casaram com dois irmãos Falk em Sete de Setembro. Gustavo morreu em casa na primeira seção do Rio Ligeiro, em 28 de outubro de 1939. Quando o filho Baldoino foi ao cartório, come
 2 CONC çou pelos mais velhos, Adolfo e Hilda, e terminou a lista dos catorze filhos com Arivaldo, que tinha só nove meses. O catálogo de Rio Pardo guarda outra pista sobre a família de Gustavo. No ano da morte da mãe, em 1
 2 CONC 914, o pai aparece como inventariante dela. Uma certidão de batismo de 1874 da Picada Cará dá uma pista sobre seus avós maternos. O pai do menino era Ernst Gens. A mãe se chamava Catharina, nascida Grabin. O batism
-2 CONC o da própria Margarida poderá esclarecer se era a mesma família.
-1 SOUR @S554@
+2 CONC o da própria Margarida poderá esclarecer se era a mesma família. No nascimento de um menino registrado como Werner Erich Valk, o nome do avô materno foi lido como Gustavo Klidgke. A localidade é Charrua, onde Hild
+2 CONC a e Walter haviam se casado no ano anterior.
+1 NOTE No índice de Concórdia em que também aparece Walter, um Gustavo Klitzke é avô materno de João. A mãe consta como Suma Klitzke Port. Conferir antes de atribuir outro neto.
+1 SOUR @S601@
+1 SOUR @S602@
 0 @I917@ INDI
 1 NAME Idalina /Meert/
 1 NAME Idalina Mert /Klitzke/
@@ -10887,6 +10990,8 @@
 1 SOUR @S370@
 1 NOTE Na noite de 16 de outubro de 1951, na casa da família na Linha Lauro Müller, nasceu sem vida uma menina. Walter compareceu ao cartório no dia seguinte. Indicou o cemitério da própria linha para o sepultamento. O termo 251
 2 CONC 1 não registra prenome.
+1 NOTE O nascimento de Roberto Osmar, em julho de 1949, precede em pouco mais de dois anos o desta menina. A filiação está no índice do óbito dele.
+1 SOUR @S600@
 0 @I927@ INDI
 1 NAME Irene Johanna /Falk/
 1 NAME Irena Joana /Falk/
@@ -11464,6 +11569,8 @@
 1 SOUR @S414@
 1 NOTE A idade é a que Baldoino declarou. O local do registro foi o 3º distrito de Getúlio Vargas. O termo não dá o endereço individual dos filhos.
 1 NOTE Na relação que Baldoino deu ao cartório em outubro de 1939, Celma aparece com 21 anos, entre Baldoino e Irene. A família vivia na região do Rio Ligeiro, no interior de Getúlio Vargas.
+1 NOTE Procurar o casamento de Celma e comparar a filiação com a de Suma Klitzke Port em Concórdia. O avô Gustavo e a presença de Walter Teodoro Falk no mesmo índice justificam a pesquisa. Ainda não se sabe se é Celma.
+1 SOUR @S602@
 0 @I948@ INDI
 1 NAME Irene /Klitzke/
 1 SEX F
@@ -15917,6 +16024,27 @@
 2 FILE Album/assinaturas/1055.jpg
 3 FORM jpg
 3 TITL Assinatura de Oreste Chies
+0 @I1056@ INDI
+1 NAME Roberto Osmar /Falk/
+1 SEX M
+1 BIRT
+2 DATE 22 JUL 1949
+2 SOUR @S600@
+1 DEAT
+2 DATE MAY 2021
+2 SOUR @S600@
+1 EVEN
+2 TYPE Registro do óbito
+2 DATE 2021
+2 PLAC Getúlio Vargas, Rio Grande do Sul, Brasil
+2 SOUR @S600@
+1 FAMC @F470@
+1 NOTE Roberto Osmar nasceu em 22 de julho de 1949. Era mais novo que Werner e Erika. Foi no registro de sua morte, lavrado em Getúlio Vargas em 2021, que os nomes dos pais reapareceram juntos. O índice chama o pai de Walt
+2 CONC er Theodoro Falk e a mãe de Hilda Klutzke Falk. A grafia do sobrenome dela mudou uma letra em relação ao casamento de 1936.
+1 NOTE O termo 6103 tem mês e ano do falecimento no índice. A certidão integral pode trazer o dia, a naturalidade, os lugares e os nomes dos filhos. As referências aos pais no mesmo índice são parte desse único registro.
+1 SOUR @S367@
+1 SOUR @S369@
+1 SOUR @S600@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -17306,6 +17434,7 @@
 1 WIFE @I631@
 1 CHIL @I632@
 1 CHIL @I5@
+1 CHIL @I1056@
 1 CHIL @I926@
 1 MARR
 2 DATE 1 SEP 1936
@@ -17321,6 +17450,8 @@
 1 SOUR @S323@
 1 SOUR @S369@
 1 SOUR @S370@
+1 SOUR @S600@
+1 SOUR @S601@
 0 @F878@ FAM
 1 HUSB @I916@
 1 WIFE @I917@
@@ -19033,6 +19164,65 @@
 2 SOUR @S573@
 1 NOTE Às 15 horas, residência de Affonso Chr. Wallauer. Livro 2-C, termo 281.
 1 SOUR @S573@
+0 @S587@ SOUR
+1 TITL A página seguinte do livro de Getúlio Vargas
+1 NOTE Acervo — Album/documentos.html#s587
+1 NOTE Registro Civil do Rio Grande do Sul, livro 6 de óbitos, páginas 344 e 345. FamilySearch, DGS 004929210, imagem 203, 3:1:33S7-9RMQ-SMS. Conclusão do termo 1638, iniciado na imagem 571 do acervo, e termos 1639 a 1641
+2 CONC . São registros vizinhos ao da prima de Erika, sem parentesco demonstrado.
+1 PUBL Consulta em 31 de dezembro de 2026.
+0 @S588@ SOUR
+1 TITL Bertha Vahl · da Pomerânia a Nova Petrópolis
+1 NOTE Acervo — Album/documentos.html#s588
+1 NOTE APERS, São Sebastião do Caí, São José do Hortêncio, habilitação 173762, nº 15, Henrique Raber e Bertha Joanna Guilhermina Vahl, 6 de outubro de 1890. Imagens 400381 a 400390. A tradução do batismo está na última fol
+2 CONC ha. Não consta a celebração. O possível parentesco com Augusto Fahl continua em investigação.
+1 PUBL Consulta em 31 de dezembro de 2026.
+0 @S589@ SOUR
+1 TITL O batismo de Bertha em Cordeshagen · 1864
+1 NOTE Acervo — Album/documentos.html#s589
+1 NOTE Arquivo do Estado em Koszalin, Polônia, via da paróquia de Kordeshagen, hoje Dobrzyca. Fundo 26/73/0/-/170, imagem 013.JPG, páginas 20 e 21, assentos 49 a 54. Leitura em alemão. O nº 49 confirma o batismo citado n
+2 CONC a habilitação brasileira de Bertha. A relação com os Fahl de Estrela é uma hipótese.
+1 PUBL Consulta em 31 de dezembro de 2026.
+0 @S590@ SOUR
+1 TITL Domingos Ongaratto e Carmelina Zanatta · 1937
+1 NOTE Acervo — Album/documentos.html#s590
+1 NOTE APERS, Carlos Barbosa, Garibaldi, habilitação 77383. A certidão reproduz o nascimento de Domingos no lote 14 em 1912. Os avós paternos constam como João Ongaratto e Luiza Saretta. Ver também os documentos de Frederi
+2 CONC co no processo 574. Casamento em 3 de julho de 1937, livro 3, folhas 103 verso e 104, termo 197.
+1 PUBL Consulta em 31 de dezembro de 2026.
+0 @S591@ SOUR
+1 TITL Duas famílias na Linha Fernandes Lima · censo de 1920
+1 NOTE Acervo — Album/documentos.html#s591
+1 NOTE Directoria Geral de Estatistica, Recenseamento do Brazil em 1º de setembro de 1920, proprietários rurais do Rio Grande do Sul, volume I, Rio de Janeiro, 1927. Seleção integral das folhas de rosto e índice e das pági
+2 CONC nas impressas 141, 142, 604, 605, 612, 617 e 618. Matriz de 658 imagens guardada na pesquisa local. Os números são de ordem na relação.
+1 PUBL Consulta em 31 de dezembro de 2026.
+0 @S592@ SOUR
+1 TITL Zelinda Ongaratto e Francisco Beneduzi · 1922
+1 NOTE Acervo — Album/documentos.html#s592
+1 NOTE APERS, Carlos Barbosa, Garibaldi, habilitação 76918. Pedido de marcação do casamento datado de 11 de abril de 1922. A cerimônia não aparece nos autos. O nome dos pais e o lote 12 da Boa Vista ajudam a distinguir dif
+2 CONC erentes famílias Ongaratto.
+1 PUBL Consulta em 31 de dezembro de 2026.
+0 @S600@ SOUR
+1 TITL Roberto Osmar Falk · registro de óbito em Getúlio Vargas
+1 NOTE Acervo — Album/referencias.html#s600
+1 NOTE FamilySearch, Brasil, Base de Dados de Pessoas Falecidas, 1800–2026, coleção 5000754. Roberto Osmar Falk, 22 de julho de 1949 a maio de 2021. Getúlio Vargas, RS, registro de 2021, livro 000C13, folha 00187, termo 00
+2 CONC 00006103. O índice dá Walter Theodoro Falk como pai e Hilda Klutzke Falk como mãe. Identificadores 1:1:FNDS-Y5V7, FNDS-Y5VZ e FNDS-Y5VX, três entradas do mesmo ato. Sem imagem. O município é o do registro. Faltam o
+2 CONC s locais de nascimento e morte e o dia do óbito.
+0 @S601@ SOUR
+1 TITL Werner Erich Valk · nascimento em Charrua
+1 NOTE Acervo — Album/referencias.html#s601
+1 NOTE FamilySearch, Brasil, Rio Grande do Sul, Registro Civil, 1810–2022. Charrua, Getúlio Vargas, 1937. DGS 107178783, imagem 13. Índice 1:1:6VZG-D39W. Pai Walter Teodoro Falke, 6VZG-D394. Mãe Hilda Elitolez Talk, 6VZG-D
+2 CONC 39H. Avô materno Gustavo Klidgke, 6VZG-D398. A combinação favorece a identificação com Werner Erich Falk. As formas Staldemar Falla, Falh e Elitzke exigem o original. A indicação de casamento em julho de 1937 confli
+2 CONC ta com o talão 189 de setembro de 1936. Sem acesso à imagem, o dia e o mês do nascimento continuam em aberto.
+0 @S602@ SOUR
+1 TITL Gustavo Klitzke e Walter Teodoro Falk no mesmo índice
+1 NOTE Acervo — Album/referencias.html#s602
+1 NOTE FamilySearch, Brasil, Santa Catarina, Registro Civil, 1850–1999. Concórdia, DGS 107832138, imagem 60. João Tort, 1:1:6VCS-834D, pai Aanio Porto, mãe Suma Klitzke Port, 6VCS-834F, avô materno Gustavo Klitzke, 6VCS-83
+2 CONC 4V. Walter Teodoro Falk, 6VCS-8342, aparece entre as outras pessoas, assim como Rinha Lauro Muller. O ano figura como 0948. Conferir na folha o ano, o nome da mãe, a possível localidade e a função de Walter. A image
+2 CONC m não estava disponível.
+0 @S603@ SOUR
+1 TITL Angelo Dal Mas no San Martin · uma diferença no nome da mãe
+1 NOTE Acervo — Album/referencias.html#s603
+1 NOTE Centro Studi Aletheia, arquivo de emigrantes de Belluno, ficha 2691. Angelo Dal Mas, nascido em 1842, teria viajado em 1876 para o Brasil com a mãe Angela, a mulher Giovanna e o filho Giovanni. A fonte citada é a li
+2 CONC sta do navio. Falta confrontar a relação original com o nascimento e o casamento. A árvore do irmão de Felice indica Teresa Cortina como mãe.
 0 @S568@ SOUR
 1 TITL Erica Falk · o livro de óbitos de 1948
 1 NOTE Acervo — Album/documentos.html#s568
@@ -19055,7 +19245,7 @@
 1 TITL Depois de Erica · a continuação do termo de Alcildo
 1 NOTE Acervo — Album/documentos.html#s571
 1 NOTE FamilySearch, Registro Civil do Rio Grande do Sul. Getúlio Vargas, livro 6 de óbitos, páginas 342 e 343, imagem 202 de 232, 3:1:33SQ-GRMQ-SC6. A página 342 completa o assento iniciado depois das assinaturas do term
-2 CONC o 1634. O último registro vizinho, de Luiz Brustolin, continua fora da imagem.
+2 CONC o 1634. O termo 1638 de Luiz Brustolin continua na página 344, imagem 587 do acervo.
 1 PUBL Consulta em 30 de dezembro de 2026.
 0 @S572@ SOUR
 1 TITL João Luiz Genz e Johanna Riske · a certidão do pastor Falk

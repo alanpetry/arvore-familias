@@ -2,7 +2,7 @@ Estrela e Garibaldi no censo rural de 1920
 
 Texto das 544 páginas do arquivo, na ordem do PDF. A extração automática pode confundir letras, colunas e assinaturas. O texto conserva o idioma do original. Use a busca do navegador para procurar nomes.
 
-Novas páginas conferidas nas duas colunas do PDF, 33, 35, 49, 329, 330 e 504. As aspas angulares repetem o campo anterior. Nas linhas muito apagadas, [idem] indica continuidade provável até a próxima localidade impressa. A numeração indica ordem na lista.
+Novas páginas conferidas nas duas colunas do PDF, 33, 35, 49, 68, 329, 330 e 504. As aspas angulares repetem o campo anterior. Nas linhas muito apagadas, [idem] indica continuidade provável até a próxima localidade impressa. A numeração indica ordem na lista.
 
 Página 1
 
@@ -5132,76 +5132,70 @@ Vol.  29
 
 Página 68
 
-66
-DIRECTORIA  GERAL  DE  ESTATÍSTICA
+66                         DIRECTORIA GERAL DE ESTATISTICA
+
 Garibaldi
-PROPRIETÁRIOS
-NOME  DO  ESTABELECIMENTO
-(ou  da  localidade)
-671  Marcos  Denardi
-672  Fioravanti  Colasiol
-673  Gcrmilhano  Damiani
-674  João  Bortolini
-675  José  Contini
-676  Aristides  Arcari
-677  Guilherme  Brigolini
-678  Joanna  Percichi
-679  Joanna  Arcari
-680  Abramo  Contini
-681  João  Sbavo
-682  Anton'o  Sbavo
-683  João  Giordano
-684  Ernesto  Rescamini
-685  Luiz  Zamboni
-686  Izabetha  Rosa
-687  Luiz  Bortolan
-688  Luiza  Sartori
-689  João  Bosa
-690  António  Zoldan  Filho
-691  António  Zoldan
-692  Maria  Passini
-693  Maria  Pianissola
-694  António  Cherubíni
-695  Júlio  Dendena
-696  Luiz  Passini
-697  Augusto  Poier
-698  Aristides   Percichi
-699  José  Penozzo
-700  Bertrando  Tasca
-701  João  Giacomelli
-702  Angelo  Ceconi
-703  Angelo  Bertele
-704  João  Sperotto
-705  João  Zanon
-706  Santo  Bertoncello
-707  Francisco  Baldisserra
-708  Maria  Bastasini
-709  Pedro  Giacobbo
-710  Valentim  Bortolan
-711  Oreste  Brevia
-712  Pedro  Stringhini
-713  Attilio  Borotto
-714  Iséo  Simonetti
-715  Miguel  Giacomelli
-716  António  Pivatto
-717  João  Nicareta
-718  Valentim  Alberton
-719  Bortolo  Agostini
-720  João  Moresco
-721  Mário  Monegat
-722  Joanna  Percichi
-723  Caetano  Moschini •
-724  Sociedade  Mutua  de  Soccorros.
-725  JoãoToffoli
-726  -  Affonso  Zonatta
-727  António  Canduro
-Linha  Camargo
-Presidente  Soares
-Linha  Camargo
-Presidente  Soares
-Linha  Camargo
-Presidente  Soares
-Estrada  Geral
+
+    PROPRIETARIOS                  NOME DO ESTABELECIMENTO
+                                      (ou da localidade)
+
+671 Marcos Denardi                 Linha Camargo
+672 Fioravanti Colasiol            »     »
+673 Germilhano Damiani             »     »
+674 João Bortolini                 »     »
+675 José Contini                   »     »
+676 Aristides Arcari               »     »
+677 Guilherme Brigolini            »     »
+678 Joanna Percichi                »     »
+679 Joanna Arcari                  »     »
+680 Abramo Contini                 »     »
+681 João Sbavo                     Presidente Soares
+682 Antonio Sbavo                  »     »
+683 João Giordano                  »     »
+684 Ernesto Rescamini              »     »
+685 Luiz Zamboni                   »     »
+686 Izabetha Rosa                  »     »
+687 Luiz Bortolan                  »     »
+688 Luiza Sartori                  »     »
+689 João Bosa                      »     »
+690 Antonio Zoldan Filho           »     »
+691 Antonio Zoldan                 »     »
+692 Maria Passini                  »     »
+693 Maria Pianissola               »     »
+694 Antonio Cherubini              »     »
+695 Julio Dendena                  »     »
+696 Luiz Passini                   »     »
+697 Augusto Poier                  »     »
+698 Aristides Percichi             »     »
+699 José Penozzo                   »     »
+700 Bertrando Tasca                »     »
+701 João Giacomelli                »     »
+702 Angelo Ceconi                  »     »
+703 Angelo Bertele                 Linha Camargo
+704 João Sperotto                  Presidente Soares
+705 João Zanon                     »     »
+706 Santo Bertoncello              »     »
+707 Francisco Baldisserra          »     »
+708 Maria Bastasini                »     »
+709 Pedro Giacobbo                 »     »
+710 Valentim Bortolan              »     »
+711 Oreste Brevia                  »     »
+712 Pedro Stringhini               »     »
+713 Attilio Borotto                »     »
+714 Iséo Simonetti                 »     »
+715 Miguel Giacomelli              »     »
+716 Antonio Pivatto                Linha Camargo
+717 João Nicareta                  »     »
+718 Valentim Alberton              »     »
+719 Bortolo Agostini               »     »
+720 João Moresco                   »     »
+721 Mario Monegat                  Presidente Soares
+722 Joanna Percichi                »     »
+723 Caetano Moschini               »     »
+724 Sociedade Mutua de Soccorros   »     »
+725 João Toffoli                   Estrada Geral
+726 Affonso Zonatta                »     »
+727 Antonio Canduro                »     »
 
 Página 69
 
